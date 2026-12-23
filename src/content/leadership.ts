@@ -21,14 +21,6 @@ export const leadership: LeadershipItem[] = [
     detail: "Coordinates student engagement for placements: supporting recruitment drives, organising mock interviews and preparation sessions, and acting as the link between students and the placement team.",
   },
   {
-    id: "basketball",
-    role: "Basketball Team Captain",
-    organisation: "College basketball team",
-    period: "2023–2025",
-    kind: "Sport",
-    detail: "Led the team on and off the court: coordinating training, tracking performance, keeping participation and discipline consistent, and representing the college in tournaments.",
-  },
-  {
     id: "pan-india",
     role: "Student Coordinator",
     organisation: "Pan India Conference on Social and Organizational Psychological Behaviour",
