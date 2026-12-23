@@ -1,0 +1,714 @@
+{
+  "id": "07_IndiGo",
+  "slug": "07-indigo",
+  "motif": "Aviation safety card",
+  "slideCount": 15,
+  "company": "SAFETY CARD | PLEASE READ BEFORE FLYING LONG",
+  "question": "The wide-body leases are ending. How should IndiGo serve long routes until its A350s arrive?",
+  "period": "",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Lease wide jets again",
+      "detail": "Borrow wide-body aircraft and crews to win Europe back before 2028.",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "Bridge with the A321XLR",
+      "detail": "Build long routes with single-aisle jets until the A350s arrive.",
+      "to": 11
+    },
+    {
+      "letter": "C",
+      "title": "Slow the long-haul plan",
+      "detail": "Defer some A350s and put the effort back into short flights.",
+      "to": 12
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "IndiGo",
+        "SAFETY CARD | PLEASE READ BEFORE FLYING LONG",
+        "The wide-body leases are ending. How should IndiGo serve long routes until its A350s arrive?",
+        "1",
+        "DEL",
+        "2",
+        "2028",
+        "3",
+        "EUROPE"
+      ],
+      "links": [
+        {
+          "label": "Open the case",
+          "to": 2
+        }
+      ],
+      "cue": "Hold up an imaginary seat pocket card and ask who actually reads it.",
+      "sources": [
+        {
+          "label": "Air Data News, 7 December 2026, IndiGo international network and fleet.",
+          "url": "https://www.airdatanews.com/indi-go-scales-back-international-network-after-troubled-long-haul-expansion/"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "Card index"
+      ],
+      "links": [
+        {
+          "label": "1",
+          "to": 3
+        },
+        {
+          "label": "The problem",
+          "to": 3
+        },
+        {
+          "label": "2",
+          "to": 4
+        },
+        {
+          "label": "Three readings",
+          "to": 4
+        },
+        {
+          "label": "3",
+          "to": 5
+        },
+        {
+          "label": "Possible causes",
+          "to": 5
+        },
+        {
+          "label": "4",
+          "to": 6
+        },
+        {
+          "label": "What to test",
+          "to": 6
+        },
+        {
+          "label": "5",
+          "to": 7
+        },
+        {
+          "label": "The drill",
+          "to": 7
+        },
+        {
+          "label": "6",
+          "to": 8
+        },
+        {
+          "label": "Your part",
+          "to": 8
+        },
+        {
+          "label": "7",
+          "to": 13
+        },
+        {
+          "label": "A",
+          "to": 13
+        },
+        {
+          "label": "B",
+          "to": 13
+        },
+        {
+          "label": "C",
+          "to": 13
+        },
+        {
+          "label": "Compare exits",
+          "to": 13
+        },
+        {
+          "label": "8",
+          "to": 14
+        },
+        {
+          "label": "?",
+          "to": 14
+        },
+        {
+          "label": "In case of doubt",
+          "to": 14
+        },
+        {
+          "label": "Begin the briefing",
+          "to": 3
+        }
+      ],
+      "cue": "Every panel is a link. Card index on later pages brings you back here. Images: none. All artwork is native PowerPoint shapes, drawn originally.",
+      "sources": []
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "IndiGo’s long-haul transition",
+        "1",
+        "BUSINESS",
+        "IndiGo built India’s largest airline on a simple, low-cost, short-haul model.",
+        "2",
+        "PRESSURE",
+        "Fuel surged, the rupee fell, and IndiGo ended its leased wide-body flying from November 2026.",
+        "3",
+        "DECISION",
+        "Its own A350 long-range jets are due from 2028. What should it do until then?",
+        "Q2 FY27 call, 29 October 2026; Air Data News, 7 December 2026."
+      ],
+      "links": [
+        {
+          "label": "Next: the numbers",
+          "to": 4
+        }
+      ],
+      "cue": "State the decision slowly. It is the only question the case answers.",
+      "sources": [
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        },
+        {
+          "label": "Air Data News, 7 December 2026, IndiGo international network and fleet.",
+          "url": "https://www.airdatanews.com/indi-go-scales-back-international-network-after-troubled-long-haul-expansion/"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "Three operating indicators",
+        "₹1,879 cr",
+        "Net loss",
+        "Q2 FY27 | A year earlier: ₹2,582 cr",
+        "Smaller than last year, but still a loss.",
+        "+69%",
+        "Fuel cost per seat-km",
+        "Q2 FY27 against Q2 FY26 | Now ₹2.44",
+        "Fuel cost per available seat-km rose sharply.",
+        "₹39,929 cr",
+        "Free cash",
+        "30 September 2026 | Total cash: ₹52,685 cr",
+        "Free cash gives IndiGo room to invest.",
+        "IndiGo Q2 FY27 results and call. Dials are decoration, not to scale."
+      ],
+      "links": [
+        {
+          "label": "Next: why",
+          "to": 5
+        }
+      ],
+      "cue": "A seat-km is one seat flown one kilometre. The loss excluding foreign exchange effects was reported as about ₹724 cr, against a profit a year earlier.",
+      "sources": [
+        {
+          "label": "IndiGo Q2 FY27 results, October 2026, as reported by Upstox, Aviation Jeta and Bramesh Technical Analysis (loss excluding forex).",
+          "url": "https://brameshtechanalysis.com/2026/10/29/indigo-q2-fy27-result-analysis/"
+        },
+        {
+          "label": "upstox.com",
+          "url": "https://upstox.com/news/market-news/stocks/indi-go-shares-surge-4-as-q2-loss-narrows-prask-expected-to-grow-over-25-in-fy-27-what-analysts-said/article-202698/"
+        },
+        {
+          "label": "aviationjeta.com",
+          "url": "https://aviationjeta.com/indigo-q2-fy27-results-loss-fuel-costs/"
+        },
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "What is making long flights harder?",
+        "A",
+        "Costly fuel",
+        "The Singapore jet fuel price index was up about 60% on a year earlier.",
+        "Check: route margin at today’s price and at last year’s.",
+        "B",
+        "₹",
+        "A weaker rupee",
+        "The rupee was down about 9% over 12 months, while leases and fuel track the dollar.",
+        "Check: share of each route’s costs set in dollars.",
+        "C",
+        "Closed airspace",
+        "Restrictions over Pakistan and the Middle East forced longer routes to Europe.",
+        "Check: extra flying hours on each Europe route.",
+        "Q2 call; Air Data News. How much each one hurts a given route still has to be tested."
+      ],
+      "links": [
+        {
+          "label": "Next: what to test",
+          "to": 6
+        }
+      ],
+      "cue": "These pressures are reported. Their effect on any single route is a hypothesis.",
+      "sources": [
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        },
+        {
+          "label": "Air Data News, 7 December 2026, IndiGo international network and fleet.",
+          "url": "https://www.airdatanews.com/indi-go-scales-back-international-network-after-troubled-long-haul-expansion/"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "Test demand before adding routes",
+        "ACTION",
+        "FAIR TEST",
+        "WHAT TO TRACK",
+        "Fly Europe on the A321XLR",
+        "Run one route for a summer and a winter before adding a similar one.",
+        "Seats filled and revenue against cost per seat-km",
+        "Feed flights through partners",
+        "Sell onward tickets with partners on one route and compare with a route without them.",
+        "Share of passengers connecting onwards",
+        "Ready the A350 product",
+        "Trial the premium cabin and service on longer routes now.",
+        "Premium seats sold and repeat bookings"
+      ],
+      "links": [
+        {
+          "label": "Next: the drill",
+          "to": 7
+        }
+      ],
+      "cue": "A fair test compares like with like and runs long enough to see a full season.",
+      "sources": [
+        {
+          "label": "Aviation A2Z, 20 October 2026, A321XLR deliveries and the FY30 international target.",
+          "url": "https://aviationa2z.com/index.php/2026/10/20/indigo-ends-boeing-787-lease-still-eyes-a-major-long-haul-expansion/"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "A phased long-haul plan",
+        "1",
+        "Protect",
+        "Keep the short-haul model simple and on time.",
+        "Now",
+        "2",
+        "Bridge",
+        "Add A321XLR routes one at a time.",
+        "2026 to 2027",
+        "3",
+        "Connect",
+        "Fill seats with partner and onward traffic.",
+        "2026 to 2027",
+        "4",
+        "✓",
+        "Prove",
+        "Move to the next route only when the last one covers its costs.",
+        "Each season",
+        "5",
+        "Widen",
+        "Put the first A350s on routes already proven.",
+        "From 2028",
+        "Proposed plan by the author. A350 timing is company guidance."
+      ],
+      "links": [
+        {
+          "label": "Next: your part",
+          "to": 8
+        }
+      ],
+      "cue": "Walk left to right. Do not reveal the exit you would pick.",
+      "sources": [
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "Your part",
+        "You are in the chair",
+        "HYPOTHETICAL SCENARIO",
+        "It is October 2026 and you run IndiGo. You are ending your leased wide-body flying. Your first A350 is due in 2028. Fuel is expensive, but you have cash. You can set one long-haul priority for the next 18 months.",
+        "A350s on order",
+        "60",
+        "A321XLRs on order",
+        "40",
+        "A321XLRs delivered",
+        "4",
+        "Int’l capacity now",
+        "about 30%",
+        "Int’l target, FY30",
+        "40%",
+        "Free cash",
+        "₹39,929 cr",
+        "Fleet and target: Aviation A2Z, 20 October 2026. Cash: Q2 FY27 call."
+      ],
+      "links": [
+        {
+          "label": "Find the exits",
+          "to": 9
+        }
+      ],
+      "cue": "Give thirty seconds to read the panel. The role and 18 month window are hypothetical.",
+      "sources": [
+        {
+          "label": "Aviation A2Z, 20 October 2026, A321XLR deliveries and the FY30 international target.",
+          "url": "https://aviationa2z.com/index.php/2026/10/20/indigo-ends-boeing-787-lease-still-eyes-a-major-long-haul-expansion/"
+        },
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "Three exits. Which one do you use?"
+      ],
+      "links": [
+        {
+          "label": "EXIT A",
+          "to": 10
+        },
+        {
+          "label": "Lease wide jets again",
+          "to": 10
+        },
+        {
+          "label": "Borrow wide-body aircraft and crews to win Europe back before 2028.",
+          "to": 10
+        },
+        {
+          "label": "Use exit A",
+          "to": 10
+        },
+        {
+          "label": "EXIT B",
+          "to": 11
+        },
+        {
+          "label": "Bridge with the A321XLR",
+          "to": 11
+        },
+        {
+          "label": "Build long routes with single-aisle jets until the A350s arrive.",
+          "to": 11
+        },
+        {
+          "label": "Use exit B",
+          "to": 11
+        },
+        {
+          "label": "EXIT C",
+          "to": 12
+        },
+        {
+          "label": "Slow the long-haul plan",
+          "to": 12
+        },
+        {
+          "label": "Defer some A350s and put the effort back into short flights.",
+          "to": 12
+        },
+        {
+          "label": "Use exit C",
+          "to": 12
+        },
+        {
+          "label": "Compare all",
+          "to": 13
+        }
+      ],
+      "cue": "Ask for a show of hands before opening any door. All three choices are hypothetical and get equal space. The company has said its long-haul commitment is unchanged.",
+      "sources": [
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "Exit A: lease wide jets again",
+        "What it buys",
+        "Speed: more seats on long routes and a brand in Europe.",
+        "When it works",
+        "Fuel eases and fares cover the cost of rented aircraft.",
+        "Downside",
+        "A high fixed bill in dollars for jets and a product IndiGo does not control.",
+        "KPI",
+        "Profit per route after lease costs.",
+        "Next question",
+        "Why would it work now if IndiGo has just ended it?",
+        "QUICK CHECK",
+        "If fuel is 40 of every ₹100 of trip cost and its price rises 60%:",
+        "100 + (40 × 60%)",
+        "₹124",
+        "per trip. At unchanged traffic and other costs, revenue must cover the 24% cost increase. Illustrative.",
+        "Quick check inputs are labelled. Sources are in the notes."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Fuel is the swing factor. Say which number is assumed. Calculation: 100 + 40 x 0.60 = 124. The 60% rise is the reported year-on-year change in the Singapore jet fuel index; the 40% cost share is assumed.",
+      "sources": [
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        },
+        {
+          "label": "Air Data News, 7 December 2026, IndiGo international network and fleet.",
+          "url": "https://www.airdatanews.com/indi-go-scales-back-international-network-after-troubled-long-haul-expansion/"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "Exit B: bridge with the A321XLR",
+        "What it buys",
+        "Europe and Asia routes with a smaller bet on each flight.",
+        "When it works",
+        "Routes fill all year and partners feed passengers.",
+        "Downside",
+        "Less range and space than a wide jet, so some cities stay out of reach.",
+        "KPI",
+        "Seats filled and revenue against cost per seat-km.",
+        "Next question",
+        "Will travellers accept a single aisle on a long flight?",
+        "QUICK CHECK",
+        "Passengers needed each way at 80% full:",
+        "195 seats × 80%",
+        "156",
+        "against 240 for an assumed 300-seat wide jet. Fewer to find, though cost per seat may be higher.",
+        "Quick check inputs are labelled. Sources are in the notes."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Smaller aircraft reduce the number of seats to sell, not necessarily the cost of each. Calculation: 195 x 0.8 = 156; 300 x 0.8 = 240. The 300 seats and 80% are assumptions.",
+      "sources": [
+        {
+          "label": "CAPA, January 2026, IndiGo A321XLR seat layout (12 IndiGoStretch, 183 economy).",
+          "url": "https://centreforaviation.com/news/indigo-receives-first-a321xlr-1344200"
+        },
+        {
+          "label": "Aviation A2Z, 20 October 2026, A321XLR deliveries and the FY30 international target.",
+          "url": "https://aviationa2z.com/index.php/2026/10/20/indigo-ends-boeing-787-lease-still-eyes-a-major-long-haul-expansion/"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "Exit C: slow the long-haul plan",
+        "What it buys",
+        "Less risk while fuel, currency and airspace are uncertain.",
+        "When it works",
+        "Short flights can use the cash and aircraft better.",
+        "Downside",
+        "Rivals take long-haul travellers and the 40% target slips.",
+        "KPI",
+        "Return on short-haul capacity and cash kept.",
+        "Beats A and B if",
+        "Long routes still cannot cover costs after fuel falls.",
+        "QUICK CHECK",
+        "How many times does free cash cover the Q2 loss excluding FX?",
+        "₹39,929 cr ÷ ₹724 cr",
+        "55",
+        "times the quarterly loss. This is a ratio, not a cash runway. It excludes aircraft payments and other cash flows.",
+        "Quick check inputs are labelled. Sources are in the notes."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "This check weakens the case for retreat, so say so. Calculation: 39,929 / 724 = 55.1. A crude illustration, not a cash forecast.",
+      "sources": [
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        },
+        {
+          "label": "IndiGo Q2 FY27 results, October 2026, as reported by Upstox, Aviation Jeta and Bramesh Technical Analysis (loss excluding forex).",
+          "url": "https://brameshtechanalysis.com/2026/10/29/indigo-q2-fy27-result-analysis/"
+        },
+        {
+          "label": "upstox.com",
+          "url": "https://upstox.com/news/market-news/stocks/indi-go-shares-surge-4-as-q2-loss-narrows-prask-expected-to-grow-over-25-in-fy-27-what-analysts-said/article-202698/"
+        },
+        {
+          "label": "aviationjeta.com",
+          "url": "https://aviationjeta.com/indigo-q2-fy27-results-loss-fuel-costs/"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "When would each option work?",
+        "Protects",
+        "Early place in Europe",
+        "Cash and flexibility",
+        "The core business",
+        "Costs",
+        "Rent in dollars",
+        "New routes to build",
+        "Time in long-haul",
+        "Main risk",
+        "Losses on rented jets",
+        "Routes too long or thin",
+        "Rivals lock in travellers",
+        "Proof needed",
+        "Fares cover leases",
+        "XLR routes fill all year",
+        "Short haul earns more",
+        "Pick it when",
+        "Fuel falls and demand is strong",
+        "Costs are high and uncertain",
+        "Long routes cannot pay"
+      ],
+      "links": [
+        {
+          "label": "Exit A: Lease",
+          "to": 10
+        },
+        {
+          "label": "Exit B: Bridge",
+          "to": 11
+        },
+        {
+          "label": "Exit C: Slow",
+          "to": 12
+        },
+        {
+          "label": "Next: my call",
+          "to": 14
+        }
+      ],
+      "cue": "Read one row across, then let the audience compare.",
+      "sources": [
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        },
+        {
+          "label": "Air Data News, 7 December 2026, IndiGo international network and fleet.",
+          "url": "https://www.airdatanews.com/indi-go-scales-back-international-network-after-troubled-long-haul-expansion/"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "My recommendation: use the A321XLR",
+        "My call",
+        "Bridge with the A321XLR, one route at a time, and keep the A350 plan.",
+        "Why",
+        "Fuel is up sharply and there was a loss in Q2. A smaller jet means fewer seats to sell while IndiGo learns.",
+        "Against it",
+        "A single aisle cannot do what a wide jet does. Rivals may win long-haul customers by 2028.",
+        "I would pause new routes if",
+        "a route is under 75% full after a summer and a winter.",
+        "I would switch to A if",
+        "fuel falls back, XLR routes run full and there is a clear profit case for leasing.",
+        "My recommendation. The 75% limit is my own assumption."
+      ],
+      "links": [
+        {
+          "label": "Next: landing",
+          "to": 15
+        }
+      ],
+      "cue": "State the call, then the strongest point against it.",
+      "sources": [
+        {
+          "label": "IndiGo Q2 FY27 results, October 2026, as reported by Upstox, Aviation Jeta and Bramesh Technical Analysis (loss excluding forex).",
+          "url": "https://brameshtechanalysis.com/2026/10/29/indigo-q2-fy27-result-analysis/"
+        },
+        {
+          "label": "upstox.com",
+          "url": "https://upstox.com/news/market-news/stocks/indi-go-shares-surge-4-as-q2-loss-narrows-prask-expected-to-grow-over-25-in-fy-27-what-analysts-said/article-202698/"
+        },
+        {
+          "label": "aviationjeta.com",
+          "url": "https://aviationjeta.com/indigo-q2-fy27-results-loss-fuel-costs/"
+        },
+        {
+          "label": "InterGlobe Aviation Q2 FY27 earnings call, 29 October 2026, published transcript.",
+          "url": "https://stockanalysis.com/quote/nse/INDIGO/transcripts/713955-q2-26-27/"
+        },
+        {
+          "label": "Air Data News, 7 December 2026, IndiGo international network and fleet.",
+          "url": "https://www.airdatanews.com/indi-go-scales-back-international-network-after-troubled-long-haul-expansion/"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "",
+      "items": [
+        "Thank you for flying through this case",
+        "Would you fly seven hours or more in a single-aisle jet if the fare were right?"
+      ],
+      "links": [
+        {
+          "label": "Revisit the decision",
+          "to": 9
+        }
+      ],
+      "cue": "Invite one answer and ask what fare would change it. Images: none. All artwork is native PowerPoint shapes, drawn originally.",
+      "sources": []
+    }
+  ]
+}

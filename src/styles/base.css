@@ -1,0 +1,389 @@
+/* ============================================================
+   BASE: reset, typography, layout primitives
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--c-paper);
+}
+body {
+  margin: 0;
+  background: var(--c-paper);
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: 1.7;
+  letter-spacing: 0.006em;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+img,
+svg,
+canvas,
+video {
+  display: block;
+  max-width: 100%;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+::selection {
+  background: var(--c-accent);
+  color: var(--c-ivory);
+}
+
+/* Focus: always visible, never decorative */
+:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 200;
+  padding: 10px 18px;
+  background: var(--c-ink);
+  color: var(--c-paper);
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* ---------- Typography ---------- */
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+.mute {
+  color: var(--mute);
+}
+.serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.012em;
+  word-spacing: 0.04em;
+}
+.display {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+.h1 {
+  font-size: var(--fs-h1);
+}
+.h2 {
+  font-size: var(--fs-h2);
+}
+.h3 {
+  font-size: var(--fs-h3);
+  letter-spacing: -0.024em;
+  line-height: 1.05;
+  font-weight: 500;
+}
+.lead {
+  font-size: var(--fs-lead);
+  line-height: 1.4;
+  letter-spacing: -0.008em;
+}
+.prose p {
+  max-width: 62ch;
+  margin-bottom: 1.3em;
+}
+
+/* ---------- Layout ---------- */
+.wrap {
+  width: 100%;
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.grid12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(15px, 2vw, 35px);
+}
+.chapter {
+  position: relative;
+  background: var(--bg);
+  color: var(--fg);
+  padding-block: var(--section-y);
+}
+.chapter-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-5);
+  padding-bottom: var(--s-6);
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: clamp(50px, 7.5vw, 120px);
+}
+.rule {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 0;
+}
+
+/* ---------- Mask text reveal (line masks) ---------- */
+.mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+.mask > .mask-in {
+  display: block;
+  transform: translateY(105%);
+  transition: transform var(--dur-section) var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 80ms);
+}
+.is-in .mask > .mask-in,
+.mask.is-in > .mask-in {
+  transform: none;
+}
+.no-js .mask > .mask-in {
+  transform: none;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity var(--dur-section) var(--ease-out),
+    transform var(--dur-section) var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+.is-in.fade-up,
+.is-in .fade-up {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Links & buttons ---------- */
+.link-u {
+  position: relative;
+  display: inline-block;
+}
+.link-u::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: currentColor;
+  transform-origin: center;
+}
+/* Same wipe as the navigation bar: on hover the underline redraws from the
+   centre out to both sides (it stays visible at rest, so links read as links). */
+.link-u:hover::after,
+.link-u:focus-visible::after {
+  animation: u-wipe var(--dur-ui) var(--ease-out);
+}
+@keyframes u-wipe {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7em;
+  padding: 1.05em 1.5em;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  overflow: hidden;
+  isolation: isolate;
+  transition: color var(--dur-ui) var(--ease-out);
+}
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--fg);
+  transform: translateY(101%);
+  transition: transform var(--dur-ui) var(--ease-out);
+  z-index: -1;
+}
+.btn:hover,
+.btn:focus-visible {
+  color: var(--bg);
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: none;
+}
+.btn.solid {
+  background: var(--c-accent);
+  border-color: var(--c-accent-text);
+  color: var(--c-accent-ink);
+}
+.btn.solid::before {
+  background: var(--fg);
+}
+.btn[disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Sample marker */
+.sample-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 7px;
+  border: 1px dashed var(--mute);
+  color: var(--mute);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sample-tag::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--c-accent);
+}
+
+/* ---------- Placeholder art ---------- */
+.art {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--art-bg, var(--c-ivory));
+}
+.art svg {
+  width: 100%;
+  height: 100%;
+}
+.ratio {
+  position: relative;
+  aspect-ratio: var(--r, 4/3);
+  overflow: hidden;
+}
+.ratio > * {
+  position: absolute;
+  inset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  .mask > .mask-in {
+    transform: none;
+  }
+  .fade-up {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Site-wide guarantees ---------- */
+/* Nothing scrolls sideways. `clip` (not `hidden`) keeps position: sticky working. */
+html,
+body {
+  overflow-x: clip;
+}
+/* Monospace and code text: slashed zeros, so 0 never reads as O. */
+.mono,
+code,
+kbd,
+pre,
+samp {
+  font-variant-numeric: slashed-zero;
+}
+/* Button labels never wrap; their rows wrap instead. */
+.btn,
+.ce-btn,
+.ce-link,
+.ce-tool,
+.glide-item,
+.testi-btn,
+.menu-close,
+.hold {
+  white-space: nowrap;
+}
+/* Quotations hang their opening mark outside the text edge. */
+.hang {
+  text-indent: -0.42em;
+}
+@supports (hanging-punctuation: first) {
+  .hang {
+    text-indent: 0;
+    hanging-punctuation: first;
+  }
+}
+.mag,
+.mag-body {
+  white-space: nowrap;
+}

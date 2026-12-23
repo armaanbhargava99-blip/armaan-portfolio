@@ -1,0 +1,660 @@
+{
+  "id": "02_Zara",
+  "slug": "02-zara",
+  "motif": "Fashion lookbook",
+  "slideCount": 15,
+  "company": "ZARA",
+  "question": "Profit rose 23% while sales barely grew. What would bring shoppers back?",
+  "period": "FY25",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Refresh the range",
+      "detail": "Test a local range and restock popular sizes sooner.",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "Enter 6 to 10 cities",
+      "detail": "Open more stores to reach new shoppers.",
+      "to": 11
+    },
+    {
+      "letter": "C",
+      "title": "Discount more often",
+      "detail": "Clear older styles and bring shoppers back with offers.",
+      "to": 12
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "RETAIL STRATEGY / FY25",
+        "ZARA",
+        "India",
+        "Profit rose 23% while sales barely grew. What would bring shoppers back?"
+      ],
+      "links": [
+        {
+          "label": "Open the case",
+          "to": 2
+        }
+      ],
+      "cue": "Ask whether a rise in profit tells us that more people wanted the collection.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original problem, analysis and recommendations. PTI, Business Standard, 12 June 2025, reporting Inditex Trent Retail India results from Trent’s FY25 annual report.",
+          "url": "https://www.business-standard.com/companies/news/zara-s-india-fy25-sales-flat-at-2-782-06-cr-profit-up-23-to-299-47-cr-125061200024_1.html"
+        },
+        {
+          "label": "FY25 profit growth was 22.81%, rounded to 23%. The imagery illustrates the case and does not document the FY25 range. Photograph © Zara. High Neck Knit Jumper, red, 9598/197/600.",
+          "url": "https://www.zara.com/in/en/high-neck-knit-jumper-p09598197.html"
+        },
+        {
+          "label": "Product gallery image 3."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "Contents"
+      ],
+      "links": [
+        {
+          "label": "03",
+          "to": 3
+        },
+        {
+          "label": "The problem",
+          "to": 3
+        },
+        {
+          "label": "04",
+          "to": 4
+        },
+        {
+          "label": "Data snapshot",
+          "to": 4
+        },
+        {
+          "label": "05",
+          "to": 5
+        },
+        {
+          "label": "Possible causes",
+          "to": 5
+        },
+        {
+          "label": "06",
+          "to": 6
+        },
+        {
+          "label": "Levers and KPIs",
+          "to": 6
+        },
+        {
+          "label": "07",
+          "to": 7
+        },
+        {
+          "label": "Recommended strategy",
+          "to": 7
+        },
+        {
+          "label": "08",
+          "to": 8
+        },
+        {
+          "label": "Your decision",
+          "to": 8
+        },
+        {
+          "label": "13",
+          "to": 13
+        },
+        {
+          "label": "Weighing the options",
+          "to": 13
+        },
+        {
+          "label": "14",
+          "to": 14
+        },
+        {
+          "label": "Summary",
+          "to": 14
+        }
+      ],
+      "cue": "The decision starts on page 8. The three choices each have a separate page of feedback.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original problem, analysis and recommendations. Photograph © Zara. Manteco water-repellent trench coat, light beige, 4044/150/092.",
+          "url": "https://www.zara.com/in/en/manteco--water-repellent-trench-coat-p04044150.html"
+        },
+        {
+          "label": "Product gallery image 4."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "The problem",
+        "Business",
+        "Zara India’s operating revenue rose just 0.5% in FY25, while profit rose 22.8%.",
+        "Pressure",
+        "Higher margins can lift profit even when sales stall. The accounts alone cannot tell us why shoppers leave without buying.",
+        "Decision",
+        "Could better timing and faster restocking persuade more shoppers to pay full price?",
+        "RETAIL STRATEGY / FY25"
+      ],
+      "links": [
+        {
+          "label": "Next / Data snapshot",
+          "to": 4
+        }
+      ],
+      "cue": "Separate the financial result from the merchandising hypothesis. Footfall, conversion and size availability would help distinguish the causes.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original problem, analysis and recommendations. PTI, Business Standard, 12 June 2025, reporting Inditex Trent Retail India results from Trent’s FY25 annual report.",
+          "url": "https://www.business-standard.com/companies/news/zara-s-india-fy25-sales-flat-at-2-782-06-cr-profit-up-23-to-299-47-cr-125061200024_1.html"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "Data snapshot",
+        "OPERATING REVENUE",
+        "₹2,782 cr",
+        "Up 0.5% from ₹2,769 cr in FY24",
+        "NET PROFIT",
+        "₹299 cr",
+        "Up 22.8% from ₹244 cr in FY24",
+        "NET MARGIN",
+        "10.8%",
+        "Up from 8.8% in FY24",
+        "Source: Trent FY25 results, reported by PTI in Business Standard, 12 June 2025. Figures in crore rupees."
+      ],
+      "links": [
+        {
+          "label": "Possible causes",
+          "to": 5
+        }
+      ],
+      "cue": "Profit grew much faster than sales because Zara India retained more profit per rupee of operating revenue.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original problem, analysis and recommendations. PTI, Business Standard, 12 June 2025, reporting Inditex Trent Retail India results from Trent’s FY25 annual report.",
+          "url": "https://www.business-standard.com/companies/news/zara-s-india-fy25-sales-flat-at-2-782-06-cr-profit-up-23-to-299-47-cr-125061200024_1.html"
+        },
+        {
+          "label": "FY24 and FY25 revenue from operations was ₹2,768.90 crore and ₹2,782.06 crore."
+        },
+        {
+          "label": "Profit was ₹243.84 crore and ₹299.47 crore."
+        },
+        {
+          "label": "Net margin uses profit divided by operating revenue before rounding."
+        },
+        {
+          "label": "Growth compares FY25 with FY24."
+        },
+        {
+          "label": "The blank hangtag is an illustration."
+        },
+        {
+          "label": "Figures and labels are editable PowerPoint text."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "What could explain flat sales?",
+        "Store access",
+        "Zara went from 23 stores in 12 cities to 22 stores in 13 cities. Did some shoppers lose a convenient location?",
+        "Price sensitivity",
+        "Do shoppers compare similar pieces at H&M or Uniqlo and decide Zara costs too much?",
+        "Timing",
+        "Do popular sizes sell out just before a festival and return after demand has passed?",
+        "RETAIL STRATEGY / FY25"
+      ],
+      "links": [
+        {
+          "label": "Next / Levers and KPIs",
+          "to": 6
+        }
+      ],
+      "cue": "Treat these as competing explanations. Store count is a year-end snapshot and cannot establish how sales changed at comparable stores.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original problem, analysis and recommendations. PTI, Business Standard, 12 June 2025, reporting Inditex Trent Retail India results from Trent’s FY25 annual report.",
+          "url": "https://www.business-standard.com/companies/news/zara-s-india-fy25-sales-flat-at-2-782-06-cr-profit-up-23-to-299-47-cr-125061200024_1.html"
+        },
+        {
+          "label": "Photograph © Zara. Pleated Short Dress, burgundy, 7851/196/681.",
+          "url": "https://www.zara.com/in/en/pleated-short-dress-p07851196.html"
+        },
+        {
+          "label": "Product gallery image 4."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "Levers and KPIs",
+        "ACTION",
+        "HOW TO TEST IT",
+        "WHAT TO TRACK",
+        "Local range",
+        "Compare a locally chosen range with the usual collection in similar stores.",
+        "Share of units sold at full price",
+        "Restocking",
+        "Record when a popular size sells out and when it returns to the floor.",
+        "Days to restock and days out of stock",
+        "Pricing",
+        "Test a lower entry price on comparable items and track the effect on profit.",
+        "Gross margin and share of units sold at a discount",
+        "RETAIL STRATEGY / FY25"
+      ],
+      "links": [
+        {
+          "label": "Next / Recommended strategy",
+          "to": 7
+        }
+      ],
+      "cue": "Measure full-price sell-through as units sold at full price divided by units available for sale over the same period. Use a consistent stock definition in both groups.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25."
+        },
+        {
+          "label": "Original problem, analysis and recommendations."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "Recommended strategy",
+        "01",
+        "Ask Inditex to approve a small range for the local festive season.",
+        "02",
+        "Test it against the usual collection in stores with similar demand.",
+        "03",
+        "Restock the fastest-selling sizes before the season ends.",
+        "04",
+        "Offer pickup at a nearby store when a size sells out.",
+        "05",
+        "Expand only if full-price sell-through improves and gross margin holds.",
+        "RETAIL STRATEGY / FY25"
+      ],
+      "links": [
+        {
+          "label": "Next / Your decision",
+          "to": 8
+        }
+      ],
+      "cue": "The Indian business sources through Inditex, which controls product selection and specifications. Local teams can propose a test and request stock allocations.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original problem, analysis and recommendations. PTI, Business Standard, 12 June 2025, reporting Inditex Trent Retail India results from Trent’s FY25 annual report.",
+          "url": "https://www.business-standard.com/companies/news/zara-s-india-fy25-sales-flat-at-2-782-06-cr-profit-up-23-to-299-47-cr-125061200024_1.html"
+        },
+        {
+          "label": "Photograph © Zara. High Neck Knit Jumper, red, 9598/197/600.",
+          "url": "https://www.zara.com/in/en/high-neck-knit-jumper-p09598197.html"
+        },
+        {
+          "label": "Product gallery image 1."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kicker": "ZARA INDIA",
+      "items": [
+        "Your part",
+        "You lead Zara India’s strategy team. Which change would you back for the next festive season?"
+      ],
+      "links": [
+        {
+          "label": "See the three options",
+          "to": 9
+        }
+      ],
+      "cue": "Ask the reader which missing piece of evidence would change their mind before presenting the hypothetical situation.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original scenario and alternatives:",
+          "url": "https://tally.so/r/ODDVyM"
+        },
+        {
+          "label": "Photograph © Zara. Manteco water-repellent trench coat, light beige, 4044/150/092.",
+          "url": "https://www.zara.com/in/en/manteco--water-repellent-trench-coat-p04044150.html"
+        },
+        {
+          "label": "Product gallery image 3."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "How would you revive sales in India?",
+        "HYPOTHETICAL SCENARIO",
+        "Shoppers keep finding the same styles. Popular sizes sell out early and return only after the festive season. You can fund one plan.",
+        "Choose a look to explore the decision."
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Refresh the range",
+          "to": 10
+        },
+        {
+          "label": "Test a local range and restock popular sizes sooner.",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 11
+        },
+        {
+          "label": "Enter 6 to 10 cities",
+          "to": 11
+        },
+        {
+          "label": "Open more stores to reach new shoppers.",
+          "to": 11
+        },
+        {
+          "label": "C",
+          "to": 12
+        },
+        {
+          "label": "Discount more often",
+          "to": 12
+        },
+        {
+          "label": "Clear older styles and bring shoppers back with offers.",
+          "to": 12
+        },
+        {
+          "label": "Compare all three",
+          "to": 13
+        }
+      ],
+      "cue": "Ask the reader to choose one option and defend it. Each photograph and caption leads to its own assessment.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original scenario and alternatives:",
+          "url": "https://tally.so/r/ODDVyM"
+        },
+        {
+          "label": "Photograph © Zara. High Neck Knit Jumper, red, 9598/197/600.",
+          "url": "https://www.zara.com/in/en/high-neck-knit-jumper-p09598197.html"
+        },
+        {
+          "label": "Product gallery image 0. Photograph © Zara. Manteco water-repellent trench coat, light beige, 4044/150/092.",
+          "url": "https://www.zara.com/in/en/manteco--water-repellent-trench-coat-p04044150.html"
+        },
+        {
+          "label": "Product gallery image 2. Photograph © Zara. Pleated Short Dress, burgundy, 7851/196/681.",
+          "url": "https://www.zara.com/in/en/pleated-short-dress-p07851196.html"
+        },
+        {
+          "label": "Product gallery image 0."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "ZARA INDIA / OPTION A",
+        "Refresh the range",
+        "Why it fits",
+        "A better-timed range gives shoppers a reason to return while they still want the clothes.",
+        "Risk",
+        "Test similar stores during the same festival. Extra stock could turn into markdowns if demand fades.",
+        "What to track",
+        "Full-price sell-through and gross margin."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare all options",
+          "to": 13
+        }
+      ],
+      "cue": "Ask whether a stronger full-price result would cover faster shipping costs.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original scenario and alternatives:",
+          "url": "https://tally.so/r/ODDVyM"
+        },
+        {
+          "label": "Photograph © Zara. High Neck Knit Jumper, red, 9598/197/600.",
+          "url": "https://www.zara.com/in/en/high-neck-knit-jumper-p09598197.html"
+        },
+        {
+          "label": "Product gallery image 2."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "ZARA INDIA / OPTION B",
+        "Enter 6 to 10 cities",
+        "Potential gain",
+        "New cities could bring in shoppers who currently live too far from a store.",
+        "Risk",
+        "New leases add fixed costs. The same late deliveries could leave more stores with unsold stock.",
+        "What to track",
+        "Sales per new store and profit after rent."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare all options",
+          "to": 13
+        }
+      ],
+      "cue": "Ask how much additional sales volume would cover the lease.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original scenario and alternatives:",
+          "url": "https://tally.so/r/ODDVyM"
+        },
+        {
+          "label": "Photograph © Zara. Manteco water-repellent trench coat, light beige, 4044/150/092.",
+          "url": "https://www.zara.com/in/en/manteco--water-repellent-trench-coat-p04044150.html"
+        },
+        {
+          "label": "Product gallery image 0."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "ZARA INDIA / OPTION C",
+        "Discount more often",
+        "Potential gain",
+        "Lower prices could free shelf space and draw shoppers back quickly.",
+        "Risk",
+        "Frequent offers can teach regular customers to wait for the next sale. Discounts cannot replace missing sizes.",
+        "What to track",
+        "Gross margin and repeat purchases at full price."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare all options",
+          "to": 13
+        }
+      ],
+      "cue": "Ask whether the sale attracts new customers who return at full price.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original scenario and alternatives:",
+          "url": "https://tally.so/r/ODDVyM"
+        },
+        {
+          "label": "Photograph © Zara. Pleated Short Dress, burgundy, 7851/196/681.",
+          "url": "https://www.zara.com/in/en/pleated-short-dress-p07851196.html"
+        },
+        {
+          "label": "Product gallery image 1."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "Weighing the options",
+        "Best fit for this case",
+        "Faster restocking addresses the missing sizes while shoppers still want them.",
+        "Track full-price sell-through.",
+        "If access is the problem",
+        "New locations help when distance keeps customers away. They cannot fix late stock arrivals.",
+        "Track profit per new store.",
+        "If excess stock is the problem",
+        "Discounts can clear slow sellers, but shoppers looking for a missing size still leave empty-handed.",
+        "Track margin and repeat visits."
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Refresh the range",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 11
+        },
+        {
+          "label": "Enter 6 to 10 cities",
+          "to": 11
+        },
+        {
+          "label": "C",
+          "to": 12
+        },
+        {
+          "label": "Discount more often",
+          "to": 12
+        },
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Next / Summary",
+          "to": 14
+        }
+      ],
+      "cue": "Option A fits the stated timing problem. Ask what evidence would make expansion or discounts a better answer.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original scenario and alternatives:",
+          "url": "https://tally.so/r/ODDVyM"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "What the case tells us",
+        "The result",
+        "Zara India earned more on roughly the same sales. The accounts show a higher margin, but they cannot explain what shoppers wanted.",
+        "The diagnosis",
+        "In this scenario, customers want sizes the store cannot supply in time. A discount on a different item does little for them.",
+        "The test",
+        "Try earlier deliveries in comparable stores. Expand only if more stock sells at full price without reducing gross margin.",
+        "RETAIL STRATEGY / FY25"
+      ],
+      "links": [
+        {
+          "label": "Next / Closing question",
+          "to": 15
+        }
+      ],
+      "cue": "Ask whether the improvement might reflect higher traffic at the pilot stores rather than the assortment itself.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original scenario and alternatives:",
+          "url": "https://tally.so/r/ODDVyM"
+        },
+        {
+          "label": "PTI, Business Standard, 12 June 2025, reporting Inditex Trent Retail India results from Trent’s FY25 annual report.",
+          "url": "https://www.business-standard.com/companies/news/zara-s-india-fy25-sales-flat-at-2-782-06-cr-profit-up-23-to-299-47-cr-125061200024_1.html"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "ZARA INDIA",
+      "items": [
+        "Thank you",
+        "What would convince you to open a new store before changing the collection?"
+      ],
+      "links": [
+        {
+          "label": "Revisit the decision",
+          "to": 9
+        }
+      ],
+      "cue": "Invite the reader to name a specific result that would justify signing another lease.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zara India case study, FY25. Original scenario and alternatives:",
+          "url": "https://tally.so/r/ODDVyM"
+        },
+        {
+          "label": "Photograph © Zara. Pleated Short Dress, burgundy, 7851/196/681.",
+          "url": "https://www.zara.com/in/en/pleated-short-dress-p07851196.html"
+        },
+        {
+          "label": "Product gallery image 5."
+        }
+      ]
+    }
+  ]
+}

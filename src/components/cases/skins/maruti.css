@@ -1,0 +1,414 @@
+/* ============================================================
+   MARUTI SUZUKI: built on the line
+   Blueprint paper, numbered stations, line readouts and a build sheet with an inspection stamp.
+   ============================================================ */
+.ce[data-skin="maruti"] {
+  --ms-navy: #23358f;
+  --ms-navy-deep: #141f5c;
+  --ms-red: #a3262b;
+  --ms-paper: #fafbfd;
+  --ms-grid: rgba(35, 53, 143, 0.07);
+  --ms-sans-f: var(--ms-sans), "Saira", system-ui, sans-serif;
+  --ms-cond-f: var(--ms-cond), "Saira Condensed", "Arial Narrow", sans-serif;
+  background-image: linear-gradient(var(--ms-grid) 1px, transparent 1px), linear-gradient(90deg, var(--ms-grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.ce[data-skin="maruti"] .display,
+.ce[data-skin="maruti"] .ce-title {
+  font-family: var(--ms-sans-f);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.04;
+}
+.ce[data-skin="maruti"] .mono {
+  font-family: var(--ms-cond-f);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.ce[data-skin="maruti"] .ce-tag {
+  border-color: var(--ms-navy);
+  color: var(--ms-navy);
+  background: var(--ms-paper);
+}
+
+/* Route bar: the line, with stations */
+.ce[data-skin="maruti"] .ce-route ol::before {
+  height: 4px;
+  top: 6px;
+  background: repeating-linear-gradient(90deg, var(--ms-navy) 0 14px, transparent 14px 20px);
+  opacity: 0.35;
+}
+.ce[data-skin="maruti"] .ce-dot svg {
+  display: none;
+}
+.ce[data-skin="maruti"] .ce-dot::before {
+  width: 12px;
+  height: 12px;
+  border-radius: 0;
+  border: 2px solid var(--ms-navy);
+  background: var(--ms-paper);
+  transform: rotate(45deg);
+}
+.ce[data-skin="maruti"] .ce-route li[data-done] .ce-dot::before {
+  background: var(--ms-navy);
+}
+.ce[data-skin="maruti"] .ce-route li[data-here] .ce-dot::before {
+  width: 18px;
+  height: 18px;
+  background: var(--ms-red);
+  border-color: var(--ms-red);
+}
+
+/* ---------- Cover ---------- */
+.ms-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 56px);
+  min-height: min(70svh, 680px);
+  padding: clamp(24px, 4vw, 64px);
+  background: var(--ms-paper);
+  border: 2px solid var(--ms-navy);
+  box-shadow: 8px 8px 0 rgba(35, 53, 143, 0.12);
+}
+.ms-cover-copy {
+  display: grid;
+  gap: clamp(14px, 2vw, 22px);
+}
+.ms-kicker,
+.ms-by,
+.ms-dim {
+  font-family: var(--ms-cond-f);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.ms-kicker {
+  color: var(--ms-red);
+}
+.ms-by,
+.ms-dim {
+  color: var(--cs-soft);
+}
+.ms-wordmark {
+  margin: 0;
+  font-family: var(--ms-sans-f);
+  font-weight: 700;
+  font-size: clamp(3.2rem, 1.6rem + 5.4vw, 7rem);
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  color: var(--ms-navy);
+}
+.ms-wordmark span {
+  display: block;
+  font-weight: 400;
+}
+.ms-cover-q {
+  max-width: 24ch;
+  font-size: clamp(1.3rem, 1rem + 0.9vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.3;
+}
+.ms-car {
+  width: 100%;
+  overflow: visible;
+}
+.ms-car-body,
+.ms-car-line,
+.ms-car-wheel {
+  fill: none;
+  stroke: var(--ms-navy);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: ms-draw 1800ms var(--ease-out) forwards;
+}
+.ms-car-line {
+  stroke-width: 2;
+  stroke: #6a78b8;
+  animation-delay: 600ms;
+}
+.ms-car-wheel {
+  stroke: var(--ms-red);
+  stroke-width: 4;
+  animation-delay: 900ms;
+}
+.ms-line {
+  stroke: var(--cs-ink);
+  stroke-width: 3;
+}
+.ms-roller {
+  fill: var(--ms-paper);
+  stroke: var(--cs-ink);
+  stroke-width: 2;
+}
+.ms-cover-art {
+  display: grid;
+  gap: 8px;
+  justify-items: end;
+}
+
+/* ---------- Line readouts ---------- */
+.ms-readouts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ms-readouts li[data-build="off"] > * {
+  visibility: visible;
+}
+.ms-readouts li[data-build="off"] .ms-readout > *:not(.ms-readout-h) {
+  visibility: hidden;
+}
+.ms-readout {
+  display: grid;
+  gap: 10px;
+  padding: 16px clamp(16px, 2vw, 24px) 22px;
+  background: var(--ms-navy-deep);
+  color: #e8ecff;
+  border-bottom: 6px solid var(--ms-red);
+}
+.ms-readout-h {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--ms-cond-f);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #aab4ea;
+}
+.ms-led {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #3b4677;
+}
+.ms-readouts li[data-build="on"] .ms-led {
+  background: #f2b632;
+  box-shadow: 0 0 10px #f2b632;
+}
+.ms-readout-v {
+  font-family: var(--ms-sans-f);
+  font-weight: 600;
+  font-size: clamp(2.4rem, 1.4rem + 2.6vw, 3.8rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+}
+.ms-readout-l {
+  font-family: var(--ms-cond-f);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f2b632;
+}
+.ms-readout-t {
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+/* ---------- Default stages, restyled ---------- */
+/* Contents: a factory map of stations */
+.ce[data-skin="maruti"] .ce-contents {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  border: 0;
+}
+.ce[data-skin="maruti"] .ce-contents button {
+  grid-template-columns: 1fr 20px;
+  grid-template-rows: auto auto;
+  align-content: space-between;
+  min-height: 120px;
+  padding: 14px 16px;
+  background: var(--ms-paper);
+  border: 2px solid var(--ms-navy);
+}
+.ce[data-skin="maruti"] .ce-contents button .mono {
+  grid-column: 1 / -1;
+  color: var(--ms-red);
+}
+.ce[data-skin="maruti"] .ce-contents button .mono::before {
+  content: "Station ";
+}
+.ce[data-skin="maruti"] .ce-contents-l {
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+.ce[data-skin="maruti"] .ce-reveal li {
+  background: var(--ms-paper);
+  border: 2px solid var(--ms-navy);
+}
+.ce[data-skin="maruti"] .ce-reveal li[data-build="off"] {
+  border-style: dashed;
+}
+.ce[data-skin="maruti"] .ce-reveal-l {
+  color: var(--ms-red);
+}
+.ce[data-skin="maruti"] .ce-reveal p {
+  font-size: 1.15rem;
+}
+.ce[data-skin="maruti"] .ce-table {
+  background: var(--ms-paper);
+  border: 2px solid var(--ms-navy);
+}
+.ce[data-skin="maruti"] .ce-table th,
+.ce[data-skin="maruti"] .ce-table td {
+  padding-inline: 16px;
+}
+.ce[data-skin="maruti"] .ce-table:not(.ce-matrix) thead th {
+  background: var(--ms-navy);
+  color: #fff;
+}
+.ce[data-skin="maruti"] .ce-table tbody th {
+  font-weight: 600;
+  color: var(--ms-navy);
+}
+/* Steps: stations along the line */
+.ce[data-skin="maruti"] .ce-steps {
+  position: relative;
+}
+.ce[data-skin="maruti"] .ce-steps li {
+  padding-left: 0;
+  grid-template-columns: 68px 1fr;
+  font-size: 1.15rem;
+}
+.ce[data-skin="maruti"] .ce-steps .display {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  position: relative;
+  isolation: isolate;
+  color: var(--ms-navy);
+  font-size: 1.2rem;
+}
+.ce[data-skin="maruti"] .ce-steps .display::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  z-index: -1;
+  background: var(--ms-paper);
+  border: 2px solid var(--ms-navy);
+  transform: rotate(45deg);
+}
+.ce[data-skin="maruti"] .ce-option,
+.ce[data-skin="maruti"] .ce-col,
+.ce[data-skin="maruti"] .ce-facts,
+.ce[data-skin="maruti"] .cc-calc,
+.ce[data-skin="maruti"] .ce-matrix {
+  background: var(--ms-paper);
+}
+.ce[data-skin="maruti"] .ce-option {
+  border: 2px solid var(--ms-navy);
+}
+.ce[data-skin="maruti"] .ce-option-t,
+.ce[data-skin="maruti"] .ce-col h3,
+.ce[data-skin="maruti"] .ce-summary h3 {
+  font-weight: 700;
+}
+.ce[data-skin="maruti"] .ce-letter {
+  font-family: var(--ms-sans-f);
+  font-weight: 700;
+}
+.ce[data-skin="maruti"] .ce-facts {
+  border: 2px solid var(--ms-navy);
+  box-shadow: 6px 6px 0 rgba(35, 53, 143, 0.12);
+}
+.ce[data-skin="maruti"] .ce-facts dd {
+  font-weight: 600;
+  color: var(--ms-navy);
+}
+.ce[data-skin="maruti"] .cc-calc {
+  border: 2px solid var(--ms-navy);
+}
+.ce[data-skin="maruti"] .cc-calc-result strong {
+  font-family: var(--ms-sans-f);
+  font-weight: 600;
+}
+.ce[data-skin="maruti"] .ce-matrix {
+  border: 2px solid var(--ms-navy);
+}
+.ce[data-skin="maruti"] .ce-matrix-verdict {
+  background: var(--ms-navy);
+}
+/* Recommendation: a build sheet with an inspection stamp */
+.ce[data-skin="maruti"] .ce-summary {
+  position: relative;
+  padding: clamp(18px, 2.4vw, 30px);
+  background: var(--ms-paper);
+  border: 2px solid var(--ms-navy);
+}
+.ce[data-skin="maruti"] .ce-summary li {
+  padding-right: 18px;
+}
+.ce[data-skin="maruti"] .ce-summary .mono {
+  color: var(--ms-red);
+}
+.ce[data-skin="maruti"] .ce-stage[data-n="14"] .ce-summary::after {
+  content: "Passed with checks";
+  position: absolute;
+  right: clamp(12px, 3vw, 40px);
+  top: -22px;
+  padding: 6px 14px;
+  border: 3px solid var(--ms-red);
+  color: var(--ms-red);
+  background: var(--ms-paper);
+  font-family: var(--ms-cond-f);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transform: rotate(-6deg);
+  animation: ms-stamp 520ms 300ms cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+.ce[data-skin="maruti"] .ce-bar-fill {
+  background: var(--ms-navy);
+}
+
+@keyframes ms-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes ms-stamp {
+  from {
+    opacity: 0;
+    transform: rotate(-6deg) scale(1.8);
+  }
+}
+
+@media (max-width: 860px) {
+  .ms-cover,
+  .ms-readouts {
+    grid-template-columns: 1fr;
+  }
+  .ce[data-skin="maruti"] .ce-contents {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ms-car-body,
+  .ms-car-line,
+  .ms-car-wheel {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .ce[data-skin="maruti"] .ce-stage[data-n="14"] .ce-summary::after {
+    animation: none;
+  }
+}
+
+/* Tiles: the highlight stays inside the tile. */
+.ce[data-skin="maruti"] .ce-contents button:hover,
+.ce[data-skin="maruti"] .ce-contents button:focus-visible {
+  box-shadow: none;
+}

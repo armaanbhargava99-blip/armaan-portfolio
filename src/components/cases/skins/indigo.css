@@ -1,0 +1,408 @@
+/* ============================================================
+   INDIGO: seat-pocket safety card
+   Card panels, numbered call-outs, a flight path and exit signs. Drawn originally; no logo.
+   ============================================================ */
+.ce[data-skin="indigo"] {
+  --ig-indigo: #1b2a8c;
+  --ig-indigo-deep: #111c63;
+  --ig-card: #ffffff;
+  --ig-amber: #f2b632;
+  --ig-sans-f: var(--ig-sans), "Barlow", system-ui, sans-serif;
+  --ig-cond-f: var(--ig-cond), "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+.ce[data-skin="indigo"] {
+  font-family: var(--ig-sans-f);
+}
+.ce[data-skin="indigo"] .display,
+.ce[data-skin="indigo"] .ce-title {
+  font-family: var(--ig-sans-f);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+.ce[data-skin="indigo"] .mono {
+  font-family: var(--ig-cond-f);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ce[data-skin="indigo"] .ce-tag {
+  border-color: var(--ig-indigo);
+  color: var(--ig-indigo);
+}
+
+/* Route bar: a flight path with a plane at your position */
+.ce[data-skin="indigo"] .ce-route ol::before {
+  height: 0;
+  border-top: 2px dashed #9da3c8;
+  background: none;
+}
+.ce[data-skin="indigo"] .ce-dot svg {
+  display: none;
+}
+.ce[data-skin="indigo"] .ce-dot::before {
+  width: 10px;
+  height: 10px;
+  border: 2px solid #9da3c8;
+  background: var(--ig-card);
+}
+.ce[data-skin="indigo"] .ce-route li[data-done] .ce-dot::before {
+  background: var(--ig-indigo);
+  border-color: var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .ce-route li[data-here] .ce-dot::before {
+  width: 24px;
+  height: 18px;
+  border: 0;
+  border-radius: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 18'%3E%3Cpath d='M1 9h22M14 2l4 7-4 7M3 5l2 4-2 4' fill='none' stroke='%231b2a8c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  animation: ig-taxi 800ms var(--ease-out);
+}
+
+/* ---------- card (shared) ---------- */
+.ig-card {
+  background: var(--ig-card);
+  border: 2px solid var(--ig-indigo);
+}
+.ig-strip {
+  margin: 0;
+  padding: 10px clamp(18px, 3vw, 32px);
+  background: var(--ig-indigo);
+  color: #fff;
+  font-family: var(--ig-cond-f);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* ---------- Cover ---------- */
+.ig-cover-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(16px, 3vw, 48px);
+  min-height: min(64svh, 620px);
+  padding: clamp(24px, 4vw, 64px);
+}
+.ig-cover-copy {
+  display: grid;
+  gap: clamp(14px, 2vw, 24px);
+}
+.ig-wordmark {
+  margin: 0;
+  font-family: var(--ig-sans-f);
+  font-weight: 700;
+  font-size: clamp(3.8rem, 2rem + 7vw, 8.6rem);
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+  color: var(--ig-indigo);
+}
+.ig-cover-q {
+  max-width: 28ch;
+  font-size: clamp(1.3rem, 1rem + 0.9vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.32;
+}
+.ig-by {
+  color: var(--cs-soft);
+}
+.ig-route {
+  width: 100%;
+  overflow: visible;
+}
+.ig-route-path {
+  fill: none;
+  stroke: #d9dbe8;
+  stroke-width: 6;
+}
+.ig-route-dash {
+  fill: none;
+  stroke: var(--ig-indigo);
+  stroke-width: 3;
+  stroke-dasharray: 8 8;
+  animation: ig-dash 1.6s linear both;
+}
+.ig-route-stop circle {
+  fill: var(--ig-indigo);
+}
+.ig-route-n {
+  fill: #fff;
+  font: 700 15px var(--ig-sans-f);
+  text-anchor: middle;
+}
+.ig-route-l {
+  fill: var(--cs-ink);
+  font: 700 15px var(--ig-cond-f);
+  letter-spacing: 0.1em;
+  text-anchor: middle;
+}
+.ig-plane {
+  offset-path: path("M40 160 C 140 40, 280 30, 380 90");
+  offset-rotate: auto;
+  animation: ig-fly 2.4s 300ms var(--ease-out) both;
+}
+.ig-plane path {
+  fill: none;
+  stroke: var(--ig-amber);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- Figures as card panels ---------- */
+.ig-panels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 2px solid var(--ig-indigo);
+  background: var(--ig-card);
+}
+.ig-panels li + li {
+  border-left: 2px solid var(--ig-indigo);
+}
+.ig-panels li[data-build="off"] > * {
+  visibility: visible;
+}
+.ig-panels li[data-build="off"] .ig-panel > *:not(.ig-num) {
+  visibility: hidden;
+}
+.ig-panel {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  padding: clamp(18px, 2.4vw, 30px);
+}
+.ig-num {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--ig-indigo);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.ce-stage .ig-panels li[data-build="on"] .ig-num {
+  animation: ig-pop 520ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+.ig-panel-v {
+  font-weight: 700;
+  font-size: clamp(2.2rem, 1.3rem + 2.2vw, 3.4rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ig-indigo);
+}
+.ig-panel-l {
+  font-family: var(--ig-cond-f);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ig-panel-t {
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+/* ---------- Default stages, restyled as card panels ---------- */
+.ce[data-skin="indigo"] .ce-contents {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 2px solid var(--ig-indigo);
+  background: var(--ig-card);
+}
+.ce[data-skin="indigo"] .ce-contents li {
+  border-bottom: 1px solid #d9dbe8;
+}
+.ce[data-skin="indigo"] .ce-contents li:nth-child(odd) {
+  border-right: 1px solid #d9dbe8;
+}
+.ce[data-skin="indigo"] .ce-contents button {
+  border-bottom: 0;
+  padding-inline: 18px;
+}
+.ce[data-skin="indigo"] .ce-contents .mono {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--ig-indigo);
+  color: #fff;
+  font-family: var(--ig-sans-f);
+  letter-spacing: 0;
+}
+.ce[data-skin="indigo"] .ce-contents-l {
+  font-weight: 600;
+}
+.ce[data-skin="indigo"] .ce-reveal {
+  gap: 0;
+  border: 2px solid var(--ig-indigo);
+  background: var(--ig-card);
+}
+.ce[data-skin="indigo"] .ce-reveal li {
+  background: transparent;
+  border-bottom: 1px solid #d9dbe8;
+}
+.ce[data-skin="indigo"] .ce-reveal-l {
+  color: var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .ce-reveal p {
+  font-size: 1.15rem;
+}
+.ce[data-skin="indigo"] .ce-table {
+  border: 2px solid var(--ig-indigo);
+  background: var(--ig-card);
+}
+.ce[data-skin="indigo"] .ce-table:not(.ce-matrix) thead th {
+  background: var(--ig-indigo);
+  color: #fff;
+}
+.ce[data-skin="indigo"] .ce-table th,
+.ce[data-skin="indigo"] .ce-table td {
+  padding-inline: 16px;
+}
+.ce[data-skin="indigo"] .ce-table tbody th {
+  font-weight: 700;
+  color: var(--ig-indigo);
+}
+/* Steps: the drill, numbered call-outs */
+.ce[data-skin="indigo"] .ce-steps li {
+  padding-left: 0;
+  grid-template-columns: 60px 1fr;
+  font-size: 1.15rem;
+}
+.ce[data-skin="indigo"] .ce-steps .display {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--ig-indigo);
+  color: #fff;
+  font-size: 1.2rem;
+}
+/* Exit signs on the decision */
+.ce[data-skin="indigo"] .ce-option .ce-letter {
+  min-width: 96px;
+  background: var(--route);
+  font-family: var(--ig-cond-f);
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+}
+.ce[data-skin="indigo"] .ce-option .ce-letter::before {
+  content: "EXIT\00a0";
+  font-size: 0.7em;
+}
+.ce[data-skin="indigo"] .ce-option-t,
+.ce[data-skin="indigo"] .ce-col h3,
+.ce[data-skin="indigo"] .ce-summary h3 {
+  font-weight: 700;
+}
+.ce[data-skin="indigo"] .ce-facts {
+  border: 2px solid var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .ce-facts-t {
+  margin: calc(-1 * clamp(20px, 2.4vw, 32px)) calc(-1 * clamp(20px, 2.4vw, 32px)) 14px;
+  padding: 10px clamp(20px, 2.4vw, 32px);
+  background: var(--ig-indigo);
+  color: #fff;
+}
+.ce[data-skin="indigo"] .ce-facts dd {
+  font-weight: 700;
+  color: var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .cc-calc {
+  border: 2px solid var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .cc-calc-title {
+  color: var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .ce-matrix {
+  background: var(--ig-card);
+  border: 2px solid var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .ce-matrix-verdict {
+  background: var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .ce-summary {
+  border: 2px solid var(--ig-indigo);
+  border-top-width: 2px;
+  background: var(--ig-card);
+  padding-inline: 20px;
+}
+.ce[data-skin="indigo"] .ce-summary .mono {
+  color: var(--ig-indigo);
+}
+.ce[data-skin="indigo"] .ce-bar-fill {
+  background: var(--ig-indigo);
+}
+
+@keyframes ig-dash {
+  from {
+    stroke-dashoffset: 400;
+    opacity: 0;
+  }
+}
+@keyframes ig-fly {
+  from {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  to {
+    offset-distance: 100%;
+  }
+}
+@keyframes ig-pop {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+}
+@keyframes ig-taxi {
+  from {
+    transform: translateX(-12px);
+  }
+}
+
+@media (max-width: 860px) {
+  .ig-cover-body,
+  .ig-panels,
+  .ce[data-skin="indigo"] .ce-contents {
+    grid-template-columns: 1fr;
+  }
+  .ig-panels li + li {
+    border-left: 0;
+    border-top: 2px solid var(--ig-indigo);
+  }
+  .ce[data-skin="indigo"] .ce-contents li:nth-child(odd) {
+    border-right: 0;
+  }
+  .ce[data-skin="indigo"] .ce-option .ce-letter {
+    min-width: 72px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ig-route-dash,
+  .ce[data-skin="indigo"] .ce-route li[data-here] .ce-dot::before {
+    animation: none;
+  }
+  .ig-plane {
+    animation: none;
+    offset-distance: 100%;
+  }
+}
+
+/* Tiles: the highlight stays inside the tile. */
+.ce[data-skin="indigo"] .ce-contents button:hover,
+.ce[data-skin="indigo"] .ce-contents button:focus-visible {
+  box-shadow: none;
+}

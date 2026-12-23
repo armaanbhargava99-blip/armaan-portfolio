@@ -1,0 +1,667 @@
+{
+  "id": "06_DMart",
+  "slug": "06-dmart",
+  "motif": "Shopping trolley",
+  "slideCount": 15,
+  "company": "THE MONTHLY RATION RUN / Q2 FY27",
+  "question": "Chase quick delivery, or keep building low-cost stores?",
+  "period": "Q2 FY27",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Chase quick delivery",
+      "detail": "Open small delivery warehouses and bring orders in minutes.",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "Build more stores",
+      "detail": "Add low-cost stores, including beside crowded metro ones.",
+      "to": 11
+    },
+    {
+      "letter": "C",
+      "title": "Grow planned online orders",
+      "detail": "Make DMart Ready pay with delivery within six hours.",
+      "to": 12
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "DMart",
+        "THE MONTHLY RATION RUN / Q2 FY27",
+        "Chase quick delivery, or keep building low-cost stores?",
+        "9.5% older-store growth",
+        "Sales growth at DMart stores open two years or more, Q2 FY27"
+      ],
+      "links": [
+        {
+          "label": "Open the case",
+          "to": 2
+        }
+      ],
+      "cue": "Ask the room who has done a monthly shop at DMart, and who has ordered groceries in ten minutes.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts Q2 FY27 results, 10 October 2026, as reported by Outlook Business, Goodreturns and JM Financial.",
+          "url": "https://www.outlookbusiness.com/corporate/d-mart-q2-results-profit-rises-85-to-743-cr"
+        },
+        {
+          "label": "www.jmfinancialservices.in",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1736161"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "Your shopping list"
+      ],
+      "links": [
+        {
+          "label": "The problem",
+          "to": 3
+        },
+        {
+          "label": "Data snapshot",
+          "to": 4
+        },
+        {
+          "label": "Possible causes",
+          "to": 5
+        },
+        {
+          "label": "Levers and KPIs",
+          "to": 6
+        },
+        {
+          "label": "Strategy",
+          "to": 7
+        },
+        {
+          "label": "Your part",
+          "to": 8
+        },
+        {
+          "label": "Compare the options",
+          "to": 13
+        },
+        {
+          "label": "Recommendation",
+          "to": 14
+        },
+        {
+          "label": "Start shopping",
+          "to": 3
+        }
+      ],
+      "cue": "Each line is clickable. Follow them in order for a first read. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "Older stores grew faster, but margins slipped",
+        "Business",
+        "DMart sells groceries and household goods at low prices. It had 518 stores on 30 September 2026.",
+        "Pressure",
+        "In big cities, some smaller orders are moving to quick commerce apps. In Q2, costs grew faster than sales.",
+        "Decision",
+        "Where should management put its effort and money over the next 18 months?",
+        "Source: Q2 FY27 results; company call, 28 July 2026."
+      ],
+      "links": [
+        {
+          "label": "Next: the numbers",
+          "to": 4
+        }
+      ],
+      "cue": "Separate the two facts: stores are growing, and profit per rupee of sales fell.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts Q2 FY27 results, 10 October 2026, as reported by Outlook Business, Goodreturns and JM Financial.",
+          "url": "https://www.outlookbusiness.com/corporate/d-mart-q2-results-profit-rises-85-to-743-cr"
+        },
+        {
+          "label": "www.jmfinancialservices.in",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1736161"
+        },
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "Sales grew, but margins slipped",
+        "OLDER-STORE SALES GROWTH",
+        "9.5%",
+        "Q2 FY27, stores open 2+ years",
+        "Q2 FY26: 6.8%",
+        "Established stores are growing faster year on year.",
+        "EBITDA MARGIN",
+        "7.3%",
+        "Q2 FY27, standalone",
+        "Q2 FY26: 7.6%",
+        "EBITDA per ₹100 of sales fell.",
+        "DMART READY LOSS",
+        "₹307 cr",
+        "FY26, online subsidiary",
+        "FY25: ₹247 cr",
+        "Online grocery has not yet paid for itself.",
+        "Sources: Q2 FY27 results; Business Standard, 24 July 2026."
+      ],
+      "links": [
+        {
+          "label": "Next: why",
+          "to": 5
+        }
+      ],
+      "cue": "Note the different periods: two quarterly figures and one full year. Calculations: standalone EBITDA ₹1,403 cr / revenue ₹19,206 cr = 7.3% (year before ₹1,230 cr / ₹16,219 cr = 7.6%). Avenue E-Commerce loss ₹306.53 cr in FY26 against ₹247.37 cr in FY25, on revenue of ₹4,093.61 cr.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts Q2 FY27 results, 10 October 2026, as reported by Outlook Business, Goodreturns and JM Financial.",
+          "url": "https://www.outlookbusiness.com/corporate/d-mart-q2-results-profit-rises-85-to-743-cr"
+        },
+        {
+          "label": "www.jmfinancialservices.in",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1736161"
+        },
+        {
+          "label": "Business Standard, 24 July 2026, Avenue E-Commerce FY26 results.",
+          "url": "https://www.business-standard.com/companies/news/avenue-e-commerce-s-fy26-loss-widens-to-306-53-crore-on-expansion-push-126072401531_1.html"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "What could be squeezing store margins?",
+        "1 aisle",
+        "Full metro stores",
+        "Old, busy stores may have little room to serve more shoppers.",
+        "Would confirm it: queues and flat bills in old stores, but growth at new stores nearby.",
+        "2 aisle",
+        "Small orders moving to apps",
+        "A shopper may still do the monthly run but order top-ups for delivery.",
+        "Would confirm it: fewer visits in dense metros, but steady visits in smaller towns.",
+        "3 aisle",
+        "Costs rising faster",
+        "Wages and running costs can rise faster than sales while prices stay low.",
+        "Would confirm it: cost per ₹100 of sales rising across stores of the same age.",
+        "Explanations to test, not proven causes. Company call, 28 July 2026; ICICI Securities, October 2026."
+      ],
+      "links": [
+        {
+          "label": "Next: what to test",
+          "to": 6
+        }
+      ],
+      "cue": "Management says quick commerce pressure is mainly in large, dense metros.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        },
+        {
+          "label": "ICICI Securities Q2 FY27 note (gross margin pressure, entry-level wage inflation, higher operating expense).",
+          "url": "https://img.etimg.com/photo/134884963.cms"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "Test before spending more",
+        "ACTION",
+        "HOW TO TEST IT",
+        "WHAT TO TRACK",
+        "Open nearby stores",
+        "Add a store beside a crowded one. Check how much revenue shifts from the old store.",
+        "Sales of both stores together; payback",
+        "Six-hour online slots",
+        "Compare cities by orders per delivery area. Do not buy growth if the loss per order widens.",
+        "Contribution per order (what is left after order costs)",
+        "Keep the basket cheap",
+        "Price a monthly basket against apps each week. Check whether discounts erode margins.",
+        "Price gap and gross margin (sales less cost of goods)"
+      ],
+      "links": [
+        {
+          "label": "Next: the plan",
+          "to": 7
+        }
+      ],
+      "cue": "Explain contribution per order once: order margin minus picking, delivery and other costs that come with that order.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "Find the problem store by store, then spend",
+        "1",
+        "Start",
+        "Pick the most crowded metro stores and track visits, basket size and waiting time.",
+        "2",
+        "Test",
+        "Open nearby stores in a few of these clusters and compare them with similar clusters.",
+        "3",
+        "Guard",
+        "Focus online spending on 11 cities. Track loss per order.",
+        "4",
+        "Check",
+        "Compare the price of a monthly basket with app prices every week.",
+        "5",
+        "Expand",
+        "Scale whatever earns back its cost. Stop what does not.",
+        "Proposed plan by the author. The 11 focus cities are from the company call, 28 July 2026."
+      ],
+      "links": [
+        {
+          "label": "Next: your turn",
+          "to": 8
+        }
+      ],
+      "cue": "This is the method. Hold the A, B, C verdict until slide 14.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "Your part",
+        "HYPOTHETICAL SCENARIO",
+        "It is October 2026. You run DMart. Your older stores are growing, but metro shoppers can get milk and snacks in minutes. Your online arm still loses money. You can name one top priority for the next 18 months.",
+        "ON YOUR DESK",
+        "Stores",
+        "518",
+        "Older-store growth",
+        "9.5%",
+        "EBITDA margin",
+        "7.3%",
+        "Online focus cities",
+        "11",
+        "Online loss, FY26",
+        "₹307 cr"
+      ],
+      "links": [
+        {
+          "label": "Review the options",
+          "to": 9
+        }
+      ],
+      "cue": "Give the audience thirty seconds to read the desk note before showing options. The role and the 18 month window are hypothetical. The figures on the desk note are reported.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts Q2 FY27 results, 10 October 2026, as reported by Outlook Business, Goodreturns and JM Financial.",
+          "url": "https://www.outlookbusiness.com/corporate/d-mart-q2-results-profit-rises-85-to-743-cr"
+        },
+        {
+          "label": "www.jmfinancialservices.in",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1736161"
+        },
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        },
+        {
+          "label": "Business Standard, 24 July 2026, Avenue E-Commerce FY26 results.",
+          "url": "https://www.business-standard.com/companies/news/avenue-e-commerce-s-fy26-loss-widens-to-306-53-crore-on-expansion-push-126072401531_1.html"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "Which way should your trolley go?",
+        "Pick one top priority. Click a trolley to see what it buys and what it risks."
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Chase quick delivery",
+          "to": 10
+        },
+        {
+          "label": "Open small delivery warehouses and bring orders in minutes.",
+          "to": 10
+        },
+        {
+          "label": "Choose A",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 11
+        },
+        {
+          "label": "Build more stores",
+          "to": 11
+        },
+        {
+          "label": "Add low-cost stores, including beside crowded metro ones.",
+          "to": 11
+        },
+        {
+          "label": "Choose B",
+          "to": 11
+        },
+        {
+          "label": "C",
+          "to": 12
+        },
+        {
+          "label": "Grow planned online orders",
+          "to": 12
+        },
+        {
+          "label": "Make DMart Ready pay with delivery within six hours.",
+          "to": 12
+        },
+        {
+          "label": "Choose C",
+          "to": 12
+        },
+        {
+          "label": "Compare all",
+          "to": 13
+        }
+      ],
+      "cue": "Ask for a show of hands for A, B and C before clicking. All three get the same space. Choices are hypothetical. DMart told analysts in July 2026 that it is choosing not to play in immediate quick commerce.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "Option A: Chase quick delivery",
+        "What it buys",
+        "A way to win small, urgent orders in big cities.",
+        "When it works",
+        "Dense areas give enough orders per delivery warehouse to cover rent and riders.",
+        "Downside",
+        "A new operating model, built against rivals who started earlier, could drain cash.",
+        "KPI",
+        "Contribution per order after picking and delivery.",
+        "Next question",
+        "Can a low-price basket pay for a rider?",
+        "ONE SMALL ORDER (ILLUSTRATIVE)",
+        "Order value",
+        "₹400",
+        "Margin at 15%",
+        "₹60",
+        "Pick and deliver",
+        "−₹70",
+        "Left over",
+        "−₹10",
+        "Break-even order: ₹70 ÷ 15% = about ₹467. Margin and delivery cost are assumptions, before rent."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "A can work if baskets grow or delivery costs fall. Say which one you expect. Calculation (assumed inputs): ₹400 x 15% = ₹60; ₹60 - ₹70 = -₹10; ₹70 / 0.15 = ₹467. These are not DMart data.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "Option B: Build more stores",
+        "What it buys",
+        "More of the shop DMart already runs well: large baskets at low prices.",
+        "When it works",
+        "New stores fill up, and nearby ones relieve crowded stores without draining them.",
+        "Downside",
+        "Cash is tied up for years. It does not serve the ten-minute order.",
+        "KPI",
+        "Combined cluster sales and years to pay back.",
+        "Next question",
+        "How much of a new store’s sales is new?",
+        "ONE NEW STORE (ILLUSTRATIVE)",
+        "Cost to open",
+        "₹50 cr",
+        "Sales a year",
+        "₹100 cr",
+        "EBITDA at 7%",
+        "₹7 cr",
+        "EBITDA payback proxy",
+        "7.1 years",
+        "If 20% of sales shift from nearby stores at equal margins, incremental EBITDA is ₹5.6 cr (8.9 years). Excludes tax, working capital and maintenance capex."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Management describes about 15% annual store growth as an internal planning number, not a promise. Calculation (assumed inputs): ₹100 cr x 7% = ₹7 cr; ₹50 cr / ₹7 cr = 7.1 years. With 20% cannibalisation: ₹80 cr x 7% = ₹5.6 cr; 50 / 5.6 = 8.9 years. These are not DMart data.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "Option C: Grow planned online orders",
+        "What it buys",
+        "Keeps the monthly shopper who wants delivery, without racing to ten minutes.",
+        "When it works",
+        "Orders per area rise enough to cover picking and transport in each city.",
+        "Downside",
+        "Losses grew as the network widened. Some shoppers will not wait hours.",
+        "KPI",
+        "Loss per order and repeat orders, city by city.",
+        "Beats A and B if",
+        "Metro store growth stalls while online orders turn profitable.",
+        "DMART READY, FY26 (REPORTED)",
+        "Revenue",
+        "₹4,094 cr",
+        "Loss",
+        "₹307 cr",
+        "FY25 loss",
+        "₹247 cr",
+        "Per ₹100",
+        "−₹7.5",
+        "Next question: can 11 focus cities make money before the service spreads again? Management said it wants to cut losses sharply."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Management said cities it left had weak throughput and order density. Calculation: ₹306.53 cr / ₹4,093.61 cr = 7.5%, so about ₹7.50 lost for every ₹100 of revenue.",
+      "sources": [
+        {
+          "label": "Business Standard, 24 July 2026, Avenue E-Commerce FY26 results.",
+          "url": "https://www.business-standard.com/companies/news/avenue-e-commerce-s-fy26-loss-widens-to-306-53-crore-on-expansion-push-126072401531_1.html"
+        },
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "When would each option work?",
+        "What it protects",
+        "Urgent top-up orders",
+        "The monthly store trip",
+        "The planned home delivery",
+        "What it costs",
+        "Warehouses and riders",
+        "Land, buildings and stock",
+        "Picking and transport",
+        "Main risk",
+        "Loses money on small baskets",
+        "New stores take sales from old ones",
+        "Losses widen before orders are dense",
+        "Proof needed",
+        "Each order covers its costs",
+        "New sales, not moved sales",
+        "City-level profit",
+        "Pick it when",
+        "Big baskets shift to instant delivery",
+        "Older stores keep growing",
+        "Store growth stalls and online pays"
+      ],
+      "links": [
+        {
+          "label": "Next: my call",
+          "to": 14
+        },
+        {
+          "label": "A Quick delivery",
+          "to": 10
+        },
+        {
+          "label": "B More stores",
+          "to": 11
+        },
+        {
+          "label": "C Planned online",
+          "to": 12
+        }
+      ],
+      "cue": "Click a column heading to revisit that option.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        },
+        {
+          "label": "Business Standard, 24 July 2026, Avenue E-Commerce FY26 results.",
+          "url": "https://www.business-standard.com/companies/news/avenue-e-commerce-s-fy26-loss-widens-to-306-53-crore-on-expansion-push-126072401531_1.html"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "I’d keep building stores",
+        "MY CALL",
+        "Option B. Grow the store network, and keep online orders small and measured until they pay.",
+        "WHY",
+        "Older-store sales grew 9.5% in Q2. The online subsidiary lost ₹307 cr in FY26.",
+        "BUT",
+        "Old metro stores are filling up and apps are taking smaller orders there. Stores alone will not win those.",
+        "SLOW DOWN IF",
+        "Older-store growth stays under 5% for two quarters, or new stores take over 20% of nearby sales.",
+        "CHANGE MY MIND",
+        "If DMart Ready earns money on each order in its focus cities, I would shift more cash to option C.",
+        "Proposed thresholds: 5% older-store growth and 20% cannibalisation."
+      ],
+      "links": [
+        {
+          "label": "Next: close the bill",
+          "to": 15
+        }
+      ],
+      "cue": "State the call first, then the strongest point against it.",
+      "sources": [
+        {
+          "label": "Avenue Supermarts Q2 FY27 results, 10 October 2026, as reported by Outlook Business, Goodreturns and JM Financial.",
+          "url": "https://www.outlookbusiness.com/corporate/d-mart-q2-results-profit-rises-85-to-743-cr"
+        },
+        {
+          "label": "www.jmfinancialservices.in",
+          "url": "https://www.jmfinancialservices.in/market-news-and-insights/1736161"
+        },
+        {
+          "label": "Business Standard, 24 July 2026, Avenue E-Commerce FY26 results.",
+          "url": "https://www.business-standard.com/companies/news/avenue-e-commerce-s-fy26-loss-widens-to-306-53-crore-on-expansion-push-126072401531_1.html"
+        },
+        {
+          "label": "Avenue Supermarts annual investor and analyst call, 28 July 2026, transcript filed with NSE on 4 August 2026, pages 3, 6, 8, 13, 18, 26, 31 to 32.",
+          "url": "https://nsearchives.nseindia.com/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "",
+      "items": [
+        "Thank you",
+        "YOUR TROLLEY IS AT THE TILL",
+        "What would make you give up the monthly DMart trip for an app?",
+        "YOUR BILL",
+        "Business problem",
+        "1",
+        "Key figures",
+        "3",
+        "Options reviewed",
+        "3",
+        "Your decision",
+        "1"
+      ],
+      "links": [
+        {
+          "label": "Revisit the decision",
+          "to": 9
+        }
+      ],
+      "cue": "Invite one answer and ask what evidence would support it. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    }
+  ]
+}

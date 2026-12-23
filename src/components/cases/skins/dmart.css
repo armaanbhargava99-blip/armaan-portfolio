@@ -1,0 +1,434 @@
+/* ============================================================
+   DMART: the monthly ration run
+   A ruled shopping list, shelf-edge price tags, a drawn trolley and a till receipt.
+   ============================================================ */
+.ce[data-skin="dmart"] {
+  --dm-green: #1f6b37;
+  --dm-green-deep: #154d27;
+  --dm-tag: #ffe27a;
+  --dm-paper: #fffef8;
+  --dm-rule: #cfe0d3;
+  --dm-sans-f: var(--dm-sans), "Work Sans", system-ui, sans-serif;
+  --dm-till-f: var(--dm-till), "Courier Prime", "Courier New", monospace;
+  --dm-zig: linear-gradient(135deg, var(--dm-paper) 6px, transparent 0) 0 0 / 12px 12px repeat-x, linear-gradient(225deg, var(--dm-paper) 6px, transparent 0) 0 0 / 12px 12px repeat-x;
+}
+.ce[data-skin="dmart"] .display,
+.ce[data-skin="dmart"] .ce-title {
+  font-family: var(--dm-sans-f);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.04;
+}
+.ce[data-skin="dmart"] .mono {
+  font-family: var(--dm-till-f);
+  font-weight: 700;
+  font-size: 0.86rem;
+  letter-spacing: 0.04em;
+}
+.ce[data-skin="dmart"] .ce-tag {
+  border-color: var(--dm-green);
+  color: var(--dm-green);
+}
+
+/* Route bar: the aisle, with a trolley at your position */
+.ce[data-skin="dmart"] .ce-dot svg {
+  display: none;
+}
+.ce[data-skin="dmart"] .ce-dot::before {
+  width: 10px;
+  height: 10px;
+  border-radius: 0;
+  border: 2px solid var(--dm-rule);
+  background: var(--dm-paper);
+}
+.ce[data-skin="dmart"] .ce-route li[data-done] .ce-dot::before {
+  background: var(--dm-green);
+  border-color: var(--dm-green);
+  /* a ticked box */
+  clip-path: none;
+}
+.ce[data-skin="dmart"] .ce-route li[data-here] .ce-dot::before {
+  width: 22px;
+  height: 16px;
+  border: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 16'%3E%3Cpath d='M1 2h3l2.5 8h11l2-6H5' fill='none' stroke='%231f6b37' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='8' cy='14' r='1.6' fill='%231f6b37'/%3E%3Ccircle cx='16' cy='14' r='1.6' fill='%231f6b37'/%3E%3C/svg%3E") center / contain no-repeat;
+  animation: dm-roll 700ms var(--ease-out);
+}
+
+/* ---------- Cover ---------- */
+.dm-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 56px);
+  min-height: min(72svh, 700px);
+  padding: clamp(24px, 4vw, 64px);
+  background: var(--dm-paper);
+  border-top: 10px solid var(--dm-green);
+}
+.dm-cover-copy {
+  display: grid;
+  gap: clamp(14px, 2vw, 24px);
+}
+.dm-kicker {
+  font-family: var(--dm-till-f);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dm-green);
+}
+.dm-wordmark {
+  margin: 0;
+  font-family: var(--dm-sans-f);
+  font-weight: 800;
+  font-size: clamp(4rem, 2rem + 8vw, 9.4rem);
+  line-height: 0.86;
+  letter-spacing: -0.05em;
+  color: var(--dm-green);
+}
+.dm-cover-q {
+  max-width: 22ch;
+  font-family: var(--dm-sans-f);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 1rem + 1.1vw, 2rem);
+  line-height: 1.25;
+}
+.dm-by {
+  color: var(--cs-soft);
+}
+.dm-cover-art {
+  position: relative;
+}
+.dm-trolley {
+  width: 100%;
+  max-width: 460px;
+  overflow: visible;
+}
+.dm-trolley-frame,
+.dm-trolley-grid {
+  fill: none;
+  stroke: var(--cs-ink);
+  stroke-width: 5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-dasharray: 900;
+  stroke-dashoffset: 900;
+  animation: dm-draw 1400ms var(--ease-out) forwards;
+}
+.dm-trolley-grid {
+  stroke-width: 2;
+  stroke: #8aa491;
+  animation-delay: 400ms;
+}
+.dm-trolley-bag {
+  fill: var(--dm-green);
+  animation: dm-drop 700ms 900ms cubic-bezier(0.3, 1.3, 0.5, 1) both;
+}
+.dm-trolley-bag-2 {
+  fill: #e6b31e;
+  animation-delay: 1050ms;
+}
+.dm-trolley-bag-3 {
+  fill: #c9512b;
+  animation-delay: 1200ms;
+}
+.dm-trolley-wheel {
+  fill: var(--cs-ink);
+}
+.dm-cover-tag {
+  position: relative;
+  width: fit-content;
+  max-width: 320px;
+  margin: 8px 0 0 auto;
+  transform: rotate(-3deg);
+  animation: dm-drop 700ms 1400ms cubic-bezier(0.3, 1.3, 0.5, 1) both;
+}
+
+/* ---------- Shelf-edge price tags ---------- */
+.dm-tag {
+  display: grid;
+  gap: 6px;
+  padding: 14px 18px 16px;
+  background: var(--dm-tag);
+  color: #1d2a1f;
+  border-left: 10px solid var(--dm-green);
+  box-shadow: 0 8px 18px -12px rgba(20, 40, 20, 0.5);
+}
+.dm-tag-l {
+  font-family: var(--dm-sans-f);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dm-tag-v {
+  font-family: var(--dm-sans-f);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 1.4rem + 2.6vw, 3.8rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.dm-tag-t {
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+.dm-shelf .dm-tags {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2.4vw, 30px);
+  margin: 0;
+  padding: 0 0 22px;
+  list-style: none;
+}
+.dm-shelf .dm-tags::after {
+  /* the shelf edge */
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 12px;
+  background: linear-gradient(180deg in oklab, #d5d9cf, color-mix(in oklab, #d5d9cf 87%, #aeb4a8) 25%, color-mix(in oklab, #d5d9cf 50%, #aeb4a8) 50%, color-mix(in oklab, #d5d9cf 13%, #aeb4a8) 75%, #aeb4a8); /* eased, not linear */
+}
+.dm-tags li[data-build="off"] > * {
+  visibility: visible;
+}
+.dm-tags li[data-build="off"] .dm-tag > * {
+  visibility: hidden;
+}
+.ce-stage .dm-tags li[data-build="on"] > * {
+  animation: dm-flip 700ms cubic-bezier(0.2, 0.9, 0.3, 1.1) both;
+  transform-origin: 50% 0;
+}
+
+/* ---------- Default stages, restyled ---------- */
+/* Contents: a ruled shopping list with tick boxes */
+.ce[data-skin="dmart"] .ce-contents {
+  padding: 8px clamp(16px, 3vw, 36px);
+  background: var(--dm-paper);
+  border: 0;
+  border-left: 3px double #e3a6a6;
+}
+.ce[data-skin="dmart"] .ce-contents button {
+  grid-template-columns: 28px 44px 1fr 20px;
+  border-bottom: 1px solid var(--dm-rule);
+}
+.ce[data-skin="dmart"] .ce-contents button::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--dm-green);
+}
+.ce[data-skin="dmart"] .ce-contents button:hover::before {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3 9l4 4 8-9' fill='none' stroke='%231f6b37' stroke-width='2.6'/%3E%3C/svg%3E") center / 100% no-repeat;
+}
+.ce[data-skin="dmart"] .ce-contents-l {
+  font-family: var(--dm-sans-f);
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+.ce[data-skin="dmart"] .ce-reveal li {
+  background: var(--dm-paper);
+  border-top: 4px solid var(--dm-green);
+}
+.ce[data-skin="dmart"] .ce-reveal-l {
+  color: var(--dm-green);
+}
+.ce[data-skin="dmart"] .ce-reveal p {
+  font-size: 1.15rem;
+}
+.ce[data-skin="dmart"] .ce-table thead th {
+  color: var(--dm-green);
+}
+.ce[data-skin="dmart"] .ce-table tbody th {
+  font-family: var(--dm-sans-f);
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+.ce[data-skin="dmart"] .ce-steps li {
+  padding-left: 0;
+  grid-template-columns: 64px 1fr;
+  font-size: 1.15rem;
+}
+.ce[data-skin="dmart"] .ce-steps .display {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: var(--dm-green);
+  color: var(--dm-paper);
+  font-size: 1.3rem;
+}
+.ce[data-skin="dmart"] .ce-option-t,
+.ce[data-skin="dmart"] .ce-col h3,
+.ce[data-skin="dmart"] .ce-summary h3 {
+  font-family: var(--dm-sans-f);
+  font-weight: 800;
+}
+.ce[data-skin="dmart"] .ce-letter {
+  font-family: var(--dm-sans-f);
+  font-weight: 800;
+}
+/* Desk note as a list pinned to the clipboard */
+.ce[data-skin="dmart"] .ce-facts {
+  background: var(--dm-paper);
+  border: 0;
+  border-top: 10px solid var(--dm-green);
+}
+.ce[data-skin="dmart"] .ce-facts dd {
+  font-family: var(--dm-sans-f);
+  font-weight: 800;
+}
+/* Every worked calculation is a till receipt */
+.ce[data-skin="dmart"] .cc-calc {
+  position: relative;
+  max-width: 420px;
+  padding-bottom: 34px;
+  background: var(--dm-paper);
+  border: 0;
+  box-shadow: 0 14px 30px -20px rgba(20, 40, 20, 0.55);
+  font-family: var(--font-mono);
+}
+.ce[data-skin="dmart"] .cc-calc::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -12px;
+  height: 12px;
+  background: var(--dm-zig);
+  transform: rotate(180deg);
+}
+.ce[data-skin="dmart"] .cc-calc-lines div {
+  border-bottom: 0;
+  padding: 5px 0;
+}
+.ce[data-skin="dmart"] .cc-calc-result {
+  border-top: 2px dashed #1d2a1f;
+}
+.ce[data-skin="dmart"] .cc-calc-result strong {
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+.ce[data-skin="dmart"] .ce-matrix-verdict {
+  background: var(--dm-green);
+}
+.ce[data-skin="dmart"] .ce-summary .mono {
+  color: var(--dm-green);
+}
+.ce[data-skin="dmart"] .cc-cell-fill {
+  background: var(--dm-green);
+}
+.ce[data-skin="dmart"] .cc-big {
+  font-family: var(--dm-sans-f);
+  font-weight: 800;
+  color: var(--dm-green);
+}
+
+/* ---------- Close: the bill ---------- */
+.dm-end {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: start;
+  padding-block: clamp(8px, 3vw, 40px);
+}
+.dm-end-copy {
+  display: grid;
+  gap: 22px;
+}
+.dm-receipt {
+  position: relative;
+  padding: 26px 26px 36px;
+  background: var(--dm-paper);
+  font-family: var(--dm-till-f);
+  box-shadow: 0 14px 30px -20px rgba(20, 40, 20, 0.55);
+  animation: dm-print 900ms 200ms var(--ease-out) both;
+  transform-origin: 50% 0;
+}
+.dm-receipt::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -12px;
+  height: 12px;
+  background: var(--dm-zig);
+  transform: rotate(180deg);
+}
+.dm-receipt-h,
+.dm-receipt-f {
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.dm-receipt dl {
+  margin: 16px 0;
+  padding: 12px 0;
+  border-block: 2px dashed #1d2a1f;
+}
+.dm-receipt dl div {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+.dm-receipt dd {
+  margin: 0;
+}
+
+@keyframes dm-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes dm-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+}
+@keyframes dm-flip {
+  from {
+    opacity: 0;
+    transform: rotateX(-70deg);
+  }
+}
+@keyframes dm-roll {
+  from {
+    transform: translateX(-10px);
+  }
+}
+@keyframes dm-print {
+  from {
+    opacity: 0;
+    transform: translateY(-24px) scaleY(0.92);
+  }
+}
+
+@media (max-width: 860px) {
+  .dm-cover,
+  .dm-end {
+    grid-template-columns: 1fr;
+  }
+  .dm-shelf .dm-tags {
+    grid-template-columns: 1fr;
+  }
+  .dm-cover-tag {
+    max-width: 280px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dm-trolley-frame,
+  .dm-trolley-grid {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .dm-trolley-bag,
+  .dm-cover-tag,
+  .dm-receipt,
+  .ce[data-skin="dmart"] .ce-route li[data-here] .ce-dot::before {
+    animation: none;
+  }
+}

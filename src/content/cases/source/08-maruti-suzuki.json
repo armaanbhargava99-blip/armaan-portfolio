@@ -1,0 +1,662 @@
+{
+  "id": "08_Maruti_Suzuki",
+  "slug": "08-maruti-suzuki",
+  "motif": "Automotive assembly line",
+  "slideCount": 15,
+  "company": "BUILT ON THE LINE",
+  "question": "Demand is outpacing supply. Which cars should Maruti build first?",
+  "period": "",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Small cars first",
+      "detail": "Serve first-time buyers: Alto, WagonR, Swift, Dzire.",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "SUVs first",
+      "detail": "Put the extra capacity into Brezza, Fronx, Victoris and more.",
+      "to": 11
+    },
+    {
+      "letter": "C",
+      "title": "Exports and EVs first",
+      "detail": "Put the e Vitara and overseas orders ahead of the home queue.",
+      "to": 12
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "Maruti Suzuki",
+        "BUILT ON THE LINE",
+        "Demand is outpacing supply. Which cars should Maruti build first?"
+      ],
+      "links": [
+        {
+          "label": "Open the case",
+          "to": 2
+        }
+      ],
+      "cue": "Say: this car is empty now. We build it as we go. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "Factory map: pick a station"
+      ],
+      "links": [
+        {
+          "label": "The problem",
+          "to": 3
+        },
+        {
+          "label": "Three readings",
+          "to": 4
+        },
+        {
+          "label": "Why the queue",
+          "to": 5
+        },
+        {
+          "label": "What to test",
+          "to": 6
+        },
+        {
+          "label": "The plan",
+          "to": 7
+        },
+        {
+          "label": "Your part",
+          "to": 8
+        },
+        {
+          "label": "Compare lanes",
+          "to": 13
+        },
+        {
+          "label": "My build sheet",
+          "to": 14
+        },
+        {
+          "label": "Start the line",
+          "to": 3
+        }
+      ],
+      "cue": "Every station is a link. Factory map returns here. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "Demand is outpacing supply",
+        "BUSINESS",
+        "Maruti Suzuki is India’s largest carmaker, with 40.8% of passenger vehicle sales in Q2 FY27.",
+        "PRESSURE",
+        "About 2.7 lakh orders were pending in October; operating profit fell as costs rose.",
+        "DECISION",
+        "What gets first call on the new factory capacity over the next 18 months?",
+        "THE QUEUE",
+        "Maruti Q2 FY27 results and earnings call, October 2026."
+      ],
+      "links": [
+        {
+          "label": "Next: read the dials",
+          "to": 4
+        }
+      ],
+      "cue": "State the decision slowly. The call transcript also contains a figure of 1.7 lakh in a later exchange. The 2.7 lakh figure is the one stated in the opening remarks.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki, financial results for Q2 and H1 FY 2026-27, October 2026.",
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/october/maruti-suzuki-india-limited-financial-results-q2-and-h1-fy-2026-27"
+        },
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "Three measures of demand and profit",
+        "2.7 lakh",
+        "orders pending, October",
+        "Up from about 2 lakh at the end of September. Roughly six weeks of domestic sales at the Q2 rate.",
+        "51%",
+        "first-time car buyers",
+        "About half are first-time buyers, according to management.",
+        "−17%",
+        "operating profit, Q2",
+        "₹2,804 cr against ₹3,382 cr, even with record sales.",
+        "Q2 FY27 results and call. Scale check: 2.7 lakh ÷ ~1.96 lakh monthly domestic sales (including OEM sales)."
+      ],
+      "links": [
+        {
+          "label": "Next: why the queue",
+          "to": 5
+        }
+      ],
+      "cue": "The queue is the opportunity, the profit fall is the limit. Domestic wholesales of about 5.65 lakh in Q2 give 1.88 lakh a month. 2.7 / 1.88 = 1.4 months. Operating EBIT: INR 28,037 million against INR 33,820 million, a fall of 17.1%.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki, financial results for Q2 and H1 FY 2026-27, October 2026.",
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/october/maruti-suzuki-india-limited-financial-results-q2-and-h1-fy-2026-27"
+        },
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "Why are orders outpacing supply?",
+        "1",
+        "Demand jumped",
+        "A GST cut in September 2025 made small cars cheaper, and buyers came back.",
+        "Check: do orders hold once the tax cut is old news?",
+        "2",
+        "Supply is catching up",
+        "Two new lines added 5 lakh cars a year of capacity and are still ramping up.",
+        "Check: monthly output from the new lines.",
+        "3",
+        "Costs squeeze the gain",
+        "Commodities and the rupee ate into margin, so more volume did not mean more profit.",
+        "Check: margin per car, quarter by quarter.",
+        "Q2 FY27 call (capacity, costs); Trade Brains on the GST cut."
+      ],
+      "links": [
+        {
+          "label": "Next: what to test",
+          "to": 6
+        }
+      ],
+      "cue": "Three causes, three checks.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        },
+        {
+          "label": "Trade Brains, article on Maruti and small cars (end-March 2026 pending orders by segment), December 2026.",
+          "url": "https://tradebrains.in/premium/is-maruti-suzuki-still-dependent-on-small-cars-to-succeed-12840705"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "Three things to try before locking the mix",
+        "ACTION",
+        "FAIR TEST",
+        "WHAT TO TRACK",
+        "Sort the queue by model",
+        "Each month, split waiting orders by small car, SUV and fuel type.",
+        "Waiting weeks per model",
+        "Keep lines flexible",
+        "On one new line, switch the mix monthly to follow real orders.",
+        "Cancellations and changeover time",
+        "Price with care",
+        "Try small price rises on a few variants in some regions.",
+        "Bookings and margin per car"
+      ],
+      "links": [
+        {
+          "label": "Next: the plan",
+          "to": 7
+        }
+      ],
+      "cue": "These tests work whichever lane you pick.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "A plan for allocating capacity",
+        "1. Count",
+        "Split the order queue by model before committing capacity.",
+        "Month 1",
+        "2. Allot",
+        "Give each line a first claim and a backup model.",
+        "Months 1 to 3",
+        "3. Ramp",
+        "Bring the new lines to steady output without quality slips.",
+        "Months 3 to 12",
+        "4. Review",
+        "Compare queue, margin and market share every quarter.",
+        "Quarterly",
+        "5. Reset",
+        "Keep the mix or move capacity to where orders are.",
+        "Month 18",
+        "Proposed plan by the author."
+      ],
+      "links": [
+        {
+          "label": "Next: your part",
+          "to": 8
+        }
+      ],
+      "cue": "Do not reveal your lane yet. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "Your part",
+        "HYPOTHETICAL SCENARIO",
+        "It is December 2026 and you plan production at Maruti. Orders are piling up and new lines are still ramping. One group of cars gets first claim on the extra capacity for 18 months.",
+        "Capacity a year",
+        "29 lakh, after 5 lakh added",
+        "Orders pending, October",
+        "about 2.7 lakh",
+        "Cars and compacts, November",
+        "93,073, up 9%",
+        "SUVs and MPVs, November",
+        "84,776, up 17%",
+        "Exports, November",
+        "35,319, down 23%",
+        "Small cars in queue, March",
+        "about 1.3 of 1.9 lakh",
+        "Q2 results and call; November sales release; Outlook Business; Trade Brains."
+      ],
+      "links": [
+        {
+          "label": "See the three lanes",
+          "to": 9
+        }
+      ],
+      "cue": "Give thirty seconds to read. The role and 18 month window are hypothetical. Growth: 93,073 against 85,273; 84,776 against 72,498; 35,319 exports.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki, financial results for Q2 and H1 FY 2026-27, October 2026.",
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/october/maruti-suzuki-india-limited-financial-results-q2-and-h1-fy-2026-27"
+        },
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        },
+        {
+          "label": "Maruti Suzuki November 2026 sales, released 1 December 2026, as reported by RushLane.",
+          "url": "https://www.rushlane.com/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline-12562469.html"
+        },
+        {
+          "label": "Trade Brains, article on Maruti and small cars (end-March 2026 pending orders by segment), December 2026.",
+          "url": "https://tradebrains.in/premium/is-maruti-suzuki-still-dependent-on-small-cars-to-succeed-12840705"
+        },
+        {
+          "label": "Outlook Business, Maruti capacity roadmap from 29 lakh to 40 lakh units, September 2026.",
+          "url": "https://www.outlookbusiness.com/news/40-lakh-cars-7-new-suvs-more-evs-inside-maruti-suzukis-77500-cr-growth-plan"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "Three lanes. Which one goes first?"
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Small cars first",
+          "to": 10
+        },
+        {
+          "label": "Serve first-time buyers: Alto, WagonR, Swift, Dzire.",
+          "to": 10
+        },
+        {
+          "label": "Choose A",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 11
+        },
+        {
+          "label": "SUVs first",
+          "to": 11
+        },
+        {
+          "label": "Put the extra capacity into Brezza, Fronx, Victoris and more.",
+          "to": 11
+        },
+        {
+          "label": "Choose B",
+          "to": 11
+        },
+        {
+          "label": "C",
+          "to": 12
+        },
+        {
+          "label": "Exports and EVs first",
+          "to": 12
+        },
+        {
+          "label": "Put the e Vitara and overseas orders ahead of the home queue.",
+          "to": 12
+        },
+        {
+          "label": "Choose C",
+          "to": 12
+        },
+        {
+          "label": "Compare all",
+          "to": 13
+        }
+      ],
+      "cue": "Ask for a show of hands before clicking. All three choices are hypothetical and get equal space. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "Lane A: small cars first",
+        "What it buys",
+        "Faster delivery to first-time buyers, where Maruti is strongest.",
+        "When it works",
+        "Small cars still make up most of the queue.",
+        "Downside",
+        "SUV buyers wait longer and may go to rivals.",
+        "KPI",
+        "Waiting weeks for small cars, and cancellations.",
+        "Next question",
+        "Do small cars still dominate the queue today?",
+        "Time for one new line to equal the queue",
+        "13 months",
+        "2.7 lakh ÷ 2.5 lakh a year",
+        "If all its output served waiting orders and no new ones arrived. A simple scale check, not a delivery forecast.",
+        "Illustrative calculation from reported figures."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "The queue is large even against a whole new line. 2.7 / 2.5 x 12 = 13.0 months. A simplification: the queue covers many models and new orders keep arriving.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "Lane B: SUVs first",
+        "What it buys",
+        "More supply where growth has been faster.",
+        "When it works",
+        "SUV orders lead the queue and hold their margin.",
+        "Downside",
+        "First-time small car buyers wait or walk away.",
+        "KPI",
+        "SUV market share and margin per car.",
+        "Next question",
+        "Are SUVs really more profitable for Maruti?",
+        "Extra SUVs and MPVs sold, November",
+        "+12,278",
+        "84,776 − 72,498",
+        "Cars and compacts added 7,800 in the same month. One month is a signal, not a trend.",
+        "November 2026 sales against November 2025."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "The strongest case against my lane. Q2 small car sales rose 35.9% and SUV sales 68.2%. Maruti did not compare margins by segment on the pages used.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki November 2026 sales, released 1 December 2026, as reported by RushLane.",
+          "url": "https://www.rushlane.com/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline-12562469.html"
+        },
+        {
+          "label": "Maruti Suzuki, financial results for Q2 and H1 FY 2026-27, October 2026.",
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/october/maruti-suzuki-india-limited-financial-results-q2-and-h1-fy-2026-27"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "Lane C: exports and EVs first",
+        "What it buys",
+        "A wider market and an early EV position.",
+        "When it works",
+        "Shipping is smooth and overseas orders are firm.",
+        "Downside",
+        "Home buyers wait, and exports face shipping and duty shocks.",
+        "KPI",
+        "Export units, e Vitara deliveries and margin.",
+        "Beats A and B if",
+        "The home queue fades and export orders grow.",
+        "Exports as a share of Q2 sales",
+        "15.5%",
+        "1,08,119 ÷ 6,96,654",
+        "Exports slipped 2% in Q2 and 23% in November, so this lane leans on the weaker channel today.",
+        "Q2 FY27 results; November 2026 sales."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Exports matter, but they are not the queue.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki, financial results for Q2 and H1 FY 2026-27, October 2026.",
+          "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/october/maruti-suzuki-india-limited-financial-results-q2-and-h1-fy-2026-27"
+        },
+        {
+          "label": "Maruti Suzuki November 2026 sales, released 1 December 2026, as reported by RushLane.",
+          "url": "https://www.rushlane.com/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline-12562469.html"
+        },
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "When would each option work?",
+        "Protects",
+        "First-time buyers",
+        "The faster segment",
+        "A wider market",
+        "Costs",
+        "SUV waiting time",
+        "Small car waiting time",
+        "Home waiting time",
+        "Main risk",
+        "Demand cools",
+        "Rivals are strong",
+        "Trade shocks",
+        "Proof needed",
+        "Queue is mostly small cars",
+        "SUV margin is higher",
+        "Firm overseas orders",
+        "Pick it when",
+        "Small car queue is long",
+        "SUV queue leads",
+        "Home queue fades"
+      ],
+      "links": [
+        {
+          "label": "A Small cars",
+          "to": 10
+        },
+        {
+          "label": "B SUVs",
+          "to": 11
+        },
+        {
+          "label": "C Exports and EVs",
+          "to": 12
+        },
+        {
+          "label": "Next: my build sheet",
+          "to": 14
+        }
+      ],
+      "cue": "Read one row across.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        },
+        {
+          "label": "Maruti Suzuki November 2026 sales, released 1 December 2026, as reported by RushLane.",
+          "url": "https://www.rushlane.com/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline-12562469.html"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "My build sheet: lane A",
+        "MY CALL",
+        "A. Give small cars first claim on the extra capacity.",
+        "WHY",
+        "Half of buyers are first-timers, and small cars were about 68% of the March queue.",
+        "AGAINST IT",
+        "The queue split dates to March. Utility vehicle sales grew faster in November.",
+        "I WOULD STOP IF",
+        "small cars fall below half of waiting orders for two months in a row.",
+        "I WOULD SWITCH TO C IF",
+        "the home queue clears and firm export orders fill the lines better.",
+        "PASSED WITH CHECKS",
+        "March backlog mix: 1.3 ÷ 1.9 lakh (management, April 2026). Proposed stop threshold."
+      ],
+      "links": [
+        {
+          "label": "Next: roll it out",
+          "to": 15
+        }
+      ],
+      "cue": "Say the call, then what is against it.",
+      "sources": [
+        {
+          "label": "Maruti Suzuki Q2 FY27 earnings call transcript, October 2026.",
+          "url": "https://alphastreet.com/india/maruti-suzuki-india-limited-maruti-q2-2027-earnings-call-transcript/"
+        },
+        {
+          "label": "and",
+          "url": "https://stockanalysis.com/quote/nse/MARUTI/transcripts/721337-q2-26-27/"
+        },
+        {
+          "label": "Trade Brains, article on Maruti and small cars (end-March 2026 pending orders by segment), December 2026.",
+          "url": "https://tradebrains.in/premium/is-maruti-suzuki-still-dependent-on-small-cars-to-succeed-12840705"
+        },
+        {
+          "label": "Maruti Suzuki November 2026 sales, released 1 December 2026, as reported by RushLane.",
+          "url": "https://www.rushlane.com/maruti-suzuki-sales-nov-2026-domestic-grows-exports-decline-12562469.html"
+        },
+        {
+          "label": "CAFE-3 fuel efficiency rules, April 2027 to March 2032.",
+          "url": "https://www.autocarpro.in/news/cafe-iii-eases-small-car-burden-through-flatter-target-curve-134989"
+        },
+        {
+          "label": "and",
+          "url": "https://www.5paisa.com/blog/cafe-3-norms-finalised-without-separate-relief-for-small-cars-new-rules-from-april-2027"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "",
+      "items": [
+        "Thank you",
+        "If you were waiting for your first car, how many weeks would you give it?"
+      ],
+      "links": [
+        {
+          "label": "Revisit the decision",
+          "to": 9
+        }
+      ],
+      "cue": "Invite one answer and ask why. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    }
+  ]
+}

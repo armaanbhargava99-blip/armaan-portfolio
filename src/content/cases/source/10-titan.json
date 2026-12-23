@@ -1,0 +1,631 @@
+{
+  "id": "10_Titan",
+  "slug": "10-titan",
+  "motif": "Jeweller’s loupe",
+  "slideCount": 15,
+  "company": "UNDER THE LOUPE",
+  "question": "How hard should Titan push lab-grown diamonds without hurting Tanishq?",
+  "period": "",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Go national now",
+      "detail": "Open beYon across many cities and claim the category early.",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "Prove it city by city",
+      "detail": "Build a few clusters, measure switching, then decide.",
+      "to": 11
+    },
+    {
+      "letter": "C",
+      "title": "Hold back",
+      "detail": "Keep beYon very small and put effort behind natural diamonds.",
+      "to": 12
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "Titan",
+        "UNDER THE LOUPE",
+        "How hard should Titan push lab-grown diamonds without hurting Tanishq?"
+      ],
+      "links": [
+        {
+          "label": "Open the case",
+          "to": 2
+        }
+      ],
+      "cue": "Ask: could you tell a lab-grown diamond from a mined one by looking?",
+      "sources": [
+        {
+          "label": "Titan beYon investor call, January 2026, summary (price erosion, no exchange value on lab-grown stones).",
+          "url": "https://quartr.com/events/titan-company-limited-titan-investor-update_3eljXSvl"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "Choose a stone to inspect"
+      ],
+      "links": [
+        {
+          "label": "The problem",
+          "to": 3
+        },
+        {
+          "label": "Three measurements",
+          "to": 4
+        },
+        {
+          "label": "Possible flaws",
+          "to": 5
+        },
+        {
+          "label": "What to test",
+          "to": 6
+        },
+        {
+          "label": "The cut",
+          "to": 7
+        },
+        {
+          "label": "Your part",
+          "to": 8
+        },
+        {
+          "label": "Compare settings",
+          "to": 13
+        },
+        {
+          "label": "The certificate",
+          "to": 14
+        },
+        {
+          "label": "Pick up the glass",
+          "to": 3
+        }
+      ],
+      "cue": "Every stone is a link. Back to the tray returns here. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "A new diamond category for Titan",
+        "BUSINESS",
+        "Titan sells jewellery through Tanishq, Mia, Zoya and CaratLane. In December 2025 it added beYon, for lab-grown diamonds.",
+        "PRESSURE",
+        "Lab-grown stones are drawing players and some existing diamond buyers. Tanishq’s natural diamonds are what could be affected.",
+        "DECISION",
+        "How hard should Titan push beYon over the next 18 months?",
+        "Titan Q2 FY27 call, 5 November 2026; beYon launch, December 2025."
+      ],
+      "links": [
+        {
+          "label": "Next: measure it",
+          "to": 4
+        }
+      ],
+      "cue": "State the decision slowly. Management said existing diamond buyers are also experimenting with lab-grown stones (call page 14).",
+      "sources": [
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        },
+        {
+          "label": "Titan beYon investor call, January 2026, summary (price erosion, no exchange value on lab-grown stones).",
+          "url": "https://quartr.com/events/titan-company-limited-titan-investor-update_3eljXSvl"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "Three measurements under the glass",
+        "₹17,495 cr",
+        "Jewellery revenue, Q2 FY27, ex bullion/digi-gold",
+        "Up 24% on a year earlier. The core business is strong.",
+        "Flat",
+        "Buyer growth at Tanishq, Mia and Zoya, Q2",
+        "It was 5% in Q1. Average purchase value helped drive growth.",
+        "6.5%",
+        "Estimated India lab-grown share, 2025",
+        "About $400 million of $6.2 billion. Still a small slice.",
+        "Titan Q2 results and call; Wazir Advisors estimate. 6.5% is 400 ÷ 6,200."
+      ],
+      "links": [
+        {
+          "label": "Next: look for flaws",
+          "to": 5
+        }
+      ],
+      "cue": "Flat buyer growth is the reason a new entry brand is tempting. Management linked weaker buyer growth to the festive calendar and coin buying, and said lab-grown traction was not a reason for it. 400 / 6,200 = 6.5%.",
+      "sources": [
+        {
+          "label": "Titan Company Q2 FY27 results, 5 November 2026.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Financial%20Results.pdf"
+        },
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        },
+        {
+          "label": "Wazir Advisors estimates as reported by Outlook Business, December 2025: diamond jewellery market about $6.2 billion in 2025, lab-grown about $400 million, expected near $600 million by FY28.",
+          "url": "https://www.outlookbusiness.com/news/titan-to-enter-lab-grown-diamond-with-brand-name-beyon"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "Three risks for beYon",
+        "1",
+        "2",
+        "3",
+        "1",
+        "Prices keep falling",
+        "Management highlighted falling lab-grown prices.",
+        "Check: average selling price, quarter by quarter.",
+        "2",
+        "Old buyers switch",
+        "Existing diamond buyers are also trying lab-grown stones.",
+        "Check: ask beYon buyers what they would have bought.",
+        "3",
+        "A crowded counter",
+        "Many players are in, and more are expected.",
+        "Check: discounts needed to win a sale.",
+        "Risks to test, not proven faults. beYon call, January 2026; Q2 FY27 call, pages 14 and 16."
+      ],
+      "links": [
+        {
+          "label": "Next: what to test",
+          "to": 6
+        }
+      ],
+      "cue": "Point at each red mark in turn.",
+      "sources": [
+        {
+          "label": "Titan beYon investor call, January 2026, summary (price erosion, no exchange value on lab-grown stones).",
+          "url": "https://quartr.com/events/titan-company-limited-titan-investor-update_3eljXSvl"
+        },
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "Three tests before a national launch",
+        "ACTION",
+        "FAIR TEST",
+        "WHAT TO TRACK",
+        "Place stores apart and side by side",
+        "Open some beYon stores near a Tanishq and some away, in similar areas.",
+        "Tanishq studded sales near each",
+        "Ask every buyer",
+        "Record whether this is a first diamond and what else was considered.",
+        "Share of first-time buyers and switchers",
+        "Sell on design, not price",
+        "Run design-led ranges without extra discounts in half the stores.",
+        "Selling price and margin per piece"
+      ],
+      "links": [
+        {
+          "label": "Next: the plan",
+          "to": 7
+        }
+      ],
+      "cue": "Explain that the side-by-side comparison is what shows switching.",
+      "sources": [
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        },
+        {
+          "label": "Titan Q4 FY26 earnings call, May 2026, transcript summary (beYon store plan and national launch).",
+          "url": "https://gloom.sh/stocks/titan:nse/transcripts/q4-2026"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "A staged rollout for beYon",
+        "1. Measure",
+        "Set the switching and first-buyer questions before opening more.",
+        "Month 1",
+        "2. Cluster",
+        "Test 10–12 stores in two or three cities.",
+        "Months 1 to 6",
+        "3. Separate",
+        "Keep name, design and stores clearly apart from Tanishq.",
+        "From now",
+        "4. Judge",
+        "Compare new buyers, switching and margin.",
+        "Month 12",
+        "5. Decide",
+        "Go national, hold, or pull back.",
+        "Month 18",
+        "Proposed plan by the author. The 10 to 12 store plan was stated in May 2026."
+      ],
+      "links": [
+        {
+          "label": "Next: your part",
+          "to": 8
+        }
+      ],
+      "cue": "Do not reveal your setting yet.",
+      "sources": [
+        {
+          "label": "Titan Q4 FY26 earnings call, May 2026, transcript summary (beYon store plan and national launch).",
+          "url": "https://gloom.sh/stocks/titan:nse/transcripts/q4-2026"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "Your part",
+        "HYPOTHETICAL SCENARIO",
+        "It is November 2026 and you run Titan. Jewellery sales are strong, buyer growth has stalled, and beYon is under a year old. You can set one course for beYon for the next 18 months.",
+        "Jewellery, Q2",
+        "₹17,495 cr",
+        "Studded growth",
+        "low 30s %",
+        "Buyer growth",
+        "flat",
+        "Jewellery EBIT margin, adjusted",
+        "11.1%",
+        "beYon stores added",
+        "4 in Q2",
+        "Lab-grown share",
+        "about 6.5%",
+        "Titan Q2 FY27 results and call; Wazir Advisors. Margin excludes customs-duty gains."
+      ],
+      "links": [
+        {
+          "label": "See the settings",
+          "to": 9
+        }
+      ],
+      "cue": "Give thirty seconds to read. The role and 18 month window are hypothetical.",
+      "sources": [
+        {
+          "label": "Titan Company Q2 FY27 results, 5 November 2026.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Financial%20Results.pdf"
+        },
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        },
+        {
+          "label": "Wazir Advisors estimates as reported by Outlook Business, December 2025: diamond jewellery market about $6.2 billion in 2025, lab-grown about $400 million, expected near $600 million by FY28.",
+          "url": "https://www.outlookbusiness.com/news/titan-to-enter-lab-grown-diamond-with-brand-name-beyon"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "One stone, three settings. Which do you choose?"
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Go national now",
+          "to": 10
+        },
+        {
+          "label": "Open beYon across many cities and claim the category early.",
+          "to": 10
+        },
+        {
+          "label": "Choose A",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 11
+        },
+        {
+          "label": "Prove it city by city",
+          "to": 11
+        },
+        {
+          "label": "Build a few clusters, measure switching, then decide.",
+          "to": 11
+        },
+        {
+          "label": "Choose B",
+          "to": 11
+        },
+        {
+          "label": "C",
+          "to": 12
+        },
+        {
+          "label": "Hold back",
+          "to": 12
+        },
+        {
+          "label": "Keep beYon very small and put effort behind natural diamonds.",
+          "to": 12
+        },
+        {
+          "label": "Choose C",
+          "to": 12
+        },
+        {
+          "label": "Compare all",
+          "to": 13
+        }
+      ],
+      "cue": "Ask for a show of hands before clicking. All three choices are hypothetical and get equal space.",
+      "sources": [
+        {
+          "label": "Titan Q4 FY26 earnings call, May 2026, transcript summary (beYon store plan and national launch).",
+          "url": "https://gloom.sh/stocks/titan:nse/transcripts/q4-2026"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "Setting A: go national now",
+        "What it buys",
+        "An early, visible lead while the category is young.",
+        "When it works",
+        "Most buyers are new to diamonds and prices steady.",
+        "Downside",
+        "Stores and stock are committed before switching is understood.",
+        "KPI",
+        "Sales per store and share of first-time buyers.",
+        "Next question",
+        "Would a fast rollout teach customers to trade down?",
+        "100 stores at ₹12 cr a year",
+        "₹1,200 cr",
+        "100 × ₹12 cr",
+        "About 1.7% of Q2 jewellery revenue annualised (4 × ₹17,495 cr). Store count and sales are assumptions.",
+        "Figures in the glass use assumed inputs unless stated."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Big in absolute terms, small next to the core. Calculation: 100 x 12 = 1,200; 1,200 / (4 × 17,495) = 1.7%. Illustrative annualised comparator; seasonality ignored. Both inputs are hypothetical.",
+      "sources": [
+        {
+          "label": "Titan Company Q2 FY27 results, 5 November 2026.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Financial%20Results.pdf"
+        },
+        {
+          "label": "Titan beYon investor call, January 2026, summary (price erosion, no exchange value on lab-grown stones).",
+          "url": "https://quartr.com/events/titan-company-limited-titan-investor-update_3eljXSvl"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "Setting B: prove it city by city",
+        "What it buys",
+        "Evidence on who buys, at a limited cost.",
+        "When it works",
+        "Tests are fair and the answer is acted on.",
+        "Downside",
+        "Faster rivals may take the best sites and the name in lab-grown.",
+        "KPI",
+        "Share of beYon buyers who switched from Titan’s own brands.",
+        "Next question",
+        "How long is long enough to judge?",
+        "Revenue break-even switching rate",
+        "37.5%",
+        "₹30,000 ÷ ₹80,000",
+        "Above this switching rate, total revenue falls. Assumes every other sale is incremental; ignores profit margins.",
+        "Figures in the glass use assumed inputs unless stated."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "This is the number the whole test is built to find. Calculation on sales value only: 100 buyers x 30,000 = 30 lakh gained; x switchers at 80,000 lost. Break-even switchers = 30,000 / 80,000 = 37.5%. It ignores margin differences.",
+      "sources": [
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "Setting C: hold back",
+        "What it buys",
+        "A clean story for natural diamonds, which are gaining interest.",
+        "When it works",
+        "Lab-grown stays small and prices keep falling.",
+        "Downside",
+        "Rivals build the habit and young buyers start elsewhere.",
+        "KPI",
+        "Natural studded sales and first-time buyers.",
+        "Beats A and B if",
+        "Tests show heavy switching and weak margins.",
+        "Estimated market growth",
+        "$200 mn",
+        "$600 mn − $400 mn",
+        "Estimated rise in the lab-grown market from 2025 to FY28. This one uses published estimates.",
+        "Figures in the glass use assumed inputs unless stated."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Holding back has a cost too. Wazir Advisors estimate. Management reported rising interest in natural diamonds since January 2026 (page 8).",
+      "sources": [
+        {
+          "label": "Wazir Advisors estimates as reported by Outlook Business, December 2025: diamond jewellery market about $6.2 billion in 2025, lab-grown about $400 million, expected near $600 million by FY28.",
+          "url": "https://www.outlookbusiness.com/news/titan-to-enter-lab-grown-diamond-with-brand-name-beyon"
+        },
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "When would each option work?",
+        "Protects",
+        "Early lead",
+        "Tanishq and learning",
+        "Natural diamonds",
+        "Costs",
+        "Stores and stock",
+        "Time",
+        "A growing market",
+        "Main risk",
+        "Customers trade down",
+        "Rivals move first",
+        "Young buyers go elsewhere",
+        "Proof needed",
+        "Buyers are mostly new",
+        "Switching can be measured",
+        "Lab-grown stays niche",
+        "Pick it when",
+        "Switching is low",
+        "Switching is unknown",
+        "Switching is high"
+      ],
+      "links": [
+        {
+          "label": "A National",
+          "to": 10
+        },
+        {
+          "label": "B City by city",
+          "to": 11
+        },
+        {
+          "label": "C Hold back",
+          "to": 12
+        },
+        {
+          "label": "Next: my grade",
+          "to": 14
+        }
+      ],
+      "cue": "Read one row across.",
+      "sources": [
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        },
+        {
+          "label": "Wazir Advisors estimates as reported by Outlook Business, December 2025: diamond jewellery market about $6.2 billion in 2025, lab-grown about $400 million, expected near $600 million by FY28.",
+          "url": "https://www.outlookbusiness.com/news/titan-to-enter-lab-grown-diamond-with-brand-name-beyon"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "My recommendation",
+        "GRADE",
+        "B. Prove it city by city before going national.",
+        "WHY",
+        "Lab-grown is still small, and nobody has shown how many buyers are new and how many are switching.",
+        "WHAT COULD GO WRONG",
+        "Going slowly may hand the best sites and the category name to faster rivals.",
+        "I WOULD STOP IF",
+        "more than 35% of beYon buyers would otherwise have bought from a Titan brand.",
+        "I WOULD GO NATIONAL IF",
+        "switching stays low and margin holds without extra discounts.",
+        "B",
+        "Proposed 35% threshold is below the illustrative revenue break-even of 37.5%. Profit break-even depends on margins."
+      ],
+      "links": [
+        {
+          "label": "Next: close the tray",
+          "to": 15
+        }
+      ],
+      "cue": "State the grade, then the flaw.",
+      "sources": [
+        {
+          "label": "Titan Company Q2 FY27 earnings call transcript, 5 November 2026, pages 2, 6, 8, 9, 14 and 16.",
+          "url": "https://www.titancompany.in/sites/default/files/2026-11/Q2FY27%20-%20Earnings%20call%20transcript%20Uploaded.pdf"
+        },
+        {
+          "label": "Titan Q4 FY26 earnings call, May 2026, transcript summary (beYon store plan and national launch).",
+          "url": "https://gloom.sh/stocks/titan:nse/transcripts/q4-2026"
+        },
+        {
+          "label": "Wazir Advisors estimates as reported by Outlook Business, December 2025: diamond jewellery market about $6.2 billion in 2025, lab-grown about $400 million, expected near $600 million by FY28.",
+          "url": "https://www.outlookbusiness.com/news/titan-to-enter-lab-grown-diamond-with-brand-name-beyon"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "",
+      "items": [
+        "Thank you",
+        "Would you give a lab-grown diamond to mark something that matters?"
+      ],
+      "links": [
+        {
+          "label": "Revisit the decision",
+          "to": 9
+        }
+      ],
+      "cue": "Invite one answer and ask why. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    }
+  ]
+}

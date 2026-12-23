@@ -1,0 +1,386 @@
+/* ============================================================
+   SWIGGY: 1:00 a.m., the fridge is nearly empty
+   A dark kitchen lit by an open fridge. The clock moves one minute per page (slide n = 1:0(n−1) a.m.).
+   The theme is overridden to a night palette here only; all text pairs meet WCAG AA on these grounds.
+   ============================================================ */
+.ce[data-skin="swiggy"] {
+  --cs-bg: #15110e !important;
+  --cs-surface: #221b16 !important;
+  --cs-ink: #f6ede3 !important;
+  --cs-soft: #cdbcaa !important;
+  --cs-accent: #ff8a3d !important;
+  --cs-a: #ff9a52 !important;
+  --cs-b: #6fd1a6 !important;
+  --cs-c: #f0c75e !important;
+  --cs-line: #3d322a !important;
+  --sw-orange: #ff8a3d;
+  --sw-glow: #fff1d6;
+  --sw-note: #ffe58f;
+  --sw-round-f: var(--sw-round), "Fredoka", system-ui, sans-serif;
+  color-scheme: dark;
+}
+/* the site's transparent navigation sits on this dark page until it turns solid */
+html:has(.ce[data-skin="swiggy"]) .nav:not([data-solid="true"]) {
+  color: #f6ede3;
+}
+.ce[data-skin="swiggy"] .display,
+.ce[data-skin="swiggy"] .ce-title {
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.06;
+}
+.ce[data-skin="swiggy"] .mono {
+  font-family: var(--sw-round-f);
+  font-weight: 500;
+  font-size: 0.86rem;
+  letter-spacing: 0.08em;
+}
+.ce[data-skin="swiggy"] .ce-tag {
+  border-color: var(--sw-orange);
+  color: var(--sw-orange);
+}
+
+/* The clock: one minute per page */
+.ce[data-skin="swiggy"] .ce-meta::before {
+  content: var(--sw-time, "");
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--sw-orange);
+}
+.ce[data-skin="swiggy"] .ce-stage[data-n="2"] { --sw-time: "1:01 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="3"] { --sw-time: "1:02 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="4"] { --sw-time: "1:03 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="5"] { --sw-time: "1:04 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="6"] { --sw-time: "1:05 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="7"] { --sw-time: "1:06 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="8"] { --sw-time: "1:07 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="9"] { --sw-time: "1:08 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="10"] { --sw-time: "1:09 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="11"] { --sw-time: "1:10 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="12"] { --sw-time: "1:11 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="13"] { --sw-time: "1:12 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="14"] { --sw-time: "1:13 a.m."; }
+.ce[data-skin="swiggy"] .ce-stage[data-n="15"] { --sw-time: "1:14 a.m."; }
+
+/* Route bar: a dim hallway of night lights */
+.ce[data-skin="swiggy"] .ce-dot svg {
+  display: none;
+}
+.ce[data-skin="swiggy"] .ce-dot::before {
+  width: 10px;
+  height: 10px;
+  border: 0;
+  background: #4a3d33;
+}
+.ce[data-skin="swiggy"] .ce-route li[data-done] .ce-dot::before {
+  background: #a5683b;
+}
+.ce[data-skin="swiggy"] .ce-route li[data-here] .ce-dot::before {
+  width: 16px;
+  height: 16px;
+  background: var(--sw-orange);
+  box-shadow: 0 0 14px 2px rgba(255, 138, 61, 0.6);
+}
+
+/* ---------- Cover: the fridge door swings open ---------- */
+.sw-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 56px);
+  min-height: min(72svh, 700px);
+  padding: clamp(24px, 4vw, 64px);
+  background: radial-gradient(ellipse at 78% 55%, rgba(255, 216, 160, 0.16), rgba(255, 216, 160, 0.118) 11%, rgba(255, 216, 160, 0.087) 19.7%, rgba(255, 216, 160, 0.061) 27.3%, rgba(255, 216, 160, 0.045) 32.8%, rgba(255, 216, 160, 0.031) 37.7%, rgba(255, 216, 160, 0.02) 42.3%, rgba(255, 216, 160, 0.012) 46.5%, rgba(255, 216, 160, 0.007) 49.9%, rgba(255, 216, 160, 0.003) 52.8%, rgba(255, 216, 160, 0) 58%), var(--cs-surface); /* eased glow: no visible edge */
+}
+.sw-cover-copy {
+  display: grid;
+  gap: clamp(14px, 2vw, 22px);
+}
+.sw-clock {
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--sw-orange);
+}
+.sw-wordmark {
+  margin: 0;
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+  font-size: clamp(4rem, 2rem + 7vw, 8.6rem);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: var(--sw-orange);
+}
+.sw-cover-q {
+  max-width: 22ch;
+  font-family: var(--sw-round-f);
+  font-size: clamp(1.4rem, 1rem + 1.1vw, 2rem);
+  line-height: 1.3;
+}
+.sw-by {
+  color: var(--cs-soft);
+}
+.sw-fridge {
+  width: 100%;
+  max-width: 340px;
+  justify-self: center;
+  overflow: visible;
+}
+.sw-fridge-glow {
+  fill: #fff4dc;
+  filter: blur(26px);
+  opacity: 0.35;
+  animation: sw-glow 1600ms 500ms var(--ease-out) both;
+}
+.sw-fridge-cab {
+  fill: #fff6e6;
+}
+.sw-fridge-shelf {
+  stroke: #d9ccb8;
+  stroke-width: 3;
+}
+.sw-item-1 {
+  fill: #6fd1a6;
+}
+.sw-item-2 {
+  fill: #f0c75e;
+}
+.sw-fridge-door {
+  transform-origin: 40px 180px;
+  transform-box: view-box;
+  animation: sw-open 1400ms 300ms cubic-bezier(0.3, 0.9, 0.3, 1) both;
+}
+.sw-door {
+  fill: #3a2f27;
+  stroke: #5a4a3e;
+  stroke-width: 2;
+}
+.sw-handle {
+  fill: #8f7a68;
+}
+.sw-magnet-1 {
+  fill: var(--sw-orange);
+}
+.sw-magnet-2 {
+  fill: #6fd1a6;
+}
+.sw-note {
+  fill: var(--sw-note);
+  transform: rotate(-4deg);
+  transform-box: fill-box;
+}
+
+/* ---------- Figures on lit fridge shelves ---------- */
+.sw-shelves {
+  display: grid;
+  margin: 0;
+  padding: 10px;
+  list-style: none;
+  background: #fff6e6;
+  box-shadow: 0 0 60px rgba(255, 220, 170, 0.18);
+}
+.sw-shelves li + li {
+  border-top: 4px solid #e4d6c1;
+}
+.sw-shelves li[data-build="off"] {
+  opacity: 1;
+}
+.sw-shelves li[data-build="off"] > * {
+  visibility: visible;
+}
+.sw-shelves li[data-build="off"] .sw-shelf > * {
+  visibility: hidden;
+}
+.sw-shelves li[data-build="off"] .sw-shelf {
+  background: #2a221c;
+}
+.sw-shelf {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.7fr) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 4px 28px;
+  align-items: baseline;
+  padding: clamp(18px, 2.4vw, 28px);
+  color: #2a1e16;
+  background: #fff6e6;
+  transition: background-color 600ms var(--ease-out);
+}
+.sw-shelf-v {
+  grid-row: 1 / 3;
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+  font-size: clamp(2.4rem, 1.4rem + 2.6vw, 3.8rem);
+  line-height: 1;
+  color: #a24c06;
+}
+.sw-shelf-l {
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+.sw-shelf-t {
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+/* ---------- Default stages, restyled ---------- */
+/* Contents: magnets on the fridge door */
+.ce[data-skin="swiggy"] .ce-contents {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: clamp(18px, 3vw, 36px);
+  background: #3a2f27;
+  border: 0;
+}
+.ce[data-skin="swiggy"] .ce-contents button {
+  border: 0;
+  padding: 16px 18px;
+  background: var(--sw-note);
+  color: #2a1e16;
+  transform: rotate(-0.8deg);
+  box-shadow: 0 8px 14px -10px rgba(10, 5, 2, 0.75);
+}
+.ce[data-skin="swiggy"] .ce-contents li:nth-child(even) button {
+  transform: rotate(0.9deg);
+  background: #fff6e6;
+}
+.ce[data-skin="swiggy"] .ce-contents button:hover {
+  background: #fff;
+}
+.ce[data-skin="swiggy"] .ce-contents .mono {
+  color: #a24c06;
+}
+.ce[data-skin="swiggy"] .ce-contents-l {
+  font-family: var(--sw-round-f);
+  font-weight: 500;
+  font-size: 1.3rem;
+}
+.ce[data-skin="swiggy"] .ce-reveal li {
+  background: var(--cs-surface);
+  border-left: 4px solid var(--sw-orange);
+}
+.ce[data-skin="swiggy"] .ce-reveal-l {
+  color: var(--sw-orange);
+}
+.ce[data-skin="swiggy"] .ce-reveal p {
+  font-size: 1.15rem;
+}
+.ce[data-skin="swiggy"] .ce-table tbody th {
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--sw-orange);
+}
+.ce[data-skin="swiggy"] .ce-steps li {
+  padding-left: 0;
+  grid-template-columns: 64px 1fr;
+  font-size: 1.15rem;
+}
+.ce[data-skin="swiggy"] .ce-steps .display {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: var(--cs-surface);
+  border: 2px solid var(--sw-orange);
+  color: var(--sw-orange);
+  font-size: 1.3rem;
+}
+.ce[data-skin="swiggy"] .ce-option-t,
+.ce[data-skin="swiggy"] .ce-col h3,
+.ce[data-skin="swiggy"] .ce-summary h3 {
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+}
+.ce[data-skin="swiggy"] .ce-letter {
+  font-family: var(--sw-round-f);
+  font-weight: 600;
+}
+/* Notes and "what if" sums are paper notes stuck to the door */
+.ce[data-skin="swiggy"] .ce-facts,
+.ce[data-skin="swiggy"] .cc-calc {
+  background: var(--sw-note);
+  color: #2a1e16;
+  border: 0;
+  transform: rotate(-0.6deg);
+  box-shadow: 0 14px 26px -16px rgba(10, 5, 2, 0.85);
+  --cs-soft: #5c4636;
+  --cs-ink: #2a1e16;
+  --cs-line: #c9ad5c;
+}
+.ce[data-skin="swiggy"] .ce-facts-t,
+.ce[data-skin="swiggy"] .cc-calc-basis {
+  color: #8a3f05;
+}
+.ce[data-skin="swiggy"] .cc-calc-result strong {
+  font-family: var(--sw-round-f);
+  color: #8a3f05;
+}
+.ce[data-skin="swiggy"] .ce-summary {
+  padding: clamp(18px, 2.4vw, 30px);
+  background: var(--sw-note);
+  color: #2a1e16;
+  border: 0;
+  --cs-soft: #5c4636;
+}
+.ce[data-skin="swiggy"] .ce-summary .mono {
+  color: #8a3f05;
+}
+.ce[data-skin="swiggy"] .ce-matrix-verdict {
+  background: var(--sw-orange);
+  color: #15110e;
+}
+.ce[data-skin="swiggy"] .ce-bar-fill {
+  background: var(--sw-orange);
+}
+
+@keyframes sw-open {
+  from {
+    transform: scaleX(1) skewY(0deg);
+  }
+  to {
+    transform: scaleX(-0.26) skewY(10deg);
+  }
+}
+@keyframes sw-glow {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .sw-cover {
+    grid-template-columns: 1fr;
+  }
+  .sw-fridge {
+    max-width: 220px;
+    order: -1;
+  }
+  .sw-shelf {
+    grid-template-columns: 1fr;
+  }
+  .sw-shelf-v {
+    grid-row: auto;
+  }
+  .ce[data-skin="swiggy"] .ce-contents {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sw-fridge-door {
+    animation: none;
+    transform: scaleX(-0.26) skewY(10deg);
+  }
+  .sw-fridge-glow {
+    animation: none;
+  }
+}
+
+/* Nav links read their colours from site variables; lift them on the dark page. */
+html:has(.ce[data-skin="swiggy"]) .nav:not([data-solid="true"]) {
+  --c-slate: #c9bba9;
+  --c-ink: #ffffff;
+}

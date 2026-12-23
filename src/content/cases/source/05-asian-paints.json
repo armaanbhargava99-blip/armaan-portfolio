@@ -1,0 +1,363 @@
+{
+  "id": "05_Asian_Paints",
+  "slug": "05-asian-paints",
+  "motif": "Paint swatches",
+  "slideCount": 12,
+  "company": "Asian Paints",
+  "question": "Sales up 17%, profit up 7.5%. Can margins recover?",
+  "period": "",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Raise prices again",
+      "detail": "",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "Hold prices and absorb the cost",
+      "detail": "",
+      "to": 10
+    },
+    {
+      "letter": "C",
+      "title": "Respond selectively",
+      "detail": "",
+      "to": 10
+    }
+  ],
+  "sharedOutcome": true,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "A CASE STUDY | 2026",
+        "Asian Paints",
+        "Sales up 17%, profit up 7.5%. Can margins recover?",
+        "Clay 01"
+      ],
+      "links": [],
+      "cue": "Hook question: sales up 16.9% but net profit up only 7.5% in Q2 FY27 (July to September 2026). Add the company logo in Canva if you want it (logos not included here). CANVA TIP: animate the paint chips fanning out one by one (Rise or Pop), then the title.",
+      "sources": [
+        {
+          "label": "Asian Paints Q2 FY27 results release (29 Oct 2026) as reported by Equitybulls, Business Today, Indian Chemical News."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "Table of Contents",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "2"
+      ],
+      "links": [
+        {
+          "label": "The Problem",
+          "to": 3
+        },
+        {
+          "label": "Data Snapshot",
+          "to": 4
+        },
+        {
+          "label": "Root Causes",
+          "to": 5
+        },
+        {
+          "label": "Levers & KPIs",
+          "to": 6
+        },
+        {
+          "label": "Recommended Strategic Actions",
+          "to": 7
+        },
+        {
+          "label": "Your Part",
+          "to": 8
+        },
+        {
+          "label": "Summary",
+          "to": 11
+        }
+      ],
+      "cue": "CONTENTS. Seven pills, same order as the sections. CANVA TIP: link each pill to its slide (Link > Slide), and animate pills appearing one after another.",
+      "sources": []
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "The Problem",
+        "Asian Paints is growing sales much faster than it is growing profit.",
+        "16.9%",
+        "net sales growth",
+        "7.5%",
+        "net profit growth",
+        "Q2 FY27, year on year",
+        "Pricing supports growth Decorative value grew 14.5% but volume only 6.4%.",
+        "Margins are shrinking PBDIT margin fell 202 bps to 15.6% as costs outran prices.",
+        "The share battle is on New, well-funded rivals are challenging the market leader.",
+        "Can Asian Paints protect margins as competition intensifies?",
+        "3"
+      ],
+      "links": [],
+      "cue": "THE PROBLEM. Three tensions: price-led growth, shrinking margin, contested share. CANVA TIP: reveal the three cards one by one on click, then the yellow banner last.",
+      "sources": [
+        {
+          "label": "Q2 FY27 results release (net sales +16.9%, PBDIT margin 15.6%, down 202 bps); net profit about Rs 1,068 crore, +7.5% (Indian Chemical News, Exchange4media); decorative value +14.5%, volume +6.4%."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "Data Snapshot",
+        "Q2 FY27 (July to September 2026), consolidated",
+        "₹9,954 cr",
+        "Net sales, up 16.9% YoY",
+        "₹1,068 cr",
+        "PAT after minority interests, up 7.5%",
+        "15.6%",
+        "PBDIT margin, down 202 bps",
+        "Decorative India growth, volume vs value (%)",
+        "Volume",
+        "Value",
+        "10.9",
+        "6.0",
+        "Q2 FY26",
+        "6.4",
+        "14.5",
+        "Q2 FY27",
+        "1",
+        "Prices and mix support sales Value growth of 14.5% is more than double volume growth of 6.4%.",
+        "2",
+        "Other engines are running Industrial coatings grew 31.8% and international 29.5%.",
+        "3",
+        "Innovation is contributing New products made up about 18% of revenue in the quarter.",
+        "4"
+      ],
+      "links": [],
+      "cue": "DATA SNAPSHOT. The bar chart is built from plain shapes so you can restyle or re-animate it in Canva (bars can grow up with a Wipe from bottom). Numbers: Q2 FY27 decorative India volume +6.4%, value +14.5%; Q2 FY26 volume +10.9%, value +6.0% (Multibagg/IRIS summary of company disclosures). Industrial coatings +31.8% value, international +29.5% (Indian Television, Indian Chemical News). New products about 18% of revenue (Multibagg). Net profit: reports show about Rs 1,068 crore (+7.5%); one aggregator shows Rs 1,085 crore after minority interest. Check the exchange filing before presenting.",
+      "sources": []
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "Root Causes",
+        "Root Causes",
+        "Input cost inflation Raw material costs rise faster than price hikes can recover them.",
+        "A well-funded new entrant Birla Opus committed ₹10,000 cr and built dealers fast.",
+        "Rival consolidation JSW Paints bought Dulux owner Akzo Nobel India.",
+        "Muted category demand FY25 was among the weakest volume years in two decades.",
+        "Higher value per litre Value growth is more than double volume growth.",
+        "The core tension: raising prices protects margin but risks share. Holding prices protects share but squeezes margin.",
+        "5"
+      ],
+      "links": [],
+      "cue": "ROOT CAUSES. Five causes feed one tension. CANVA TIP: show the hub first, then reveal each cause with its connector line.",
+      "sources": [
+        {
+          "label": "Birla Opus Rs 10,000 crore investment (Aditya Birla Group, Indian Television); JSW Paints acquiring Akzo Nobel India, owner of Dulux (Business Standard, Outlook Business); FY25 muted decorative volumes (Aditya Birla Group); volume vs value growth from the Q2 FY27 release."
+        },
+        {
+          "label": "Market share estimates vary by source: one analyst puts Asian Paints at about 59% falling to about 52%; another (Geojit) says 51% to 47% in FY25."
+        },
+        {
+          "label": "That is why no share number is printed on the slide."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "Levers & KPIs",
+        "LEVER",
+        "WHAT IT MEANS",
+        "KPIs TO MONITOR",
+        "Pricing and mix discipline",
+        "Phase price hikes and shift the mix toward premium, value-added products with higher margins.",
+        "Realisation per litre Premium mix % Gross margin",
+        "Distribution and dealer economics",
+        "Defend the dealer and painter network where rivals are expanding, with targeted rather than blanket incentives.",
+        "Share in key markets Dealer throughput Active dealer count",
+        "Cost and portfolio resilience",
+        "Cut cost through buying and formulation, and grow industrial and international to widen the base.",
+        "PBDIT margin Material cost % of sales New product share",
+        "6"
+      ],
+      "links": [],
+      "cue": "LEVERS AND KPIs. Same logic as your Zomato and Sapphire decks: lever, what it means, how to measure it. CANVA TIP: reveal row by row (lever, then arrow, then explanation, then KPIs).",
+      "sources": []
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "Recommended Strategy",
+        "1",
+        "Defend the premium core",
+        "Hold share in premium and mid-premium with value-added products.",
+        "2",
+        "Phase the price hikes",
+        "Raise prices in small, targeted steps so the volume gap stays narrow.",
+        "3",
+        "Fortify dealers where it matters",
+        "Back dealers and painters in contested markets with targeted support.",
+        "4",
+        "Engineer out cost",
+        "Use scale in buying and formulation to protect margins.",
+        "5",
+        "Widen the base",
+        "Grow industrial and international, up 31.8% and 29.5% in Q2.",
+        "Track profit per litre alongside market share.",
+        "7"
+      ],
+      "links": [],
+      "cue": "RECOMMENDED STRATEGY. Five actions, each answers one root cause. CANVA TIP: reveal cards left to right, banner last. The recommendations are my analysis, not company statements. Industrial +31.8% and international +29.5% are Q2 FY27 value growth figures from the results release.",
+      "sources": []
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "Your Part",
+        "You are advising Asian Paints on its pricing strategy. Review the situation and choose a response.",
+        "Clay 01"
+      ],
+      "links": [
+        {
+          "label": "Review the scenario",
+          "to": 9
+        }
+      ],
+      "cue": "YOUR PART. CANVA TIP: link the yellow button to the next slide (The Scenario).",
+      "sources": []
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "The Scenario",
+        "HYPOTHETICAL",
+        "It is Q3 FY27. Assume three changes occur in the same week.",
+        "COSTS",
+        "Key raw material costs jump another 8%.",
+        "COMPETITION",
+        "A challenger cuts mid-range emulsion prices by 5% and signs 10,000 new dealers.",
+        "DEMAND",
+        "Decorative volume growth slips to 4%.",
+        "The board asks: what do we do about price?",
+        "9"
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Raise prices again",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 10
+        },
+        {
+          "label": "Hold prices and absorb the cost",
+          "to": 10
+        },
+        {
+          "label": "C",
+          "to": 10
+        },
+        {
+          "label": "Respond selectively",
+          "to": 10
+        }
+      ],
+      "cue": "THE SCENARIO. All numbers on this slide are invented for the exercise (hypothetical). CANVA TIP: reveal the three event cards one by one, then the board question, then the three option buttons. Link each option (or just the next slide) to the analysis slide.",
+      "sources": []
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "Weighing the Options",
+        "A",
+        "Raise prices again",
+        "Protects margin per litre Could cost volume and market share",
+        "KPIs TO WATCH",
+        "Volume growth, market share",
+        "RISKY",
+        "B",
+        "Hold and absorb",
+        "Defends volume and share Margin slips again while costs stay high",
+        "KPIs TO WATCH",
+        "PBDIT margin, gross margin",
+        "COSTLY",
+        "C",
+        "Respond selectively",
+        "Hold price where rivals are pushing, take small hikes where the brand is strong Needs sharp data and execution",
+        "KPIs TO WATCH",
+        "Regional share, realisation",
+        "BEST FIT",
+        "Option C protects share in contested markets while allowing measured price increases elsewhere.",
+        "10"
+      ],
+      "links": [],
+      "cue": "WEIGHING THE OPTIONS. CANVA TIP: the reader clicks A, B or C on the scenario slide; reveal that card here. Show the verdict tags and the dark banner last so people have time to form their own answer first.",
+      "sources": []
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "Summary",
+        "1",
+        "Pricing supports growth",
+        "Group sales rose 16.9%, profit 7.5%; India decorative volume rose 6.4%.",
+        "2",
+        "Share is contested",
+        "Birla Opus and JSW Paints are increasing competitive pressure.",
+        "3",
+        "Resilient profit is the goal",
+        "Phase prices, defend dealers, cut cost and widen the base, so profit holds across cycles.",
+        "Judge growth by margins as well as sales.",
+        "11"
+      ],
+      "links": [],
+      "cue": "SUMMARY. Three takeaways, then the closing line. CANVA TIP: reveal one card at a time.",
+      "sources": []
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "Thank you",
+        "For reading till the end. I truly appreciate your time and attention.",
+        "Sources: Asian Paints Q2 FY27 results release (29 Oct 2026); Business Standard; Outlook Business; Aditya Birla Group; Indian Television. Details in the speaker notes.",
+        "Clay 01"
+      ],
+      "links": [],
+      "cue": "THANK YOU.",
+      "sources": [
+        {
+          "label": "used for this deck: - Asian Paints Q2 FY27 results release, reported by Equitybulls, Business Today, Indian Chemical News, Exchange4media, Multibagg (Oct 2026) - Business Standard (Nov 2025) on Birla Opus and Asian Paints share and recovery - Outlook Business and Aditya Birla Group stories on Birla Opus - Indian Television and Business Standard on JSW Paints / Akzo Nobel India All scenario numbers on slides 9 and 10 are hypothetical."
+        }
+      ]
+    }
+  ]
+}

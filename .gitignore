@@ -1,0 +1,15 @@
+node_modules
+.next
+.tools
+out
+*.log
+.env*
+next-env.d.ts
+
+# Source kit: PPTX decks + private evidence (CV, letters, certificates). Never commit or publish.
+Armaan_Portfolio_Kit/
+private_sources/
+*.pptx
+
+# TypeScript incremental build cache
+*.tsbuildinfo

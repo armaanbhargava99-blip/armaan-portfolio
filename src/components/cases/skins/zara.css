@@ -1,0 +1,462 @@
+/* ============================================================
+   ZARA INDIA: fashion lookbook skin
+   Cream paper, burgundy, a high-contrast serif, hangtags. Scoped to this case only.
+   ============================================================ */
+.ce[data-skin="zara"] {
+  --zr-burg: #6f1a2a;
+  --zr-burg-deep: #4e0f1c;
+  --zr-brown: #5b4638;
+  --zr-black: #231e1c;
+  --zr-tag: #f1e9dc;
+  --zr-cord: #a3283b;
+  --zr-serif: var(--zr-display), "Playfair Display", Georgia, serif;
+}
+
+/* Type: serif headings, small-caps sans labels (no monospace in a lookbook) */
+.ce[data-skin="zara"] .display,
+.ce[data-skin="zara"] .ce-title {
+  font-family: var(--zr-serif);
+  font-weight: 400;
+  letter-spacing: -0.005em;
+  line-height: 1.08;
+}
+.ce[data-skin="zara"] .mono {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.74rem;
+  letter-spacing: 0.15em;
+}
+.ce[data-skin="zara"] .ce-prompt p,
+.ce[data-skin="zara"] .ce-question {
+  font-family: var(--zr-serif);
+  font-style: italic;
+  letter-spacing: 0;
+}
+.ce[data-skin="zara"] .ce-tag {
+  border-color: var(--zr-burg);
+  color: var(--zr-burg);
+}
+
+/* Click-zone cursors in burgundy and cream */
+.ce[data-skin="zara"] {
+  --ce-cur-next: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14.5' fill='%236f1a2a' stroke='%23f1e9dc' stroke-width='1.5'/%3E%3Cpath d='M10 16h11.5M17 11l5 5-5 5' fill='none' stroke='%23f1e9dc' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 16 16, e-resize;
+  --ce-cur-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14.5' fill='%236f1a2a' stroke='%23f1e9dc' stroke-width='1.5'/%3E%3Cpath d='M22 16H10.5M15 11l-5 5 5 5' fill='none' stroke='%23f1e9dc' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 16 16, w-resize;
+}
+
+/* Route bar: a garment rail with hangtags instead of map pins */
+.ce[data-skin="zara"] .ce-route ol::before {
+  height: 1px;
+  top: 7px;
+  background: var(--zr-black);
+  opacity: 0.35;
+}
+.ce[data-skin="zara"] .ce-dot svg {
+  display: none;
+}
+.ce[data-skin="zara"] .ce-dot::before {
+  width: 10px;
+  height: 14px;
+  border: 0;
+  border-radius: 0;
+  background: var(--cs-line);
+  clip-path: polygon(50% 0, 100% 30%, 100% 100%, 0 100%, 0 30%);
+  transform-origin: 50% 0;
+  margin-top: 6px;
+}
+.ce[data-skin="zara"] .ce-route li[data-done] .ce-dot::before {
+  background: var(--zr-brown);
+}
+.ce[data-skin="zara"] .ce-route li[data-here] .ce-dot::before {
+  background: var(--zr-burg);
+  transform: scale(1.45);
+  animation: zr-swing-sm 900ms var(--ease-out);
+}
+
+/* ---------- Cover ---------- */
+.zr-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: stretch;
+  min-height: min(76svh, 760px);
+  background: var(--cs-surface);
+  border: 1px solid var(--cs-line);
+}
+.zr-cover-copy {
+  display: grid;
+  align-content: center;
+  gap: clamp(14px, 2vw, 26px);
+  padding: clamp(28px, 5vw, 80px);
+}
+.zr-kicker {
+  color: var(--zr-burg);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.zr-wordmark {
+  display: grid;
+  margin: 0;
+  font-family: var(--zr-serif);
+  font-weight: 400;
+  line-height: 0.92;
+}
+.zr-wordmark-z {
+  font-size: clamp(4.6rem, 2rem + 9vw, 11rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--zr-black);
+}
+.zr-wordmark-i {
+  font-style: italic;
+  font-size: clamp(2.4rem, 1.4rem + 3vw, 4.4rem);
+  color: var(--zr-burg);
+  margin-top: 0.12em;
+}
+.zr-cover-q {
+  max-width: 30ch;
+  font-size: clamp(1.3rem, 1rem + 0.9vw, 1.85rem);
+  line-height: 1.38;
+  color: var(--zr-black);
+}
+.zr-by {
+  font-family: var(--zr-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--cs-soft);
+}
+.zr-cover-fig {
+  margin: 0;
+  overflow: hidden;
+  background: #e9e4dc;
+}
+.zr-cover-fig img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  animation: zr-settle 1400ms var(--ease-out) both;
+}
+
+/* ---------- Data snapshot: hangtags on a burgundy rail ---------- */
+.zr-rail {
+  position: relative;
+  padding: 0 clamp(20px, 4vw, 64px) clamp(26px, 3vw, 44px);
+  background: var(--zr-burg);
+  color: var(--zr-tag);
+}
+.zr-rail::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 22px;
+  height: 4px;
+  background: var(--zr-burg-deep);
+}
+.zr-tags {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 4vw, 64px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.zr-tags li {
+  position: relative;
+  padding-top: 70px;
+  transform-origin: 50% 24px;
+}
+.zr-tags li[data-on="true"] {
+  animation: zr-swing 1100ms cubic-bezier(0.25, 0.9, 0.3, 1) both;
+  animation-delay: calc(var(--i) * 60ms);
+}
+.zr-tag-cord {
+  position: absolute;
+  left: calc(50% - 1px);
+  top: 24px;
+  width: 2px;
+  height: 66px;
+  background: var(--zr-cord);
+}
+.zr-tag {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 54px clamp(16px, 2vw, 30px) 30px;
+  text-align: center;
+  background: var(--zr-tag);
+  color: var(--zr-black);
+  clip-path: polygon(20% 0, 80% 0, 100% 13%, 100% 100%, 0 100%, 0 13%);
+  transition: opacity 400ms var(--ease-out);
+}
+.zr-tag::after {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px dashed rgba(60, 40, 30, 0.28);
+  clip-path: polygon(19% 0, 81% 0, 100% 13%, 100% 100%, 0 100%, 0 13%);
+  pointer-events: none;
+}
+.zr-tags li[data-on="false"] .zr-tag {
+  opacity: 0.3;
+}
+.zr-tags li[data-on="false"] .zr-tag > *:not(.zr-tag-hole) {
+  visibility: hidden;
+}
+.zr-tag-hole {
+  position: absolute;
+  top: 16px;
+  left: calc(50% - 9px);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--zr-burg);
+  box-shadow:
+    0 0 0 3px #b99a5f,
+    inset 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+.zr-tag-l {
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #3b2e2a;
+}
+.zr-tag-v {
+  font-family: var(--zr-serif);
+  font-size: clamp(2.2rem, 1.3rem + 2.2vw, 3.4rem);
+  line-height: 1.05;
+  color: var(--zr-burg);
+}
+.zr-tag-t {
+  max-width: 20ch;
+  font-size: 1.08rem;
+  line-height: 1.5;
+}
+.zr-tag-code {
+  width: 74px;
+  height: 18px;
+  margin-top: 8px;
+  opacity: 0.7;
+  background: repeating-linear-gradient(90deg, #3b302b 0 1px, transparent 1px 3px, #3b302b 3px 5px, transparent 5px 6px, #3b302b 6px 7px, transparent 7px 9px);
+}
+.zr-rail-note {
+  margin-top: 24px;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* ---------- Default stages, restyled ---------- */
+.ce[data-skin="zara"] .ce-contents-l {
+  font-family: var(--zr-serif);
+  font-size: clamp(1.3rem, 1rem + 0.8vw, 1.8rem);
+}
+.ce[data-skin="zara"] .ce-reveal li {
+  background: var(--cs-surface);
+}
+.ce[data-skin="zara"] .ce-reveal-l {
+  color: var(--zr-burg);
+}
+.ce[data-skin="zara"] .ce-reveal p {
+  font-size: 1.22rem;
+  line-height: 1.55;
+}
+
+/* Levers table: the deck's coloured action blocks */
+.ce[data-skin="zara"] .ce-table {
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+.ce[data-skin="zara"] .ce-table td,
+.ce[data-skin="zara"] .ce-table tbody th {
+  border-bottom: 0;
+  padding: 26px 24px;
+  font-size: 1.1rem;
+}
+.ce[data-skin="zara"] .ce-table td {
+  background: var(--cs-surface);
+  border-left: 10px solid var(--cs-bg);
+}
+.ce[data-skin="zara"] .ce-table td:last-child {
+  background: #ece3d6;
+}
+.ce[data-skin="zara"] .ce-table tbody th {
+  font-family: var(--zr-serif);
+  font-weight: 400;
+  font-size: 1.55rem;
+  color: var(--zr-tag);
+  background: var(--zr-burg);
+}
+.ce[data-skin="zara"] .ce-table tbody tr:nth-child(2) th {
+  background: var(--zr-brown);
+}
+.ce[data-skin="zara"] .ce-table tbody tr:nth-child(3) th {
+  background: var(--zr-black);
+}
+.ce[data-skin="zara"] .ce-table thead th {
+  border-bottom: 0;
+  color: var(--zr-burg);
+  padding-bottom: 4px;
+}
+
+/* Strategy: a flat look-numbered list (the staircase indent is the site's motif, not Zara's) */
+.ce[data-skin="zara"] .ce-steps li {
+  padding-left: 0;
+  grid-template-columns: 76px 1fr;
+  font-size: 1.22rem;
+}
+.ce[data-skin="zara"] .ce-steps .display {
+  color: var(--zr-burg);
+  font-family: var(--zr-serif);
+  font-style: italic;
+  font-size: 2.2rem;
+}
+.ce[data-skin="zara"] .ce-brief .lead,
+.ce[data-skin="zara"] .ce-situation {
+  font-family: var(--zr-serif);
+}
+.ce[data-skin="zara"] .ce-option-t,
+.ce[data-skin="zara"] .ce-col h3,
+.ce[data-skin="zara"] .ce-summary h3 {
+  font-family: var(--zr-serif);
+  font-weight: 400;
+  font-size: 1.45rem;
+}
+.ce[data-skin="zara"] .ce-option-t {
+  color: var(--zr-black);
+}
+.ce[data-skin="zara"] .ce-letter {
+  font-family: var(--zr-serif);
+  font-weight: 400;
+}
+.ce[data-skin="zara"] .ce-options[data-layout="cards"] .ce-option {
+  background: var(--cs-surface);
+}
+.ce[data-skin="zara"] .ce-options[data-layout="cards"] .ce-option-t {
+  background: #ece3d6;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+.ce[data-skin="zara"] .ce-branch-points dd {
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+.ce[data-skin="zara"] .ce-fig {
+  border: 0;
+  background: #e9e4dc;
+}
+
+/* Charts in the lookbook palette */
+.ce[data-skin="zara"] .cc {
+  background: var(--cs-surface);
+}
+.ce[data-skin="zara"] .cc-big {
+  font-family: var(--zr-serif);
+  color: var(--zr-burg);
+}
+.ce[data-skin="zara"] .cc-cell-fill,
+.ce[data-skin="zara"] .cc-glyph {
+  background: var(--zr-burg);
+}
+.ce[data-skin="zara"] .cc-glyph {
+  width: 12px;
+  height: 18px;
+  clip-path: polygon(50% 0, 100% 28%, 100% 100%, 0 100%, 0 28%);
+}
+.ce[data-skin="zara"] .cc-count-n {
+  font-family: var(--zr-serif);
+}
+
+@keyframes zr-swing {
+  0% {
+    opacity: 0.35;
+    transform: translateY(-10px) rotate(-7deg);
+  }
+  45% {
+    opacity: 1;
+    transform: translateY(0) rotate(3.5deg);
+  }
+  75% {
+    transform: rotate(-1.2deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes zr-swing-sm {
+  0% {
+    transform: scale(1.45) rotate(-14deg);
+  }
+  60% {
+    transform: scale(1.45) rotate(6deg);
+  }
+}
+@keyframes zr-settle {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 860px) {
+  .zr-cover {
+    grid-template-columns: 1fr;
+  }
+  .zr-cover-fig {
+    order: -1;
+    max-height: 52svh;
+  }
+  .zr-tags {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin-inline: auto;
+  }
+  .zr-tags li + li {
+    margin-top: -8px;
+  }
+}
+@media (max-width: 640px) {
+  .ce[data-skin="zara"] .ce-table {
+    border-spacing: 0;
+  }
+  .ce[data-skin="zara"] .ce-table tbody tr {
+    padding-block: 0 14px;
+    border-bottom: 0;
+    gap: 0;
+  }
+  .ce[data-skin="zara"] .ce-table tbody th {
+    padding: 16px 20px;
+    font-size: 1.4rem;
+  }
+  .ce[data-skin="zara"] .ce-table td {
+    border-left: 0;
+    padding: 16px 20px;
+    font-size: 1.05rem;
+  }
+  .ce[data-skin="zara"] .ce-table td::before {
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    color: var(--zr-burg);
+  }
+  .ce[data-skin="zara"] .ce-steps li {
+    grid-template-columns: 48px 1fr;
+    gap: 12px;
+    font-size: 1.08rem;
+  }
+  .ce[data-skin="zara"] .ce-steps .display {
+    font-size: 1.8rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .zr-tags li[data-on="true"],
+  .zr-cover-fig img,
+  .ce[data-skin="zara"] .ce-route li[data-here] .ce-dot::before {
+    animation: none;
+  }
+}

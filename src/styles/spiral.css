@@ -1,0 +1,369 @@
+/* ============================================================
+   CASE STUDY LAB: spiral stage, themed panel, catalogue
+   ============================================================ */
+html.snap-y {
+  scroll-snap-type: y proximity;
+}
+.lab {
+  background: var(--c-paper);
+  padding-top: calc(var(--nav-h) + 30px);
+}
+.lab-head {
+  display: grid;
+  gap: 18px;
+  padding-bottom: clamp(30px, 5vw, 60px);
+}
+.lab-h1 {
+  font-size: clamp(2.6rem, 1rem + 5vw, 6rem);
+  max-width: 14ch;
+}
+.lab-lead {
+  max-width: 58ch;
+  color: var(--fg-soft);
+}
+.lab-skip {
+  justify-self: start;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--c-accent-text);
+}
+
+/* ---------- pinned track ---------- */
+.sp-track {
+  position: relative;
+}
+.sp-snap {
+  position: absolute;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  scroll-snap-align: start;
+  pointer-events: none;
+}
+.sp-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(380px, 0.6fr);
+  grid-template-rows: minmax(0, 1fr);
+  padding: var(--nav-h) 0 0 var(--gutter);
+  overflow: hidden;
+}
+.sp-canvas {
+  position: relative;
+  z-index: 0;
+  min-width: 0;
+  min-height: 0;
+  touch-action: pan-y;
+}
+.sp-canvas canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+.sp-still {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: min(78%, 520px);
+  height: auto;
+  box-shadow: 0 18px 40px -22px rgba(41, 51, 46, 0.45);
+}
+.sp-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--mute);
+}
+.sp-hint {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 18px;
+  color: var(--mute);
+}
+
+/* progress ticks: a quiet table of contents beside the spiral */
+.sp-ticks {
+  align-self: center;
+  position: relative;
+  z-index: 1;
+}
+.sp-ticks ol {
+  display: grid;
+  gap: 2px;
+}
+.sp-ticks button {
+  display: grid;
+  grid-template-columns: 18px auto;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px 7px 0;
+  text-align: left;
+  color: var(--mute);
+  transition: color var(--dur-micro) var(--ease-out);
+}
+.sp-ticks .tick {
+  height: 1px;
+  background: currentColor;
+  transform-origin: left;
+  transform: scaleX(0.45);
+  transition: transform var(--dur-ui) var(--ease-out);
+}
+.sp-ticks button:hover,
+.sp-ticks button:focus-visible {
+  color: var(--c-ink);
+}
+.sp-ticks button[aria-current="true"] {
+  color: var(--c-accent-text);
+}
+.sp-ticks button[aria-current="true"] .tick {
+  transform: scaleX(1);
+}
+
+/* ---------- the panel: each selection wipes in from the spiral side, in its case's colours ---------- */
+.lp {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-areas: "panel";
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+.lp-layer {
+  grid-area: panel;
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  padding: clamp(30px, 4vw, 70px) var(--gutter) clamp(40px, 4vw, 70px) clamp(30px, 3.6vw, 64px);
+  background: var(--lp-bg);
+  color: var(--lp-ink);
+  /* a hairline edge: some case colours sit close to the page colour */
+  box-shadow: inset 1px 0 0 var(--lp-line);
+  animation: lp-wipe 760ms var(--ease-in-out) both;
+}
+@keyframes lp-wipe {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+.lp-in {
+  display: grid;
+  gap: 16px;
+  max-width: 34rem;
+}
+.lp-in > * {
+  min-width: 0;
+  animation: lp-rise 640ms var(--ease-out) both;
+  animation-delay: calc(180ms + var(--k, 0) * 60ms);
+}
+.lp-in > :nth-child(2) {
+  --k: 1;
+}
+.lp-in > :nth-child(3) {
+  --k: 2;
+}
+.lp-in > :nth-child(4) {
+  --k: 3;
+}
+.lp-in > :nth-child(5) {
+  --k: 4;
+}
+.lp-in > :nth-child(6) {
+  --k: 5;
+}
+@keyframes lp-rise {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+}
+.lp-layer :focus-visible {
+  outline-color: var(--lp-ink);
+}
+.lp-count {
+  color: var(--lp-soft);
+}
+.lp-n {
+  margin-right: 4px;
+  font-family: var(--lp-font);
+  font-weight: var(--lp-weight);
+  font-size: 2.4rem;
+  letter-spacing: var(--lp-track);
+  color: var(--lp-accent);
+}
+.lp-cat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  color: var(--lp-soft);
+}
+.lp-wip {
+  border-bottom: 1px solid currentColor;
+}
+.lp-title {
+  font-family: var(--lp-font);
+  font-weight: var(--lp-weight);
+  text-transform: var(--lp-case);
+  letter-spacing: var(--lp-track);
+  font-size: clamp(2.5rem, 1.1rem + 2.7vw, 4.6rem);
+  line-height: 0.98;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  text-wrap: balance;
+}
+.lp-q {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 1.05rem + 0.75vw, 1.95rem);
+  line-height: 1.26;
+  text-wrap: pretty;
+}
+.lp-ctx {
+  color: var(--lp-soft);
+  font-size: 1.04rem;
+  max-width: 46ch;
+}
+.lp-open {
+  margin-top: 8px;
+}
+.lp .btn.solid {
+  background: var(--lp-accent);
+  border-color: var(--lp-accent);
+  color: var(--lp-on);
+}
+.lp .btn.solid::before {
+  background: var(--lp-ink);
+}
+.lp .mag:hover > .btn,
+.lp .mag:focus-visible > .btn {
+  color: var(--lp-bg);
+}
+/* Windows "animation effects" off still shows the wipe: it is the point of the page. */
+@media (prefers-reduced-motion: reduce) {
+  .lp-layer {
+    animation-duration: 760ms !important;
+  }
+  .lp-in > * {
+    animation-duration: 640ms !important;
+  }
+}
+
+/* ---------- catalogue (always present: the accessible way in) ---------- */
+.catalogue {
+  padding-block: clamp(80px, 11.25vw, 175px);
+}
+.cat-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 15px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid var(--c-line);
+}
+.cat-list li {
+  /* a stepped catalogue: each row climbs a little further in */
+  padding-left: calc(var(--i) * clamp(0px, 1.2vw, 18px));
+  border-bottom: 1px solid var(--c-line);
+}
+.cat-row {
+  display: grid;
+  grid-template-columns: 44px minmax(120px, 0.9fr) minmax(0, 2fr) minmax(140px, 0.8fr);
+  gap: 23px;
+  align-items: baseline;
+  padding: 25px 0;
+  transition:
+    background-color var(--dur-micro) var(--ease-out),
+    box-shadow var(--dur-micro) var(--ease-out);
+}
+/* highlight reaches past the text; the text keeps its column edge */
+.cat-row:hover,
+.cat-row:focus-visible {
+  background: var(--c-select);
+  box-shadow:
+    -12px 0 0 var(--c-select),
+    12px 0 0 var(--c-select);
+}
+.cat-list li[data-selected] .cat-n {
+  color: var(--c-accent-text);
+}
+.cat-co {
+  font-weight: 600;
+  letter-spacing: -0.008em;
+  font-size: 1.25rem;
+}
+.cat-q {
+  color: var(--fg-soft);
+}
+.cat-m {
+  color: var(--mute);
+  text-align: right;
+}
+.cat-foot {
+  display: flex;
+  gap: 35px;
+  padding-top: 35px;
+}
+
+@media (max-width: 1100px) {
+  .sp-stage {
+    grid-template-columns: minmax(0, 1fr) minmax(340px, 0.85fr);
+  }
+  .sp-ticks {
+    display: none;
+  }
+}
+@media (max-width: 860px) {
+  .sp-stage {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    padding: var(--nav-h) 0 0;
+  }
+  .sp-hint {
+    display: none;
+  }
+  .lp {
+    height: clamp(270px, 40svh, 340px);
+  }
+  .lp-layer {
+    align-content: start;
+    box-shadow: inset 0 1px 0 var(--lp-line);
+    padding: clamp(20px, 3.4svh, 30px) var(--gutter) 24px;
+  }
+  .lp-in {
+    gap: clamp(8px, 1.5svh, 14px);
+  }
+  .lp-n {
+    font-size: 1.7rem;
+  }
+  .lp-title {
+    font-size: clamp(2rem, 1.3rem + 3vw, 2.8rem);
+  }
+  .lp-q {
+    font-size: clamp(1.08rem, 0.96rem + 0.6vw, 1.3rem);
+  }
+  .lp-ctx {
+    display: none;
+  }
+  .lp-open {
+    margin-top: 4px;
+  }
+  .cat-row {
+    grid-template-columns: 36px 1fr;
+    row-gap: 4px;
+  }
+  .cat-q,
+  .cat-m {
+    grid-column: 2;
+    text-align: left;
+  }
+  .cat-list li {
+    padding-left: 0;
+  }
+}

@@ -1,0 +1,720 @@
+{
+  "id": "04_Reliance_Retail",
+  "slug": "04-reliance-retail",
+  "motif": "Stockroom to doorstep",
+  "slideCount": 15,
+  "company": "Reliance",
+  "question": "Where should the next rupee go?",
+  "period": "FY26",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Open more stores",
+      "detail": "Reach customers in areas the current stores struggle to serve.",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "Improve existing stores",
+      "detail": "Move stock to the stores where shoppers need it most.",
+      "to": 11
+    },
+    {
+      "letter": "C",
+      "title": "Discount online orders",
+      "detail": "Offer a lower price to attract new JioMart customers.",
+      "to": 12
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "RETAIL STRATEGY / FY26",
+        "Reliance",
+        "Retail",
+        "Where should the next rupee go?"
+      ],
+      "links": [
+        {
+          "label": "Open the case",
+          "to": 2
+        }
+      ],
+      "cue": "A single packet of rice makes three uses of capital concrete. Ask where an extra rupee could produce the highest return.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "Reliance Industries Limited. Integrated Annual Report 2025–26, Retail, Business Performance and Financial Performance.",
+          "url": "https://www.ril.com/ar2025-26/retail.html"
+        },
+        {
+          "label": "The journey of this pack is a fictional example. The photographs illustrate separate stages and do not document an individual order. Mint.",
+          "url": "https://images.livemint.com/img/2021/02/24/original/K9S07N10_1614189889324_1614189896784.jpg"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "CONTENTS",
+        "Stockroom to doorstep"
+      ],
+      "links": [
+        {
+          "label": "03",
+          "to": 3
+        },
+        {
+          "label": "The problem",
+          "to": 3
+        },
+        {
+          "label": "04",
+          "to": 4
+        },
+        {
+          "label": "Financial snapshot",
+          "to": 4
+        },
+        {
+          "label": "05",
+          "to": 5
+        },
+        {
+          "label": "Where costs arise",
+          "to": 5
+        },
+        {
+          "label": "06",
+          "to": 6
+        },
+        {
+          "label": "What to measure",
+          "to": 6
+        },
+        {
+          "label": "07",
+          "to": 7
+        },
+        {
+          "label": "The store pilot",
+          "to": 7
+        },
+        {
+          "label": "08",
+          "to": 8
+        },
+        {
+          "label": "Your decision",
+          "to": 8
+        },
+        {
+          "label": "13",
+          "to": 13
+        },
+        {
+          "label": "Compare the options",
+          "to": 13
+        },
+        {
+          "label": "14",
+          "to": 14
+        },
+        {
+          "label": "Delivery slip and verdict",
+          "to": 14
+        }
+      ],
+      "cue": "The warehouse image illustrates the first step. Start with the problem or go straight to the management decision.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "The journey of this pack is a fictional example. The photographs illustrate separate stages and do not document an individual order. Illustrative warehouse via Business Standard. The image does not identify a Reliance facility..",
+          "url": "https://bsmedia.business-standard.com/_media/bs/img/article/2024-08/23/full/1724391703-0124.jpg?im=FitAndFill%3D%28826%2C465%29"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "01 STOCKROOM",
+        "One pack of rice, three ways to invest",
+        "GOOD LIFE / 1 KG",
+        "Stockroom",
+        "Imagine a warehouse with plenty of rice. One store has a month’s supply. Another has just sold its last pack.",
+        "Store shelf",
+        "A customer orders rice on JioMart. The employee filling the order at the second store finds an empty shelf.",
+        "Decision",
+        "Would you open a closer store, move stock between stores or offer a discount on the next order?",
+        "ILLUSTRATIVE ORDER / ITEM 491638653"
+      ],
+      "links": [
+        {
+          "label": "Financial snapshot",
+          "to": 4
+        }
+      ],
+      "cue": "This is a hypothetical shortage. The product exists, but we have no store-level inventory information for it.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "JioMart. Good Life Biryani Basmati Rice 1 kg, article 491638653.",
+          "url": "https://www.jiomart.com/product/good-life-biryani-basmati-rice-1-kg-mffmwa-7512688"
+        },
+        {
+          "label": "The journey of this pack is a fictional example. The photographs illustrate separate stages and do not document an individual order. Good Life rice pack, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386531.jpg.295471f644.jpg"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "02 DISPATCH LABELS",
+        "Revenue grew faster than EBITDA",
+        "RELIANCE RETAIL / FY26 COMPARED WITH FY25",
+        "01",
+        "REVENUE FROM OPERATIONS",
+        "₹3,28,202 cr",
+        "FY25 ₹2,91,043 cr",
+        "Revenue grew 12.8%.",
+        "02",
+        "EBITDA",
+        "₹27,034 cr",
+        "FY25 ₹25,094 cr",
+        "EBITDA grew 7.7%.",
+        "03",
+        "EBITDA MARGIN",
+        "8.2%",
+        "FY25 8.6%",
+        "The margin fell by 0.4 percentage points.",
+        "Reliance attributed part of the margin decline to growth in local home delivery.",
+        "Reliance Industries, FY26 annual report, Retail. EBITDA margin uses revenue from operations."
+      ],
+      "links": [
+        {
+          "label": "Where costs arise",
+          "to": 5
+        }
+      ],
+      "cue": "EBITDA means earnings before interest, taxes, depreciation and amortisation. A larger business can earn more in absolute terms while earning less per rupee. These are retail segment results, not grocery or JioMart margins.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "Reliance Industries Limited. Integrated Annual Report 2025–26, Retail, Business Performance and Financial Performance.",
+          "url": "https://www.ril.com/ar2025-26/retail.html"
+        },
+        {
+          "label": "Reliance separately reports gross revenue of ₹3,71,085 crore, up 12.1%. This slide uses revenue from operations throughout. Good Life pack barcode, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386532.jpg.6d41b09844.jpg"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "03 STORE SHELF",
+        "What does an empty shelf cost?",
+        "Money tied up in stock",
+        "Rice sitting in one store ties up cash while an empty shelf costs another store a sale.",
+        "A wasted trip",
+        "A picker who cannot find the rice spends time checking stock and offering a substitute.",
+        "An expensive replacement",
+        "Sending the pack from another store can save the order. A second delivery can also erase its profit.",
+        "ITEM 491638653 / SHELF EMPTY"
+      ],
+      "links": [
+        {
+          "label": "What to measure",
+          "to": 6
+        }
+      ],
+      "cue": "These are possible costs to investigate. Check actual cancellation records and picking times before drawing a conclusion about any store.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "The journey of this pack is a fictional example. The photographs illustrate separate stages and do not document an individual order. JioMart. Good Life Biryani Basmati Rice 1 kg, article 491638653.",
+          "url": "https://www.jiomart.com/product/good-life-biryani-basmati-rice-1-kg-mffmwa-7512688"
+        },
+        {
+          "label": "Reliance Retail.",
+          "url": "https://relianceretail.com/img/banner/bs1.jpg"
+        },
+        {
+          "label": "Good Life rice pack, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386531.jpg.295471f644.jpg"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "03 STORE SHELF",
+        "How would you measure the return?",
+        "Investment",
+        "What to compare",
+        "What to watch",
+        "More stores",
+        "Compare sales per square foot across similar stores. Deduct sales taken from nearby outlets.",
+        "Operating profit per store and time to break even",
+        "Better stock control",
+        "Track how quickly rice sells and how often the picker finds it on the shelf.",
+        "Inventory turnover and stockout rate",
+        "Online discounts",
+        "Subtract the discount, product cost, picking, packing and delivery from the order value.",
+        "Contribution per order and full-price repeat orders",
+        "For each option, compare the extra operating profit with the capital it requires.",
+        "ITEM 491638653 / CHECK NEARBY STOCK"
+      ],
+      "links": [
+        {
+          "label": "The store pilot",
+          "to": 7
+        }
+      ],
+      "cue": "Calculate return on capital employed as operating profit divided by capital employed. Use consistent periods and compare stores of similar age, size and format. Track lost sales when stock is reduced.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "Good Life rice pack, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386531.jpg.295471f644.jpg"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "04 REPLENISHMENT",
+        "Could a stock transfer save the sale?",
+        "01",
+        "Match similar stores",
+        "Pair stores with similar sales and delivery demand. Keep one store in each pair on its usual routine.",
+        "02",
+        "Move rice to the busier shelf",
+        "For four weeks, change replenishment at the test stores. Record empty shelves and transfer costs.",
+        "03",
+        "Check the whole order",
+        "Compare changes in profit and availability across both groups. Check that the sending store still has enough rice.",
+        "PROPOSED TEST / FOUR WEEKS"
+      ],
+      "links": [
+        {
+          "label": "Your decision",
+          "to": 8
+        }
+      ],
+      "cue": "A pilot can reveal whether the bottleneck is allocation, replenishment frequency or inaccurate stock records. Adjust for seasonality and repeat the test before committing substantial capital.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "Reliance Industries, FY26 annual report.",
+          "url": "https://www.ril.com/ar2025-26/images/retail.jpg"
+        },
+        {
+          "label": "Good Life rice pack, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386531.jpg.295471f644.jpg"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "05 ONLINE ORDER",
+        "HYPOTHETICAL SCENARIO / FY27",
+        "Your decision",
+        "You run a group of grocery stores. One store has rice to spare. At another, an online order is waiting for that same pack.",
+        "You can fund one priority this quarter."
+      ],
+      "links": [
+        {
+          "label": "Review the options",
+          "to": 9
+        }
+      ],
+      "cue": "The order illustrates a recurring problem. Choose how to invest next quarter’s budget, rather than solving only today’s delivery.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "The journey of this pack is a fictional example. The photographs illustrate separate stages and do not document an individual order. JioMart. Good Life Biryani Basmati Rice 1 kg, article 491638653.",
+          "url": "https://www.jiomart.com/product/good-life-biryani-basmati-rice-1-kg-mffmwa-7512688"
+        },
+        {
+          "label": "The Economic Times.",
+          "url": "https://img.etimg.com/thumb/width-1200%2Cheight-900%2Cimgsize-149208%2Cresizemode-75%2Cmsid-114756053/industry/services/retail/reliance-plays-catch-up-to-ride-india-quick-commerce-wave.jpg"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "05 ONLINE ORDER",
+        "Where should the next rupee go?",
+        "You have one investment budget. Choose the plan you would fund.",
+        "ORDER PENDING / GOOD LIFE RICE, 1 KG"
+      ],
+      "links": [
+        {
+          "label": "Open more stores",
+          "to": 10
+        },
+        {
+          "label": "Reach customers in areas the current stores struggle to serve.",
+          "to": 10
+        },
+        {
+          "label": "Choose A",
+          "to": 10
+        },
+        {
+          "label": "Improve existing stores",
+          "to": 11
+        },
+        {
+          "label": "Move stock to the stores where shoppers need it most.",
+          "to": 11
+        },
+        {
+          "label": "Choose B",
+          "to": 11
+        },
+        {
+          "label": "Discount online orders",
+          "to": 12
+        },
+        {
+          "label": "Offer a lower price to attract new JioMart customers.",
+          "to": 12
+        },
+        {
+          "label": "Choose C",
+          "to": 12
+        },
+        {
+          "label": "Compare all three",
+          "to": 13
+        }
+      ],
+      "cue": "Select an option to test it. Each branch leads back here or to the same comparison page.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "The journey of this pack is a fictional example. The photographs illustrate separate stages and do not document an individual order. JioMart. Good Life Biryani Basmati Rice 1 kg, article 491638653.",
+          "url": "https://www.jiomart.com/product/good-life-biryani-basmati-rice-1-kg-mffmwa-7512688"
+        },
+        {
+          "label": "SMART Bazaar storefront.",
+          "url": "https://getoccupi.com/cdn-cgi/image/width%3D900%2Cquality%3D85%2Cformat%3Dauto/https%3A/static.getoccupi.com/uploads/mall_photo/photo/14080/smart-bazaar-kalkaji-delhi-supermarkets-bodZ1JvM5S.jpg"
+        },
+        {
+          "label": "Reliance SMART grocery aisle, Reliance Retail.",
+          "url": "https://relianceretail.com/img/brands/smart-sm-banner.jpg"
+        },
+        {
+          "label": "Reuters.",
+          "url": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/CUD6HB3JD5PDHOAZGF6JASH3CQ.jpg"
+        },
+        {
+          "label": "Good Life rice pack, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386531.jpg.295471f644.jpg"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "OPTION A / EXPANSION",
+        "Would another store reach new customers?",
+        "Reliance Retail ended FY26 with 20,160 stores across all formats.",
+        "When it works",
+        "A neighbourhood has enough unmet demand to cover a new lease, staff and opening stock.",
+        "What could go wrong",
+        "The new store may take orders from nearby branches while the same stock problems persist.",
+        "Before signing a lease",
+        "Estimate extra daily sales after subtracting sales lost at neighbouring sites. Would the gross profit cover fixed costs?",
+        "RELIANCE INDUSTRIES / FY26 RETAIL REPORT"
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Apply a hurdle rate to the extra store profit after accounting for nearby branches. Review sales density against existing locations of comparable age.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "Reliance Industries Limited. Integrated Annual Report 2025–26, Retail, Business Performance and Financial Performance.",
+          "url": "https://www.ril.com/ar2025-26/retail.html"
+        },
+        {
+          "label": "SMART Bazaar storefront.",
+          "url": "https://static.wixstatic.com/media/b5d8ea_03c4ada8ee784036aa813d347ef6060e~mv2.jpg/v1/fill/w_1000%2Ch_715%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/b5d8ea_03c4ada8ee784036aa813d347ef6060e~mv2.jpg"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "OPTION B / INVENTORY",
+        "How much cash could lower stock levels free?",
+        "ILLUSTRATIVE PILOT / 50 STORES",
+        "Daily sales per store",
+        "8 packs",
+        "Reduction in stock held",
+        "5 days",
+        "Cost per pack",
+        "₹80",
+        "Cash released per store",
+        "₹3,200",
+        "Across 50 stores, that releases ₹1.6 lakh in working capital.",
+        "Five days of sales equal 40 packs per store. At ₹80 each, that frees ₹3,200.",
+        "Moving packs between stores alone frees no cash. The group must hold less stock overall.",
+        "ASSUMPTION / SALES VOLUME HOLDS STEADY"
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Five fewer days of stock at eight units per day removes forty packs per store. Across fifty stores the reduction is 2,000 packs. At an assumed ₹80 unit cost this releases ₹1,60,000 in working capital once, with payables unchanged. It does not add ₹1,60,000 to operating profit. Verify that warehouse stock has not increased and customers can still buy rice.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "JioMart. Good Life Biryani Basmati Rice 1 kg, article 491638653.",
+          "url": "https://www.jiomart.com/product/good-life-biryani-basmati-rice-1-kg-mffmwa-7512688"
+        },
+        {
+          "label": "All financial assumptions and quantities on this page are illustrative. The ₹80 cost is not a reported cost or a retail price. Good Life rice pack, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386531.jpg.295471f644.jpg"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "OPTION C / DISCOUNTS",
+        "Would customers return at full price?",
+        "JioMart used more than 3,100 stores to fulfil local orders in FY26.",
+        "When it works",
+        "A first-order discount attracts new customers who later buy at the regular price.",
+        "What could go wrong",
+        "Regular shoppers may claim the discount on orders they would have placed anyway.",
+        "Before extending the offer",
+        "If an order earns ₹30 after variable costs, a ₹40 discount leaves a ₹10 loss. Can later orders cover it?",
+        "DISCOUNT EXAMPLE / ILLUSTRATIVE FIGURES"
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "The arithmetic is illustrative. Recovering the ₹10 loss requires incremental future contribution, after accounting for customers who would have returned without the offer.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "Reliance Industries Limited. Integrated Annual Report 2025–26, Retail, Business Performance and Financial Performance.",
+          "url": "https://www.ril.com/ar2025-26/retail.html"
+        },
+        {
+          "label": "The Economic Times.",
+          "url": "https://img.etimg.com/thumb/width-1600%2Cheight-900%2Cimgsize-79526%2Cresizemode-75%2Cmsid-90479709/tech/technology/war-for-instant-grocery-delivery-set-to-intensify-with-entry-of-reliances-jiomart.jpg"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "06 DISPATCH",
+        "Which plan fits the problem?",
+        "The right choice depends on why the customer could not get the rice.",
+        "Plan",
+        "When it makes sense",
+        "What to verify",
+        "Customers live too far from the nearest store.",
+        "Can new sales cover the lease after allowing for lost sales nearby?",
+        "The pack is in the wrong store and replenishment is slow.",
+        "Can the group fill more orders at a lower total cost?",
+        "The rice is available, but the price keeps customers from ordering.",
+        "Do later orders repay the discount after delivery costs?",
+        "ORDER 01 / READY FOR DISPATCH"
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Open more stores",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 11
+        },
+        {
+          "label": "Improve existing stores",
+          "to": 11
+        },
+        {
+          "label": "C",
+          "to": 12
+        },
+        {
+          "label": "Discount online orders",
+          "to": 12
+        },
+        {
+          "label": "Delivery slip",
+          "to": 14
+        }
+      ],
+      "cue": "If the customer already wants to buy at the current price, a discount spends money without fixing availability. A new site makes sense where access is the bottleneck.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "Good Life rice pack, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386531.jpg.295471f644.jpg"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "07 DELIVERY SLIP",
+        "I’d improve the existing stores first",
+        "DELIVERY SLIP / 01",
+        "Good Life Basmati rice 1 kg × 1 pack",
+        "ITEM 491638653",
+        "B / STOCK REALLOCATION",
+        "Why B",
+        "The customer wants the rice and the network already has it. Moving stock can fill the order without adding a lease.",
+        "When to expand",
+        "Expand the pilot if stores fill more orders and earn more after transfer costs, without creating new shortages.",
+        "When to change course",
+        "Consider a new store if distance still blocks enough orders to cover the cost of a new site.",
+        "CASE RECOMMENDATION / ILLUSTRATIVE ORDER"
+      ],
+      "links": [
+        {
+          "label": "Complete delivery",
+          "to": 15
+        }
+      ],
+      "cue": "This is my recommendation under the assumptions in the case. A transfer addresses the immediate shortage. Only better replenishment that reduces total average inventory can produce the additional cash benefit.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "JioMart. Good Life Biryani Basmati Rice 1 kg, article 491638653.",
+          "url": "https://www.jiomart.com/product/good-life-biryani-basmati-rice-1-kg-mffmwa-7512688"
+        },
+        {
+          "label": "The journey of this pack is a fictional example. The photographs illustrate separate stages and do not document an individual order. Good Life rice pack, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386531.jpg.295471f644.jpg"
+        },
+        {
+          "label": "Good Life pack barcode, JioMart.",
+          "url": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/0000000004916386532.jpg.6d41b09844.jpg"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "",
+      "items": [
+        "DELIVERED",
+        "Thank you",
+        "How many lost orders would justify opening a store closer to your customers?"
+      ],
+      "links": [
+        {
+          "label": "Revisit the decision",
+          "to": 9
+        }
+      ],
+      "cue": "Close by asking for an investment threshold. Estimate how many additional orders at the expected contribution would cover the fixed and capital costs of a new site.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Reliance Retail case study and original scenario.",
+          "url": "https://tally.so/r/q4L6gg"
+        },
+        {
+          "label": "The journey of this pack is a fictional example. The photographs illustrate separate stages and do not document an individual order. JioMart campaign via afaqs!.",
+          "url": "https://img-cdn.publive.online/fit-in/1200x675/afaqs/media/post_attachments/655af79046ac07109552f3c5da7995d0b2f9541c8cbdf168cb825ded32b12bf0.jpg"
+        }
+      ]
+    }
+  ]
+}

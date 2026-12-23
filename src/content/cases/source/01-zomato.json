@@ -1,0 +1,562 @@
+{
+  "id": "01_Zomato",
+  "slug": "01-zomato",
+  "motif": "Food delivery journey",
+  "slideCount": 15,
+  "company": "Zomato",
+  "question": "Can Zomato keep growing without losing its profit?",
+  "period": "FY24",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Bring back discounts",
+      "detail": "Offer larger discounts across food delivery.",
+      "to": 13
+    },
+    {
+      "letter": "B",
+      "title": "Expand selectively",
+      "detail": "Protect food margins and fund proven Blinkit locations.",
+      "to": 14
+    },
+    {
+      "letter": "C",
+      "title": "Expand Blinkit rapidly",
+      "detail": "Open dark stores ahead of competitors.",
+      "to": 15
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "INTERACTIVE CASE STUDY / FY24",
+        "Zomato",
+        "Can Zomato keep growing without losing its profit?"
+      ],
+      "links": [
+        {
+          "label": "Start the case",
+          "to": 2
+        }
+      ],
+      "cue": "Ask which business is paying for growth and which one still needs investment. The case takes the perspective of FY24.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Zomato strategic case study."
+        },
+        {
+          "label": "Rider and road from the original presentation, pages 4–8."
+        },
+        {
+          "label": "Cover, map and closing artwork are illustrations."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "Your delivery route"
+      ],
+      "links": [
+        {
+          "label": "01",
+          "to": 3
+        },
+        {
+          "label": "The problem",
+          "to": 3
+        },
+        {
+          "label": "02",
+          "to": 4
+        },
+        {
+          "label": "Data snapshot",
+          "to": 4
+        },
+        {
+          "label": "03",
+          "to": 5
+        },
+        {
+          "label": "Root causes",
+          "to": 5
+        },
+        {
+          "label": "04",
+          "to": 6
+        },
+        {
+          "label": "Levers & KPIs",
+          "to": 6
+        },
+        {
+          "label": "05",
+          "to": 7
+        },
+        {
+          "label": "Recommended strategy",
+          "to": 7
+        },
+        {
+          "label": "06",
+          "to": 8
+        },
+        {
+          "label": "Your part",
+          "to": 8
+        },
+        {
+          "label": "07",
+          "to": 11
+        },
+        {
+          "label": "Summary",
+          "to": 11
+        }
+      ],
+      "cue": "Open any chapter or follow the case in order.",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf"
+        },
+        {
+          "label": "Zomato, Armaan Bhargava."
+        },
+        {
+          "label": "Original analysis and recommendations."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "The problem",
+        "Business",
+        "Food delivery margins improved as Zomato reduced discounts and delivered orders more efficiently.",
+        "Pressure",
+        "Customers can switch apps when fees rise. Restaurants can resist higher commissions.",
+        "Decision",
+        "How quickly can Zomato expand Blinkit while protecting those gains?"
+      ],
+      "links": [],
+      "cue": "How quickly can Zomato expand Blinkit while protecting those gains?",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf"
+        },
+        {
+          "label": "Zomato, Armaan Bhargava."
+        },
+        {
+          "label": "Original analysis and recommendations."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "Data snapshot",
+        "Consolidated net profit",
+        "Zomato moved from a loss of 971 crore rupees in FY23 to a profit in FY24.",
+        "Food delivery contribution margin",
+        "Contribution rose from 4.5% to 6.9% of gross order value. Lower discounts and more efficient deliveries helped.",
+        "Blinkit at 31 March 2024",
+        "Blinkit added 40% more stores in a year. Each store needs enough orders to cover staff and delivery costs.",
+        "ZOMATO / FY24",
+        "What the numbers mean",
+        "₹351 crore",
+        "6.9%",
+        "526 stores",
+        "Source: Zomato Annual Report 2023–24, p. 22, and 2024 AGM transcript, p. 3."
+      ],
+      "links": [],
+      "cue": "Ask which of these measures would tell you whether one more Blinkit store is worth opening. The food delivery percentage is contribution divided by gross order value. Group profit includes all businesses.",
+      "sources": [
+        {
+          "label": "Zomato Annual Report 2023–24, operational and financial highlights, p. 22.",
+          "url": "https://b.zmtcdn.com/investor-relations/Zomato_Annual_Report_2023-24.pdf#page=25"
+        },
+        {
+          "label": "Zomato AGM transcript, p. 3.",
+          "url": "https://b.zmtcdn.com/investor-relations/7b962bb7d0e3f7d35ffa740521401241_1726712630.pdf#page=3"
+        },
+        {
+          "label": "Armaan Bhargava, Zomato strategic case study, p. 4, on food delivery and store economics."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "Root causes",
+        "Price competition",
+        "Swiggy can match promotions, leaving both platforms to pay more for the same customers.",
+        "Restaurant margins",
+        "Higher commissions can lead restaurants to raise menu prices or withdraw offers.",
+        "Store density",
+        "Blinkit needs enough nearby orders to cover picking, delivery and the cost of each location."
+      ],
+      "links": [],
+      "cue": "Which explanation could you test first?",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf"
+        },
+        {
+          "label": "Zomato, Armaan Bhargava."
+        },
+        {
+          "label": "Original analysis and recommendations."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "Levers & KPIs",
+        "Action",
+        "How to test it",
+        "What to track",
+        "Promotions",
+        "Compare customers who receive an offer with a similar group who pay full price.",
+        "Repeat orders and contribution",
+        "Delivery routes",
+        "Batch nearby orders where extra stops do not compromise delivery times.",
+        "Cost per order and delivery time",
+        "Blinkit expansion",
+        "Compare stores of the same age before funding the next location.",
+        "Store contribution and payback"
+      ],
+      "links": [],
+      "cue": "What would make you reverse course?",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf"
+        },
+        {
+          "label": "Zomato, Armaan Bhargava."
+        },
+        {
+          "label": "Original analysis and recommendations."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "Recommended strategy",
+        "1",
+        "Reserve discounts for customers likely to reorder.",
+        "2",
+        "Test delivery batching in dense neighbourhoods.",
+        "3",
+        "Offer restaurants optional advertising products.",
+        "4",
+        "Compare Blinkit stores at similar stages of operation.",
+        "5",
+        "Fund new sites where local order volume supports the cost."
+      ],
+      "links": [],
+      "cue": "Which action would you fund first?",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf"
+        },
+        {
+          "label": "Zomato, Armaan Bhargava."
+        },
+        {
+          "label": "Original analysis and recommendations."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "Your part",
+        "You control next quarter’s budget. Choose one of three routes and see what your decision puts at risk."
+      ],
+      "links": [
+        {
+          "label": "Choose a route",
+          "to": 9
+        }
+      ],
+      "cue": "Ask the audience to choose before showing the comparison.",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf • Zomato, Armaan Bhargava. Your Part.",
+          "url": "https://tally.so/r/dW7DVN"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "Which growth plan would you fund?",
+        "HYPOTHETICAL",
+        "Discounts could bring customers back, restaurants oppose higher commissions and Blinkit needs cash for new stores. You can fund one plan next quarter."
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 13
+        },
+        {
+          "label": "Bring back discounts",
+          "to": 13
+        },
+        {
+          "label": "Offer larger discounts across food delivery.",
+          "to": 13
+        },
+        {
+          "label": "B",
+          "to": 14
+        },
+        {
+          "label": "Expand selectively",
+          "to": 14
+        },
+        {
+          "label": "Protect food margins and fund proven Blinkit locations.",
+          "to": 14
+        },
+        {
+          "label": "C",
+          "to": 15
+        },
+        {
+          "label": "Expand Blinkit rapidly",
+          "to": 15
+        },
+        {
+          "label": "Open dark stores ahead of competitors.",
+          "to": 15
+        },
+        {
+          "label": "Compare all options",
+          "to": 10
+        }
+      ],
+      "cue": "Select A, B or C for individual feedback.",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf • Zomato, Armaan Bhargava. Your Part.",
+          "url": "https://tally.so/r/dW7DVN"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "Weighing the options",
+        "A",
+        "Bring back discounts",
+        "Orders could rise quickly. A matching offer from Swiggy could erase the volume advantage.",
+        "Track contribution per order.",
+        "B",
+        "Expand selectively",
+        "BEST FIT FOR THIS CASE",
+        "This limits exposure to weak stores, though competitors could enter some areas first.",
+        "Track store contribution and payback.",
+        "C",
+        "Expand Blinkit rapidly",
+        "Early entry could secure customers, but each new store adds costs before orders arrive.",
+        "Track orders per store per day."
+      ],
+      "links": [
+        {
+          "label": "Try again",
+          "to": 9
+        }
+      ],
+      "cue": "Ask what would make another option preferable.",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf • Zomato, Armaan Bhargava. Your Part.",
+          "url": "https://tally.so/r/dW7DVN"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "Summary",
+        "01",
+        "Food delivery gains can reverse.",
+        "Check whether customers keep ordering when discounts end.",
+        "02",
+        "Option B limits the cost of expansion.",
+        "Use mature stores to estimate how much demand a new location needs.",
+        "03",
+        "Revisit the pace each quarter.",
+        "Accelerate where new stores cover their costs and recover the original investment."
+      ],
+      "links": [
+        {
+          "label": "Finish",
+          "to": 12
+        }
+      ],
+      "cue": "Which result would change your recommendation?",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf • Zomato, Armaan Bhargava. Your Part.",
+          "url": "https://tally.so/r/dW7DVN"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "ZOMATO / DELIVERY COMPLETE",
+        "Thank you",
+        "What evidence would change your decision?"
+      ],
+      "links": [
+        {
+          "label": "Revisit the scenario",
+          "to": 9
+        }
+      ],
+      "cue": "Invite a different recommendation and ask what evidence supports it.",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf • Zomato, Armaan Bhargava. Your Part.",
+          "url": "https://tally.so/r/dW7DVN"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "Bring back discounts",
+        "YOUR CHOICE",
+        "ROUTE A",
+        "What you risk",
+        "Orders could rise quickly. A matching offer from Swiggy could erase the volume advantage.",
+        "How many customers reorder after the promotion ends?",
+        "Track contribution per order."
+      ],
+      "links": [
+        {
+          "label": "Try again",
+          "to": 9
+        },
+        {
+          "label": "Compare all options",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 14
+        },
+        {
+          "label": "C",
+          "to": 15
+        }
+      ],
+      "cue": "How many customers reorder after the promotion ends?",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf • Zomato, Armaan Bhargava. Your Part.",
+          "url": "https://tally.so/r/dW7DVN"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "Expand selectively",
+        "YOUR CHOICE",
+        "ROUTE B",
+        "Best fit for this case",
+        "This limits exposure to weak stores, though competitors could enter some areas first.",
+        "Check that nearby stores can absorb another opening without losing too many orders.",
+        "Track store contribution and payback."
+      ],
+      "links": [
+        {
+          "label": "Try again",
+          "to": 9
+        },
+        {
+          "label": "Compare all options",
+          "to": 10
+        },
+        {
+          "label": "A",
+          "to": 13
+        },
+        {
+          "label": "C",
+          "to": 15
+        }
+      ],
+      "cue": "Check that nearby stores can absorb another opening without losing too many orders.",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf • Zomato, Armaan Bhargava. Your Part.",
+          "url": "https://tally.so/r/dW7DVN"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "",
+      "items": [
+        "Expand Blinkit rapidly",
+        "YOUR CHOICE",
+        "ROUTE C",
+        "What you risk",
+        "Early entry could secure customers, but each new store adds costs before orders arrive.",
+        "How long could the business fund stores that are still below break-even?",
+        "Track orders per store per day."
+      ],
+      "links": [
+        {
+          "label": "Try again",
+          "to": 9
+        },
+        {
+          "label": "Compare all options",
+          "to": 10
+        },
+        {
+          "label": "A",
+          "to": 13
+        },
+        {
+          "label": "B",
+          "to": 14
+        }
+      ],
+      "cue": "How long could the business fund stores that are still below break-even?",
+      "sources": [
+        {
+          "label": "Zomato_Case_Study.pdf • Zomato, Armaan Bhargava. Your Part.",
+          "url": "https://tally.so/r/dW7DVN"
+        }
+      ]
+    }
+  ]
+}

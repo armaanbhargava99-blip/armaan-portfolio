@@ -1,0 +1,96 @@
+/* ============================================================
+   DESIGN TOKENS: change colour, type scale, spacing and motion here.
+   Palette: warm paper / eucalyptus / charcoal (Phase 2). See
+   Armaan_Portfolio_Kit/design_references/theme.css for the source values.
+   ============================================================ */
+:root {
+  color-scheme: light;
+  /* Colour: semantic palette */
+  --c-paper: #f4f1ea; /* main background: warm paper */
+  --c-oat: #e8e5dc; /* alternate background: pale oat */
+  --c-ivory: #faf8f3; /* surface: soft ivory */
+  --c-ink: #29332e; /* primary text: deep charcoal */
+  --c-charcoal: #29332e;
+  --c-slate: #52615a; /* secondary text: muted slate-green (5.8:1 on paper) */
+  --c-mute: #56635d; /* small labels (5.6:1 on paper, 5.0:1 on oat) */
+  --c-line: #d0d8d4; /* fine border */
+  --c-select: #dfe8e4; /* soft selected area */
+  --c-accent: #4f7061; /* eucalyptus: fills, rules, 3D (ivory on it: 5.2:1) */
+  --c-accent-text: #426756; /* eucalyptus for text (5.6:1 paper, 5.0:1 oat) */
+  --c-accent-ink: #faf8f3;
+  --c-warm: #9b6250; /* terracotta: decorative */
+  --c-warm-text: #875242; /* terracotta for text (5.6:1 paper) */
+  --c-focus: #426756;
+  --c-inverse: #29332e;
+  --c-inverse-fg: #faf8f3;
+
+  /* Active theme (sections swap these) */
+  --bg: var(--c-paper);
+  --fg: var(--c-ink);
+  --fg-soft: var(--c-slate);
+  --rule: var(--c-line);
+  --mute: var(--c-mute);
+  --surface: var(--c-ivory);
+  --accent: var(--c-accent);
+
+  /* Type families are injected by next/font (see app/layout.tsx) */
+  --font-sans: var(--ff-sans), "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--ff-serif), "Times New Roman", serif;
+  --font-mono: var(--ff-mono), ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Fluid type scale */
+  --fs-mono: 0.78rem; /* 12.5px labels */
+  --fs-small: 0.9rem;
+  --fs-body: clamp(1.08rem, 1rem + 0.3vw, 1.24rem);
+  --fs-lead: clamp(1.32rem, 1.12rem + 0.9vw, 1.95rem);
+  --fs-h3: clamp(1.5rem, 1.15rem + 1.5vw, 2.55rem);
+  --fs-h2: clamp(2.4rem, 1.2rem + 5vw, 6.2rem);
+  --fs-h1: clamp(3rem, 1rem + 8vw, 10rem);
+  --fs-mega: clamp(4rem, 1rem + 15vw, 18rem);
+
+  /* Spacing (8pt-ish) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 72px;
+  --s-9: 112px;
+  --s-10: 176px;
+  --gutter: clamp(22px, 4vw, 72px);
+  --section-y: clamp(104px, 12.5vw, 200px);
+  --nav-h: 64px;
+  --maxw: 1600px;
+
+  /* Motion (mirrors src/lib/motion.ts) */
+  --dur-micro: 180ms;
+  --dur-ui: 380ms;
+  --dur-section: 720ms;
+  --dur-cine: 900ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+/* Section atmospheres */
+.theme-dark {
+  --bg: var(--c-inverse);
+  --fg: var(--c-inverse-fg);
+  --fg-soft: #c9d0cd;
+  --rule: #43504a;
+  --mute: #aab5b0;
+  --surface: #323d38;
+  --accent: #a9c4b7;
+  --c-accent-text: #a9c4b7;
+  --c-mute: #aab5b0;
+}
+.theme-oat,
+.theme-ivory {
+  --bg: var(--c-oat);
+  --rule: #c9d2ce;
+}
+.theme-surface {
+  --bg: var(--c-ivory);
+}

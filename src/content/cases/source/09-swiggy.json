@@ -1,0 +1,574 @@
+{
+  "id": "09_Swiggy",
+  "slug": "09-swiggy",
+  "motif": "Fridge and quick commerce",
+  "slideCount": 15,
+  "company": "1:00 a.m. The fridge is nearly empty.",
+  "question": "How hard should Swiggy push Instamart?",
+  "period": "",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Race for more stores",
+      "detail": "Open stores quickly to close the gap with Blinkit.",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "Fill the stores you have",
+      "detail": "Get more orders and bigger baskets before opening many more.",
+      "to": 11
+    },
+    {
+      "letter": "C",
+      "title": "Pull back and protect cash",
+      "detail": "Cut offers and weak stores. Lean on food delivery.",
+      "to": 12
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "Swiggy",
+        "1:00 a.m. The fridge is nearly empty.",
+        "How hard should Swiggy push Instamart?"
+      ],
+      "links": [
+        {
+          "label": "Open the case",
+          "to": 2
+        }
+      ],
+      "cue": "Ask: what did you last order late at night, and from which app? Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "1:01 a.m.",
+        "What is on the fridge door"
+      ],
+      "links": [
+        {
+          "label": "The problem page 03",
+          "to": 3
+        },
+        {
+          "label": "Three numbers page 04",
+          "to": 4
+        },
+        {
+          "label": "Possible causes page 05",
+          "to": 5
+        },
+        {
+          "label": "What to test page 06",
+          "to": 6
+        },
+        {
+          "label": "The plan page 07",
+          "to": 7
+        },
+        {
+          "label": "Your part page 08",
+          "to": 8
+        },
+        {
+          "label": "Compare page 13",
+          "to": 13
+        },
+        {
+          "label": "My note page 14",
+          "to": 14
+        },
+        {
+          "label": "Start looking",
+          "to": 3
+        }
+      ],
+      "cue": "Every magnet is a link. Fridge door on later pages brings you back here. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "1:02 a.m.",
+        "Food delivery is profitable on adjusted EBITDA",
+        "Business Swiggy delivers restaurant meals, and through Instamart it delivers groceries in minutes.",
+        "Pressure Instamart’s Q2 FY27 adjusted EBITDA loss was ₹895 cr. Blinkit reported positive adjusted EBITDA.",
+        "Decision How hard should Swiggy push Instamart over the next 18 months?",
+        "Swiggy shareholders’ letter, 22 October 2026; Eternal Q2 FY27 results, 21 October 2026."
+      ],
+      "links": [
+        {
+          "label": "Next: the numbers",
+          "to": 4
+        }
+      ],
+      "cue": "Say the decision slowly. It is the only question the case answers. Profit here means adjusted EBITDA, each company’s own operating measure. The two companies may not define it identically.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        },
+        {
+          "label": "Eternal Q2 FY27 results, 21 October 2026, as reported by YourStory and Inc42.",
+          "url": "https://yourstory.com/2026/10/eternal-q2-net-profit-rises-92-fy27-revenue-up-78-percent"
+        },
+        {
+          "label": "inc42.com",
+          "url": "https://inc42.com/buzz/eternals-q2-profit-surges-92-yoy-to-₹125-cr/"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "1:03 a.m.",
+        "Orders are rising. So is the bill",
+        "₹895 cr Instamart adjusted EBITDA loss",
+        "Q1 FY27: ₹778 cr",
+        "Instamart’s loss on Swiggy’s adjusted EBITDA measure.",
+        "1,192 Orders per dark store per day",
+        "Q1 FY27: 1,089",
+        "A dark store is a small warehouse that only serves online orders.",
+        "₹13,662 cr Cash at Swiggy, 30 September",
+        "June: ₹14,367 cr",
+        "There is money left, but it fell by ₹705 cr in one quarter.",
+        "Swiggy Q2 FY27 shareholders’ letter, pages 7 and 16."
+      ],
+      "links": [
+        {
+          "label": "Next: why",
+          "to": 5
+        }
+      ],
+      "cue": "Start with the loss, then show that the stores are also getting busier.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "1:04 a.m.",
+        "Why did Instamart’s contribution margin fall?",
+        "Buying the habit Offers to win new and lapsed users took about 1 point off margin this quarter. Check: do they reorder once offers stop?",
+        "New stores take time to fill 69 stores were added in the quarter. A new one carries costs before it fills. Check: orders per day by store age.",
+        "A different basket New users and festive items changed the mix, taking off about 0.4 points. Check: margin per order, old users against new.",
+        "Company’s explanation, letter page 13. The checks are my proposed tests, not proven results."
+      ],
+      "links": [
+        {
+          "label": "Next: what to test",
+          "to": 6
+        }
+      ],
+      "cue": "These are explanations to test. The company gave the percentages; the checks are mine.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "1:05 a.m.",
+        "Test changes before expanding",
+        "ACTION",
+        "FAIR TEST",
+        "WHAT TO TRACK",
+        "Cut blanket offers",
+        "Keep offers in half of similar areas and remove them in the other half.",
+        "Repeat orders and margin per order",
+        "Fill existing stores",
+        "Hold new openings in one city. Widen the range in its current stores.",
+        "Orders per store per day and order value (₹708 now)",
+        "Open only where full",
+        "Add a store only where the nearby one is near capacity.",
+        "Delivery time and sales moved from the old store"
+      ],
+      "links": [
+        {
+          "label": "Next: the plan",
+          "to": 7
+        }
+      ],
+      "cue": "Explain that a fair test changes one thing and compares similar places.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "1:06 a.m.",
+        "Improve existing stores before adding more",
+        "1 Count",
+        "Split every store by age, orders per day and margin per order.",
+        "Week 1",
+        "2 Trim",
+        "Remove offers that do not bring a second order.",
+        "Month 1",
+        "3 Fill",
+        "Add range in current stores to lift order value and orders.",
+        "Months 2 to 6",
+        "4 Check",
+        "Check whether contribution per order is positive.",
+        "Month 6",
+        "5 Grow",
+        "Open stores only in areas that are near full.",
+        "Months 7 to 18",
+        "Proposed plan by the author. Timings are assumptions."
+      ],
+      "links": [
+        {
+          "label": "Next: your turn",
+          "to": 8
+        }
+      ],
+      "cue": "Walk down the five containers. Do not reveal your choice yet. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "1:07 a.m.",
+        "Your part",
+        "Hypothetical scenario",
+        "It is October 2026 and you run Swiggy. Food delivery has positive adjusted EBITDA. Instamart is growing and still losing it. Blinkit has more than twice your stores. You can set one priority for the next 18 months.",
+        "Your notes Instamart loss, Q2: ₹895 cr Food delivery adj. EBITDA: ₹341 cr Instamart stores: 1,240 Blinkit stores: 2,751 Cash: ₹13,662 cr",
+        "Swiggy letter, 22 October 2026; Eternal results, 21 October 2026."
+      ],
+      "links": [
+        {
+          "label": "Review the options",
+          "to": 9
+        }
+      ],
+      "cue": "Give thirty seconds to read the note. The role and the 18 month window are hypothetical. Profit and loss are adjusted EBITDA.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        },
+        {
+          "label": "Eternal Q2 FY27 results, 21 October 2026, as reported by YourStory and Inc42.",
+          "url": "https://yourstory.com/2026/10/eternal-q2-net-profit-rises-92-fy27-revenue-up-78-percent"
+        },
+        {
+          "label": "inc42.com",
+          "url": "https://inc42.com/buzz/eternals-q2-profit-surges-92-yoy-to-₹125-cr/"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "1:08 a.m.",
+        "Which compartment do you open?"
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Race for more stores",
+          "to": 10
+        },
+        {
+          "label": "Open stores quickly to close the gap with Blinkit.",
+          "to": 10
+        },
+        {
+          "label": "Open A",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 11
+        },
+        {
+          "label": "Fill the stores you have",
+          "to": 11
+        },
+        {
+          "label": "Get more orders and bigger baskets before opening many more.",
+          "to": 11
+        },
+        {
+          "label": "Open B",
+          "to": 11
+        },
+        {
+          "label": "C",
+          "to": 12
+        },
+        {
+          "label": "Pull back and protect cash",
+          "to": 12
+        },
+        {
+          "label": "Cut offers and weak stores. Lean on food delivery.",
+          "to": 12
+        },
+        {
+          "label": "Open C",
+          "to": 12
+        },
+        {
+          "label": "Compare all",
+          "to": 13
+        }
+      ],
+      "cue": "Ask for a show of hands before opening any door. All three choices are hypothetical and get equal space.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "1:09 a.m.",
+        "Inside A: race for more stores",
+        "What it buys",
+        "Shorter delivery and a presence in more neighbourhoods.",
+        "When it works",
+        "New stores fill quickly with shoppers who come back.",
+        "Downside",
+        "More empty shelves to pay for while margin per order is below zero.",
+        "KPI",
+        "Weeks for a new store to cover its order costs.",
+        "Next question",
+        "Is there enough new demand, or are you splitting it?",
+        "What if Illustrative steady-state: 200 stores open, orders stay flat: 1,192 × 1,240 ÷ 1,440 1,026 orders per store per day. Uses quarter-end store count as a proxy for active stores.",
+        "Figures: Swiggy Q2 FY27 letter. \"What if\" inputs are assumed."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Point out that stores add capacity, not demand. Calculation: 1,192 x 1,240 / 1,440 = 1,026. The 200 extra stores and flat orders are hypothetical.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "1:10 a.m.",
+        "Inside B: fill what you have",
+        "What it buys",
+        "More sales from rent and staff you already pay for.",
+        "When it works",
+        "Range and repeat orders grow without heavy offers.",
+        "Downside",
+        "Blinkit keeps opening stores and takes new neighbourhoods.",
+        "KPI",
+        "Margin per order and orders per store per day.",
+        "Next question",
+        "How full can a store get before delivery slows?",
+        "What if Net order value rises 20% with no new stores: ₹26,400 cr × 1.2 ₹31,700 cr annualised NOV. Management’s break-even case needs ₹60,000 cr NOV AND ₹30 contribution per order.",
+        "Figures: Swiggy Q2 FY27 letter. \"What if\" inputs are assumed."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Be honest: this option alone does not reach the company’s break-even scale. Annualised net order value is ₹26,400 cr (page 14). 26,400 x 1.2 = 31,680. The 20% rise is hypothetical. Net order value is order value after discounts and similar deductions.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "1:11 a.m.",
+        "Inside C: pull back",
+        "What it buys",
+        "Time and cash, with attention back on the profitable food business.",
+        "When it works",
+        "Instamart keeps its best users with fewer stores and offers.",
+        "Downside",
+        "Lost users are costly to win back, and rivals keep growing.",
+        "KPI",
+        "Cash used each quarter and share of users who stay.",
+        "Beats A and B if",
+        "Margin per order stays below zero despite smaller offers.",
+        "What if The Instamart loss is halved: ₹895 cr ÷ 2 ₹448 cr lower quarterly adjusted EBITDA loss. This assumes a 50% reduction; it is not a cash-saving forecast.",
+        "Figures: Swiggy Q2 FY27 letter. \"What if\" inputs are assumed."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Say what is saved and what is given up. Calculation: 895 / 2 = 447.5. Hypothetical, before any lost revenue or closure costs.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "1:12 a.m.",
+        "When would each option work?",
+        "Protects",
+        "Reach and speed",
+        "Cost of each order",
+        "Cash",
+        "Costs",
+        "Rent, stock, staff",
+        "Range and stock",
+        "Users and growth",
+        "Main risk",
+        "Stores stay half empty",
+        "Rivals take new areas",
+        "Falling too far behind",
+        "Proof needed",
+        "New stores fill fast",
+        "Margin turns positive",
+        "Loyal users stay",
+        "Pick it when",
+        "Current stores are full and pay",
+        "Stores have room to grow",
+        "Orders never pay"
+      ],
+      "links": [
+        {
+          "label": "A More stores",
+          "to": 10
+        },
+        {
+          "label": "B Fill stores",
+          "to": 11
+        },
+        {
+          "label": "C Pull back",
+          "to": 12
+        },
+        {
+          "label": "Next: my note",
+          "to": 14
+        }
+      ],
+      "cue": "Read one row across, then let the audience compare.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        },
+        {
+          "label": "Eternal Q2 FY27 results, 21 October 2026, as reported by YourStory and Inc42.",
+          "url": "https://yourstory.com/2026/10/eternal-q2-net-profit-rises-92-fy27-revenue-up-78-percent"
+        },
+        {
+          "label": "inc42.com",
+          "url": "https://inc42.com/buzz/eternals-q2-profit-surges-92-yoy-to-₹125-cr/"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "1:13 a.m.",
+        "My note on the door",
+        "My call: B. Fill the stores you have before opening many more. Why: Orders per store rose to 1,192 a day, but contribution margin fell to −1% of GOV. Against it: Blinkit has 2,751 stores and positive adjusted EBITDA. A slower rollout risks losing local reach. I would stop new openings if contribution margin falls below −1% of GOV in Q3, or the adjusted EBITDA loss rate does not narrow. I would change to A if contribution margin is positive for two quarters and stores are close to capacity.",
+        "My recommendation and limits. Figures: Swiggy and Eternal Q2 FY27 results."
+      ],
+      "links": [
+        {
+          "label": "Next: close the door",
+          "to": 15
+        }
+      ],
+      "cue": "State the call, then the strongest point against it. The stop and change triggers are the author’s own limits. Management said it expects margin of 0 to minus 1% of order value in Q3 and about a 1 point better loss margin.",
+      "sources": [
+        {
+          "label": "Swiggy Q2 FY27 shareholders’ letter, 22 October 2026, pages 4, 7, 12, 13, 14 and 16.",
+          "url": "https://financialfilings.com/filings/swiggy-limited/interim-quarterly-report/2026/74462321/"
+        },
+        {
+          "label": "Eternal Q2 FY27 results, 21 October 2026, as reported by YourStory and Inc42.",
+          "url": "https://yourstory.com/2026/10/eternal-q2-net-profit-rises-92-fy27-revenue-up-78-percent"
+        },
+        {
+          "label": "inc42.com",
+          "url": "https://inc42.com/buzz/eternals-q2-profit-surges-92-yoy-to-₹125-cr/"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "",
+      "items": [
+        "Thank you",
+        "1:14 a.m. Fridge stocked.",
+        "What would make you wait an hour for your groceries instead of ten minutes?"
+      ],
+      "links": [
+        {
+          "label": "Revisit the decision",
+          "to": 9
+        }
+      ],
+      "cue": "Invite one answer and ask what would have to be true. Images: none. All artwork is native PowerPoint shapes.",
+      "sources": []
+    }
+  ]
+}

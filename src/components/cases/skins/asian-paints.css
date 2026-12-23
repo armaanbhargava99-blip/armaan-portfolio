@@ -1,0 +1,409 @@
+/* ============================================================
+   ASIAN PAINTS: paint swatches
+   A shade card, fanned chips and swatch-coded findings. Drawn in CSS; no photographs.
+   ============================================================ */
+.ce[data-skin="asian-paints"] {
+  --ap-clay: #a8322b;
+  --ap-ochre: #c98a2b;
+  --ap-sage: #7f9a7a;
+  --ap-teal: #2f6a62;
+  --ap-plum: #6a4c8c;
+  --ap-sand: #d9c3a5;
+  --ap-card: #fffdfa;
+  --ap-serif-f: var(--ap-serif), "Fraunces", Georgia, serif;
+}
+.ce[data-skin="asian-paints"] .display,
+.ce[data-skin="asian-paints"] .ce-title {
+  font-family: var(--ap-serif-f);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.06;
+}
+.ce[data-skin="asian-paints"] .ce-title {
+  max-width: 24ch;
+}
+.ce[data-skin="asian-paints"] .mono {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+}
+.ce[data-skin="asian-paints"] .ce-prompt p,
+.ce[data-skin="asian-paints"] .ce-question {
+  font-family: var(--ap-serif-f);
+  font-style: italic;
+  font-weight: 400;
+}
+.ce[data-skin="asian-paints"] .ce-tag {
+  border-color: var(--ap-clay);
+  color: var(--ap-clay);
+}
+
+/* Route bar: a strip of chips that fills with colour */
+.ce[data-skin="asian-paints"] .ce-route ol::before {
+  opacity: 0.4;
+}
+.ce[data-skin="asian-paints"] .ce-dot svg {
+  display: none;
+}
+.ce[data-skin="asian-paints"] .ce-dot::before {
+  width: 16px;
+  height: 12px;
+  border-radius: 1px;
+  border: 1px solid var(--cs-line);
+  background: var(--ap-card);
+}
+.ce[data-skin="asian-paints"] .ce-route li[data-done] .ce-dot::before {
+  background: var(--ap-sand);
+  border-color: var(--ap-sand);
+}
+.ce[data-skin="asian-paints"] .ce-route li[data-here] .ce-dot::before {
+  width: 22px;
+  height: 18px;
+  background: var(--ap-clay);
+  border-color: var(--ap-clay);
+}
+
+/* ---------- Cover: chips fanning out ---------- */
+.ap-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 64px);
+  min-height: min(72svh, 700px);
+  padding: clamp(24px, 4vw, 64px);
+  background: var(--ap-card);
+  border: 1px solid var(--cs-line);
+}
+.ap-cover-copy {
+  display: grid;
+  gap: clamp(14px, 2vw, 24px);
+}
+.ap-kicker {
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ap-teal);
+}
+.ap-wordmark {
+  margin: 0;
+  font-family: var(--ap-serif-f);
+  font-weight: 600;
+  font-size: clamp(3.4rem, 1.4rem + 6vw, 7.6rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  color: var(--ap-clay);
+}
+.ap-cover-q {
+  max-width: 22ch;
+  font-family: var(--ap-serif-f);
+  font-style: italic;
+  font-size: clamp(1.4rem, 1rem + 1.1vw, 2.1rem);
+  line-height: 1.3;
+}
+.ap-by {
+  color: var(--cs-soft);
+}
+.ap-fan {
+  position: relative;
+  height: min(56svh, 460px);
+  animation: ap-fan-in 600ms var(--ease-out) both;
+}
+.ap-chip {
+  position: absolute;
+  left: 50%;
+  bottom: 6%;
+  width: clamp(70px, 7.5vw, 104px);
+  height: 82%;
+  margin-left: calc(clamp(70px, 7.5vw, 104px) / -2);
+  display: flex;
+  align-items: start;
+  padding: 12px 0 0;
+  background: var(--ap-card);
+  border: 1px solid rgba(43, 34, 48, 0.14);
+  box-shadow: 0 10px 24px -16px rgba(43, 34, 48, 0.5);
+  transform-origin: 50% 95%;
+  transform: rotate(calc((var(--i) - 2.5) * 15deg));
+  animation: ap-fan 1100ms calc(var(--i) * 90ms) cubic-bezier(0.2, 0.9, 0.25, 1) both;
+}
+.ap-chip::before {
+  content: "";
+  position: absolute;
+  inset: 38px 7px 7px;
+  background: var(--c);
+}
+.ap-chip-n {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #3a3036;
+}
+
+/* ---------- Figures as large swatches ---------- */
+.ap-swatches {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2.4vw, 32px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ap-swatches li[data-build="off"] > * {
+  visibility: visible;
+}
+.ap-swatches li[data-build="off"] .ap-swatch > * {
+  visibility: hidden;
+}
+.ce-stage .ap-swatches li[data-build="on"] .ap-swatch-chip {
+  animation: ap-paint 900ms var(--ease-out) both;
+}
+.ap-swatch {
+  display: grid;
+  background: var(--ap-card);
+  border: 1px solid var(--cs-line);
+  box-shadow: 0 12px 28px -22px rgba(43, 34, 48, 0.6);
+}
+.ap-swatch-chip {
+  display: flex;
+  align-items: end;
+  min-height: 170px;
+  padding: 18px 20px;
+  margin: 10px 10px 0;
+  background: var(--c);
+  transform-origin: 50% 0;
+}
+.ap-swatch-v {
+  font-family: var(--ap-serif-f);
+  font-weight: 600;
+  font-size: clamp(2.2rem, 1.3rem + 2.2vw, 3.4rem);
+  line-height: 1;
+  color: #fffdfa;
+}
+.ap-swatch-body {
+  display: grid;
+  gap: 8px;
+  padding: 16px 20px 18px;
+}
+.ap-swatch-l {
+  font-weight: 700;
+  font-size: 0.84rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.ap-swatch-t {
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+.ap-swatch-code {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--cs-soft);
+}
+
+/* ---------- Default stages, restyled ---------- */
+/* Contents and findings carry a colour chip, like a shade card */
+.ce[data-skin="asian-paints"] .ce-contents button {
+  grid-template-columns: 30px 44px 1fr 20px;
+}
+.ce[data-skin="asian-paints"] .ce-contents button::before {
+  content: "";
+  width: 22px;
+  height: 22px;
+  background: var(--ap-clay);
+}
+.ce[data-skin="asian-paints"] .ce-contents li:nth-child(6n + 2) button::before {
+  background: var(--ap-ochre);
+}
+.ce[data-skin="asian-paints"] .ce-contents li:nth-child(6n + 3) button::before {
+  background: var(--ap-sage);
+}
+.ce[data-skin="asian-paints"] .ce-contents li:nth-child(6n + 4) button::before {
+  background: var(--ap-teal);
+}
+.ce[data-skin="asian-paints"] .ce-contents li:nth-child(6n + 5) button::before {
+  background: var(--ap-plum);
+}
+.ce[data-skin="asian-paints"] .ce-contents li:nth-child(6n) button::before {
+  background: var(--ap-sand);
+}
+.ce[data-skin="asian-paints"] .ce-contents-l {
+  font-family: var(--ap-serif-f);
+  font-size: 1.5rem;
+}
+.ce[data-skin="asian-paints"] .ce-reveal li {
+  position: relative;
+  padding-left: 46px;
+  background: var(--ap-card);
+}
+.ce[data-skin="asian-paints"] .ce-reveal li::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 22px;
+  bottom: 22px;
+  width: 12px;
+  background: var(--ap-clay);
+}
+.ce[data-skin="asian-paints"] .ce-reveal li:nth-child(5n + 2)::before {
+  background: var(--ap-ochre);
+}
+.ce[data-skin="asian-paints"] .ce-reveal li:nth-child(5n + 3)::before {
+  background: var(--ap-teal);
+}
+.ce[data-skin="asian-paints"] .ce-reveal li:nth-child(5n + 4)::before {
+  background: var(--ap-plum);
+}
+.ce[data-skin="asian-paints"] .ce-reveal li:nth-child(5n)::before {
+  background: var(--ap-sage);
+}
+.ce[data-skin="asian-paints"] .ce-reveal li[data-build="off"]::before {
+  opacity: 0;
+}
+.ce[data-skin="asian-paints"] .ce-reveal-l {
+  color: var(--cs-ink);
+}
+.ce[data-skin="asian-paints"] .ce-reveal p {
+  font-size: 1.18rem;
+}
+.ce[data-skin="asian-paints"] .ce-note {
+  font-family: var(--ap-serif-f);
+  font-style: italic;
+  font-size: 1.25rem;
+  border-left-color: var(--ap-clay);
+}
+.ce[data-skin="asian-paints"] .ce-table tbody th {
+  font-family: var(--ap-serif-f);
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.ce[data-skin="asian-paints"] .ce-steps li {
+  padding-left: 0;
+  grid-template-columns: 72px 1fr;
+  font-size: 1.15rem;
+}
+.ce[data-skin="asian-paints"] .ce-steps .display {
+  font-style: italic;
+  font-weight: 400;
+  font-size: 2.6rem;
+  color: var(--ap-clay);
+}
+.ce[data-skin="asian-paints"] .ce-option-t,
+.ce[data-skin="asian-paints"] .ce-col h3,
+.ce[data-skin="asian-paints"] .ce-summary h3 {
+  font-family: var(--ap-serif-f);
+  font-weight: 600;
+}
+.ce[data-skin="asian-paints"] .ce-letter {
+  font-family: var(--ap-serif-f);
+}
+/* Scenario notes as three event chips */
+.ce[data-skin="asian-paints"] .ce-choice-notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 18px;
+}
+.ce[data-skin="asian-paints"] .ce-choice-notes li {
+  grid-row: 2;
+  padding: 14px 16px 18px;
+  background: var(--ap-card);
+  border: 1px solid var(--cs-line);
+  border-top: 0;
+}
+.ce[data-skin="asian-paints"] .ce-choice-notes .ce-choice-label {
+  grid-row: 1;
+  padding: 10px 16px;
+  background: var(--ap-teal);
+  border: 0;
+  color: #fffdfa;
+}
+.ce[data-skin="asian-paints"] .ce-choice-notes .ce-choice-label:nth-of-type(1) {
+  background: var(--ap-clay);
+}
+.ce[data-skin="asian-paints"] .ce-choice-notes .ce-choice-label:nth-of-type(5) {
+  background: var(--ap-plum);
+}
+/* Qualitative outcome ledger */
+.ce[data-skin="asian-paints"] .cc-calc {
+  background: var(--ap-card);
+  border-left: 8px solid var(--route, var(--ap-clay));
+}
+.ce[data-skin="asian-paints"] .cc-calc[data-basis="Qualitative"] .cc-calc-basis {
+  color: var(--ap-plum);
+  border-style: dashed;
+}
+.ce[data-skin="asian-paints"] .cc-calc-lines dd {
+  font-family: var(--ap-serif-f);
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+.ce[data-skin="asian-paints"] .ce-matrix-verdict {
+  background: var(--ap-teal);
+  font-family: var(--ap-serif-f);
+  font-size: 1.25rem;
+}
+/* Bars in paint */
+.ce[data-skin="asian-paints"] .cc-bars-fill,
+.ce[data-skin="asian-paints"] .cc-key li::before {
+  background: var(--ap-ochre);
+}
+.ce[data-skin="asian-paints"] .cc-bars-line[data-s="1"] .cc-bars-fill,
+.ce[data-skin="asian-paints"] .cc-key li[data-s="1"]::before {
+  background: var(--ap-clay);
+}
+.ce[data-skin="asian-paints"] .cc-bars-track {
+  height: 22px;
+}
+.ce[data-skin="asian-paints"] .ce-summary .mono {
+  color: var(--ap-clay);
+}
+
+@keyframes ap-fan {
+  from {
+    transform: rotate(0deg) translateY(12px);
+  }
+}
+/* The chips overlap, so they fade in as one group (the fan), never one by one. */
+@keyframes ap-fan-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes ap-paint {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@media (max-width: 860px) {
+  .ap-cover {
+    grid-template-columns: 1fr;
+  }
+  .ap-fan {
+    height: 300px;
+    order: -1;
+  }
+  .ap-swatches,
+  .ce[data-skin="asian-paints"] .ce-choice-notes {
+    grid-template-columns: 1fr;
+  }
+  .ce[data-skin="asian-paints"] .ce-choice-notes li,
+  .ce[data-skin="asian-paints"] .ce-choice-notes .ce-choice-label {
+    grid-row: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-chip {
+    animation: none;
+  }
+}
+/* Very small phones: a shorter fan keeps the outer chips on screen. */
+@media (max-width: 400px) {
+  .ap-fan {
+    height: 240px;
+  }
+}

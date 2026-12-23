@@ -1,0 +1,318 @@
+{
+ "01-zomato": {
+  "1": [
+   {
+    "src": "/cases/01-zomato/start-crop.webp",
+    "alt": "Illustration of a delivery rider on a yellow scooter on a Delhi street",
+    "w": 970,
+    "h": 941
+   }
+  ],
+  "12": [
+   {
+    "src": "/cases/01-zomato/end-crop.webp",
+    "alt": "Illustration of a delivery rider handing an order to a customer at her door",
+    "w": 970,
+    "h": 941
+   }
+  ]
+ },
+ "02-zara": {
+  "1": [
+   {
+    "src": "/cases/02-zara/image.webp",
+    "alt": "Model in a red ribbed half-zip knit top with a dark leather belt",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "2": [
+   {
+    "src": "/cases/02-zara/image2.webp",
+    "alt": "Close-up of a beige double-breasted trench coat over a charcoal cardigan",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "5": [
+   {
+    "src": "/cases/02-zara/image3.webp",
+    "alt": "Model in a sleeveless burgundy mini dress with a navy shoulder bag and a grey cardigan",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "7": [
+   {
+    "src": "/cases/02-zara/image4.webp",
+    "alt": "Close-up of the red half-zip knit top tucked into olive cargo trousers",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "8": [
+   {
+    "src": "/cases/02-zara/image5.webp",
+    "alt": "Model in a long beige double-breasted trench coat",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "9": [
+   {
+    "src": "/cases/02-zara/image6.webp",
+    "alt": "Look A: red half-zip knit top, dark leather belt and olive cargo trousers",
+    "w": 933,
+    "h": 1400
+   },
+   {
+    "src": "/cases/02-zara/image7.webp",
+    "alt": "Look B: long beige trench coat over a charcoal cardigan, light-wash jeans and black loafers",
+    "w": 933,
+    "h": 1400
+   },
+   {
+    "src": "/cases/02-zara/image8.webp",
+    "alt": "Look C: sleeveless burgundy mini dress, navy shoulder bag, grey socks and black flats",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "10": [
+   {
+    "src": "/cases/02-zara/image10.webp",
+    "alt": "Look A from behind: the red knit top and belted olive cargo trousers",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "11": [
+   {
+    "src": "/cases/02-zara/image11.webp",
+    "alt": "Look B up close: the double-breasted beige trench coat",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "12": [
+   {
+    "src": "/cases/02-zara/image12.webp",
+    "alt": "Look C up close: the burgundy mini dress with the navy shoulder bag",
+    "w": 933,
+    "h": 1400
+   }
+  ],
+  "15": [
+   {
+    "src": "/cases/02-zara/image9.webp",
+    "alt": "The burgundy mini dress from behind, with a navy shoulder bag and grey socks",
+    "w": 933,
+    "h": 1400
+   }
+  ]
+ },
+ "03-sapphire-foods": {
+  "1": [
+   {
+    "src": "/cases/03-sapphire-foods/image.webp",
+    "alt": "Pizza Hut flatbreads and takeaway box",
+    "w": 1185,
+    "h": 1400
+   }
+  ],
+  "2": [
+   {
+    "src": "/cases/03-sapphire-foods/image3.webp",
+    "alt": "Two varieties of pizza on a wooden board",
+    "w": 768,
+    "h": 528
+   }
+  ],
+  "5": [
+   {
+    "src": "/cases/03-sapphire-foods/image7.webp",
+    "alt": "Flatbread pizza on a wooden serving board",
+    "w": 1400,
+    "h": 963
+   }
+  ],
+  "7": [
+   {
+    "src": "/cases/03-sapphire-foods/image10.webp",
+    "alt": "Pizza Hut meal with sides and drinks",
+    "w": 700,
+    "h": 700
+   }
+  ],
+  "8": [
+   {
+    "src": "/cases/03-sapphire-foods/image12.webp",
+    "alt": "Pizza in a branded takeaway box",
+    "w": 1080,
+    "h": 1080
+   }
+  ],
+  "9": [
+   {
+    "src": "/cases/03-sapphire-foods/image14.webp",
+    "alt": "Pizza Hut mall restaurant",
+    "w": 789,
+    "h": 441
+   },
+   {
+    "src": "/cases/03-sapphire-foods/image15.webp",
+    "alt": "Pizza and sides ready for delivery",
+    "w": 1100,
+    "h": 825
+   },
+   {
+    "src": "/cases/03-sapphire-foods/image16.webp",
+    "alt": "Pizza Hut vegetable pizza",
+    "w": 768,
+    "h": 528
+   }
+  ],
+  "10": [
+   {
+    "src": "/cases/03-sapphire-foods/image22.webp",
+    "alt": "Pizza Hut restaurant at night",
+    "w": 1280,
+    "h": 723
+   }
+  ],
+  "11": [
+   {
+    "src": "/cases/03-sapphire-foods/image24.webp",
+    "alt": "Pizza Hut takeaway packaging and pizza",
+    "w": 1200,
+    "h": 660
+   }
+  ],
+  "12": [
+   {
+    "src": "/cases/03-sapphire-foods/image26.webp",
+    "alt": "Pizza Hut India meal promotions",
+    "w": 994,
+    "h": 577
+   }
+  ],
+  "15": [
+   {
+    "src": "/cases/03-sapphire-foods/image20.webp",
+    "alt": "A slice lifted from a Pizza Hut pizza",
+    "w": 768,
+    "h": 528
+   }
+  ]
+ },
+ "04-reliance-retail": {
+  "1": [
+   {
+    "src": "/cases/04-reliance-retail/image.webp",
+    "alt": "Warehouse workers packing cartons between stocked shelves",
+    "w": 917,
+    "h": 612
+   }
+  ],
+  "2": [
+   {
+    "src": "/cases/04-reliance-retail/image.webp",
+    "alt": "Illustrative warehouse aisle",
+    "w": 826,
+    "h": 465
+   }
+  ],
+  "3": [
+   {
+    "src": "/cases/04-reliance-retail/image2.webp",
+    "alt": "Good Life Biryani Basmati Rice pack",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "5": [
+   {
+    "src": "/cases/04-reliance-retail/image4.webp",
+    "alt": "Shopper in a grocery aisle",
+    "w": 1400,
+    "h": 788
+   }
+  ],
+  "7": [
+   {
+    "src": "/cases/04-reliance-retail/image7.webp",
+    "alt": "Customers choosing groceries in a Reliance store",
+    "w": 885,
+    "h": 1024
+   }
+  ],
+  "8": [
+   {
+    "src": "/cases/04-reliance-retail/image9.webp",
+    "alt": "A worker selecting items from a grocery shelf",
+    "w": 1200,
+    "h": 900
+   }
+  ],
+  "9": [
+   {
+    "src": "/cases/04-reliance-retail/image10.webp",
+    "alt": "Reliance SMART Bazaar entrance",
+    "w": 900,
+    "h": 507
+   },
+   {
+    "src": "/cases/04-reliance-retail/image11.webp",
+    "alt": "Stocked shelves in a Reliance SMART store",
+    "w": 335,
+    "h": 194
+   },
+   {
+    "src": "/cases/04-reliance-retail/image12.webp",
+    "alt": "JioMart rider on the way to a customer",
+    "w": 1400,
+    "h": 988
+   }
+  ],
+  "10": [
+   {
+    "src": "/cases/04-reliance-retail/image18.webp",
+    "alt": "Reliance SMART Bazaar storefront",
+    "w": 1000,
+    "h": 715
+   }
+  ],
+  "11": [
+   {
+    "src": "/cases/04-reliance-retail/image19.webp",
+    "alt": "Pack of Good Life rice used in the example",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "12": [
+   {
+    "src": "/cases/04-reliance-retail/image20.webp",
+    "alt": "A JioMart worker preparing for dispatch",
+    "w": 1400,
+    "h": 788
+   }
+  ],
+  "14": [
+   {
+    "src": "/cases/04-reliance-retail/image15.webp",
+    "alt": "The selected rice pack",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "15": [
+   {
+    "src": "/cases/04-reliance-retail/image17.webp",
+    "alt": "A JioMart delivery partner at the customer’s door",
+    "w": 1200,
+    "h": 675
+   }
+  ]
+ }
+}

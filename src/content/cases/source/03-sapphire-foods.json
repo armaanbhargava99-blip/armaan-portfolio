@@ -1,0 +1,746 @@
+{
+  "id": "03_Sapphire_Foods",
+  "slug": "03-sapphire-foods",
+  "motif": "Restaurant order board",
+  "slideCount": 15,
+  "company": "Sapphire",
+  "question": "Why did losses more than double while sales grew?",
+  "period": "Q2 FY26",
+  "choiceSlide": 9,
+  "options": [
+    {
+      "letter": "A",
+      "title": "Open more dining rooms",
+      "detail": "Bet on a recovery in dine-in demand.",
+      "to": 10
+    },
+    {
+      "letter": "B",
+      "title": "Try smaller kitchens",
+      "detail": "Switch selected sites to delivery only.",
+      "to": 11
+    },
+    {
+      "letter": "C",
+      "title": "Pause new openings",
+      "detail": "Keep the current sites and test value meals.",
+      "to": 12
+    }
+  ],
+  "sharedOutcome": false,
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "",
+      "items": [
+        "RESTAURANT STRATEGY / Q2 FY26",
+        "Sapphire",
+        "Foods",
+        "Why did losses more than double while sales grew?"
+      ],
+      "links": [
+        {
+          "label": "Open the case",
+          "to": 2
+        }
+      ],
+      "cue": "Start with the consolidated results. Then ask which decisions a Pizza Hut operator can actually make at a single restaurant.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Sapphire Foods India, Q2 FY26 earnings release and presentation, 17 October 2025, PDF pp. 2–3 and 10.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Press%20Release%20And%20Earnings%20Presentation%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "Consolidated financial results, quarter ended 30 September 2025, PDF p. 6.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Outcome%20of%20Board%20Meeting%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "The photos illustrate restaurant formats and menus. They may come from different periods. Pizza Hut food photography, Swiggy.",
+          "url": "https://media-assets.swiggy.com/swiggy/image/upload/f_auto%2Cq_auto%2Cfl_lossy/RX_THUMBNAIL/IMAGES/VENDOR/2026/2/12/d4e79d93-1907-4e1b-afa5-70aad88c3624_101354.JPG"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "kicker": "",
+      "items": [
+        "Contents"
+      ],
+      "links": [
+        {
+          "label": "03",
+          "to": 3
+        },
+        {
+          "label": "The problem",
+          "to": 3
+        },
+        {
+          "label": "04",
+          "to": 4
+        },
+        {
+          "label": "Quarterly results",
+          "to": 4
+        },
+        {
+          "label": "05",
+          "to": 5
+        },
+        {
+          "label": "Possible causes",
+          "to": 5
+        },
+        {
+          "label": "06",
+          "to": 6
+        },
+        {
+          "label": "What to measure",
+          "to": 6
+        },
+        {
+          "label": "07",
+          "to": 7
+        },
+        {
+          "label": "The pilot plan",
+          "to": 7
+        },
+        {
+          "label": "08",
+          "to": 8
+        },
+        {
+          "label": "Your decision",
+          "to": 8
+        },
+        {
+          "label": "13",
+          "to": 13
+        },
+        {
+          "label": "Compare the options",
+          "to": 13
+        },
+        {
+          "label": "14",
+          "to": 14
+        },
+        {
+          "label": "Recommendation",
+          "to": 14
+        }
+      ],
+      "cue": "Select a section or start at Your decision to explore the three alternatives first.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Pizza Hut India menu photograph.",
+          "url": "https://api.pizzahut.io/v1/content/en-in/in-1/images/pizza/four-pepper-|-olive-garden.047083911d51512259da15e3245ab770.1.jpg"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "kicker": "",
+      "items": [
+        "New outlets lifted sales as existing sites struggled",
+        "The network",
+        "Sapphire Foods ended the quarter with 997 restaurants, up from 909 a year earlier. Group restaurant sales grew 7%.",
+        "Existing sites",
+        "Same-store sales fell 3% at KFC India and 8% at Pizza Hut India. That measure compares sales at established outlets.",
+        "The decision",
+        "As a Pizza Hut lease comes up for renewal, would a smaller delivery kitchen earn more than a full restaurant?",
+        "SAPPHIRE FOODS / JULY–SEPTEMBER 2025"
+      ],
+      "links": [
+        {
+          "label": "Quarterly results",
+          "to": 4
+        }
+      ],
+      "cue": "The same-store measure helps isolate demand at established restaurants. A sales decline can reflect fewer orders, a lower average bill or both.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Sapphire Foods India, Q2 FY26 earnings release and presentation, 17 October 2025, PDF pp. 2–3 and 10.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Press%20Release%20And%20Earnings%20Presentation%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "kicker": "",
+      "items": [
+        "Sales rose 7% while margins fell",
+        "SAPPHIRE FOODS GROUP / Q2 FY26 COMPARED WITH Q2 FY25",
+        "Restaurant sales",
+        "₹740.1 cr",
+        "Q2 FY25 ₹694.0 cr",
+        "The group had 88 more restaurants than a year ago.",
+        "Adjusted EBITDA margin",
+        "6.1%",
+        "Q2 FY25 8.5%",
+        "Adjusted EBITDA fell by ₹14 crore.",
+        "Net loss",
+        "₹12.79 cr",
+        "Q2 FY25 ₹6.24 cr",
+        "Expenses rose by ₹69.4 cr. Income rose by ₹47.5 cr.",
+        "Sapphire Foods Q2 FY26 results. Adjusted EBITDA excludes Ind AS 116 lease adjustments."
+      ],
+      "links": [
+        {
+          "label": "Possible causes",
+          "to": 5
+        }
+      ],
+      "cue": "Restaurant sales grew, yet adjusted EBITDA fell from ₹59 crore to ₹45 crore. A smaller margin leaves less to cover depreciation and interest.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Sapphire Foods India, Q2 FY26 earnings release and presentation, 17 October 2025, PDF pp. 2–3 and 10.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Press%20Release%20And%20Earnings%20Presentation%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "Consolidated financial results, quarter ended 30 September 2025, PDF p. 6.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Outcome%20of%20Board%20Meeting%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "Net losses of ₹127.87 million and ₹62.38 million convert to ₹12.787 crore and ₹6.238 crore. Both figures are rounded to two decimal places. Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "kicker": "",
+      "items": [
+        "Why might a busy kitchen still lose money?",
+        "Household budgets",
+        "Customers may visit less often or choose a cheaper meal. Check both order count and average bill.",
+        "Empty tables",
+        "Rent and scheduled wages still come due when the dining room is quiet.",
+        "Delivery costs",
+        "Packaging, discounts and platform fees can leave little profit on a delivery order.",
+        "POSSIBLE CAUSES TO TEST AT EACH RESTAURANT"
+      ],
+      "links": [
+        {
+          "label": "What to measure",
+          "to": 6
+        }
+      ],
+      "cue": "These explanations are hypotheses. Compare average bills and visits, then check whether discounts attract repeat buyers or move existing customers to cheaper meals.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Pizza Hut India menu photograph.",
+          "url": "https://api.pizzahut.io/v1/content/en-in/in-1/images/pizza/fiery-schezwan-veggie-crafted-flatzz-oval-10in.7c125f49df94c63ffda5cb7550b60d7b.1.jpg"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "kicker": "",
+      "items": [
+        "What should each restaurant measure?",
+        "Decision",
+        "What to test",
+        "What to track",
+        "Value meals",
+        "Does a lower price attract enough extra orders to cover the discount?",
+        "Same-store sales and contribution per meal",
+        "Delivery",
+        "After food, packaging and platform fees, how much does each order earn?",
+        "Contribution per delivery order",
+        "Store size",
+        "Would rent and staffing savings cover lost walk-in business and conversion costs?",
+        "Monthly store profit and payback period",
+        "Contribution is what remains from a sale after the costs that vary with that order.",
+        "PIZZA HUT INDIA / Q2 FY26"
+      ],
+      "links": [
+        {
+          "label": "The pilot plan",
+          "to": 7
+        }
+      ],
+      "cue": "Use the price the customer actually pays. Deduct variable costs once, then compare the total contribution with the fixed costs of the site.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "kicker": "",
+      "items": [
+        "Test demand before changing the lease",
+        "01",
+        "Match similar outlets",
+        "Pair sites with similar sales, local competition and delivery demand.",
+        "02",
+        "Try a value meal",
+        "Offer it at one site in each pair. Track repeat orders, waste and staffing by shift.",
+        "03",
+        "Compare the results",
+        "If tables stay empty, estimate what a smaller kitchen would save and what sales it could lose.",
+        "PROPOSED PILOT / PIZZA HUT INDIA"
+      ],
+      "links": [
+        {
+          "label": "Your decision",
+          "to": 8
+        }
+      ],
+      "cue": "Hold off on adding dining space in weak markets during the test. Compare changes in profit against similar restaurants without the offer.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Pizza Hut food photography",
+          "url": "https://b.zmtcdn.com/data/dish_photos/5a1/96bd1664ade6522bc84b60b1e75b35a1.png"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "kicker": "",
+      "items": [
+        "Q3 FY26 / HYPOTHETICAL SCENARIO",
+        "Your decision",
+        "You manage Pizza Hut’s metro outlets. Several leases expire soon. The tables sit empty most evenings, but delivery orders are steady."
+      ],
+      "links": [
+        {
+          "label": "Review the options",
+          "to": 9
+        }
+      ],
+      "cue": "This is a hypothetical portfolio decision for October to December 2025. The lease deadlines and outlet conditions are assumptions for the exercise.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Original decision exercise",
+          "url": "https://tally.so/r/QK1LjX"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Pizza Hut food photography, Swiggy.",
+          "url": "https://media-assets.swiggy.com/swiggy/image/upload/f_auto%2Cq_auto%2Cfl_lossy/teeqmjkaphqqapu7sppx"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "kicker": "",
+      "items": [
+        "What should Pizza Hut do next?",
+        "Choose a plan for the metro outlets facing lease renewals.",
+        "PIZZA HUT INDIA / Q3 FY26 SCENARIO"
+      ],
+      "links": [
+        {
+          "label": "Open more dining rooms",
+          "to": 10
+        },
+        {
+          "label": "Bet on a recovery in dine-in demand.",
+          "to": 10
+        },
+        {
+          "label": "Choose A",
+          "to": 10
+        },
+        {
+          "label": "Try smaller kitchens",
+          "to": 11
+        },
+        {
+          "label": "Switch selected sites to delivery only.",
+          "to": 11
+        },
+        {
+          "label": "Choose B",
+          "to": 11
+        },
+        {
+          "label": "Pause new openings",
+          "to": 12
+        },
+        {
+          "label": "Keep the current sites and test value meals.",
+          "to": 12
+        },
+        {
+          "label": "Choose C",
+          "to": 12
+        },
+        {
+          "label": "Compare all three",
+          "to": 13
+        }
+      ],
+      "cue": "Select a photograph, description or choice to see the reasoning. The comparison page is available from each response.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Original decision exercise",
+          "url": "https://tally.so/r/QK1LjX"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Sapphire Foods India, photograph on PDF p. 22.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Corporate%20Presentation%20Q2%20FY26%20-%2003-11-2025.pdf"
+        },
+        {
+          "label": "Pizza Hut food photography",
+          "url": "https://im.whatshot.in/img/2020/May/pizza-1588669144.jpg"
+        },
+        {
+          "label": "Pizza Hut India menu photograph.",
+          "url": "https://api.pizzahut.io/v1/content/en-in/in-1/images/pizza/veggie-supreme.4bbddf98eccea9929192db1494ba3678.1.jpg"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "kicker": "",
+      "items": [
+        "Option A Open more dining rooms",
+        "Pizza Hut sales in Tamil Nadu grew by double digits in Q2 FY26.",
+        "When it works",
+        "Nearby restaurants regularly fill their tables and turn guests away at peak times.",
+        "What could go wrong",
+        "A new outlet could take customers from existing sites while adding rent and wages.",
+        "Before signing",
+        "Estimate how many extra guests per day would cover the new site’s fixed costs."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Regional growth gives a reason to test demand. For a new site, divide daily fixed costs by contribution per additional guest and check whether nearby locations would lose sales.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Original decision exercise",
+          "url": "https://tally.so/r/QK1LjX"
+        },
+        {
+          "label": "Sapphire Foods India, Q2 FY26 earnings release and presentation, 17 October 2025, PDF pp. 2–3 and 10.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Press%20Release%20And%20Earnings%20Presentation%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Sapphire Foods India, photograph on PDF p. 42.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Press%20Release%20And%20Earnings%20Presentation%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "kicker": "",
+      "items": [
+        "Option B Try smaller delivery kitchens",
+        "ILLUSTRATIVE MONTHLY FIGURES FOR ONE OUTLET",
+        "Rent and staffing savings",
+        "₹1,80,000",
+        "Lost dine-in contribution",
+        "−₹90,000",
+        "Extra delivery costs",
+        "−₹40,000",
+        "Net monthly savings",
+        "₹50,000",
+        "At ₹50,000 a month, it takes 12 months to recover the ₹6 lakh conversion cost.",
+        "If delivery orders fall after the move, payback takes longer. Check the new lease term before committing.",
+        "This example assumes steady delivery volume."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "These numbers are assumptions for the exercise. Deduct only the contribution lost after avoidable meal costs. With ₹50,000 in monthly savings, the ₹6 lakh expense takes 12 months to recover. If monthly savings halve, payback doubles to 24 months.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Original decision exercise",
+          "url": "https://tally.so/r/QK1LjX"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Pizza Hut food photography",
+          "url": "https://pimwp.s3-accelerate.amazonaws.com/2021/07/pizza-hut.jpg"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "kicker": "",
+      "items": [
+        "Option C Pause new openings",
+        "Promotions helped dine-in and takeaway gain share in Q2 FY26.",
+        "When it works",
+        "A meal deal brings back guests who would otherwise have skipped the visit.",
+        "What could go wrong",
+        "Regulars may switch to the cheaper meal. More orders could still mean less profit.",
+        "Before extending the offer",
+        "Check whether extra orders cover the discount. Track repeat visits after the deal ends."
+      ],
+      "links": [
+        {
+          "label": "Choose again",
+          "to": 9
+        },
+        {
+          "label": "Compare options",
+          "to": 13
+        }
+      ],
+      "cue": "Compare profit across matched outlets, allowing for customers who would have paid full price anyway.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Original decision exercise",
+          "url": "https://tally.so/r/QK1LjX"
+        },
+        {
+          "label": "Sapphire Foods India, Q2 FY26 earnings call, PDF p. 5, channel mix and dine-in promotions.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Earnings%20Call%20Transcript%20Q2%20FY26%20-%2027-10-2025.pdf"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Sapphire Foods India, photograph on PDF p. 35.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Press%20Release%20And%20Earnings%20Presentation%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "kicker": "",
+      "items": [
+        "When does each option make sense?",
+        "Delivery accounted for half of Pizza Hut India’s sales. Dine-in and takeaway together made up the other half.",
+        "Nearby restaurants turn away enough guests to support a new site.",
+        "Check daily sales needed to break even.",
+        "Tables stay empty while delivery orders remain steady.",
+        "Check savings after lost sales and delivery costs.",
+        "Customers return for meal deals and keep coming back.",
+        "Check profit after discounts and repeat visits.",
+        "Sapphire Foods Q2 FY26 earnings call, 17 October 2025."
+      ],
+      "links": [
+        {
+          "label": "A",
+          "to": 10
+        },
+        {
+          "label": "Add dining rooms",
+          "to": 10
+        },
+        {
+          "label": "B",
+          "to": 11
+        },
+        {
+          "label": "Try smaller kitchens",
+          "to": 11
+        },
+        {
+          "label": "C",
+          "to": 12
+        },
+        {
+          "label": "Pause openings",
+          "to": 12
+        },
+        {
+          "label": "Recommendation",
+          "to": 14
+        }
+      ],
+      "cue": "The national sales mix gives context. Use the actual channel mix, contribution and lease terms of each site before making a decision.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Original decision exercise",
+          "url": "https://tally.so/r/QK1LjX"
+        },
+        {
+          "label": "Sapphire Foods India, Q2 FY26 earnings call, PDF p. 5, channel mix and dine-in promotions.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Earnings%20Call%20Transcript%20Q2%20FY26%20-%2027-10-2025.pdf"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "kicker": "",
+      "items": [
+        "I’d pilot smaller kitchens at selected sites",
+        "Where to start",
+        "Choose outlets with persistently empty tables, steady delivery orders and leases close to renewal.",
+        "When to expand",
+        "Expand only if store profit improves against comparable sites and the savings cover conversion costs within the lease term.",
+        "When to stop",
+        "Keep the dining room if meal deals bring back enough repeat customers to earn more than the smaller kitchen would.",
+        "OPTION B / CASE RECOMMENDATION"
+      ],
+      "links": [
+        {
+          "label": "Finish the case",
+          "to": 15
+        }
+      ],
+      "cue": "This is the case recommendation for selected weak outlets. Sapphire’s reported strategy included investment in dine-in promotions and a broader mix of sales channels.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Original decision exercise",
+          "url": "https://tally.so/r/QK1LjX"
+        },
+        {
+          "label": "Sapphire Foods India, Q2 FY26 earnings release and presentation, 17 October 2025, PDF pp. 2–3 and 10.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Press%20Release%20And%20Earnings%20Presentation%20-%2017-10-2025.pdf"
+        },
+        {
+          "label": "Sapphire Foods India, Q2 FY26 earnings call, PDF p. 5, channel mix and dine-in promotions.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/Sapphire%20Foods%20-%20Earnings%20Call%20Transcript%20Q2%20FY26%20-%2027-10-2025.pdf"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "kicker": "",
+      "items": [
+        "Thank you",
+        "How many regular guests would it take to make the dining room worth keeping?"
+      ],
+      "links": [
+        {
+          "label": "Revisit the decision",
+          "to": 9
+        }
+      ],
+      "cue": "Ask which number could change the recommendation. Estimate the contribution per repeat guest and compare it with the net savings from changing formats.",
+      "sources": [
+        {
+          "label": "Armaan Bhargava, Sapphire Foods case study. Original decision exercise",
+          "url": "https://tally.so/r/QK1LjX"
+        },
+        {
+          "label": "Pizza Hut India menu photograph.",
+          "url": "https://api.pizzahut.io/v1/content/en-in/in-1/images/pizza/tandoori-paneer-ultimate-cheese.bcc0e7134fa86daa1ac30816ed1d8c21.1.jpg"
+        },
+        {
+          "label": "Sapphire Foods logo.",
+          "url": "https://www.sapphirefoods.in/storage/app/media/sapphire-logo.png"
+        },
+        {
+          "label": "Wilmington Prints red gingham, Rittenhouse Needlepoint.",
+          "url": "https://rittenhouseneedlepoint.com/cdn/shop/files/Wilmingtonprintsessentialsredgingham.jpg?v=1717595317"
+        }
+      ]
+    }
+  ]
+}

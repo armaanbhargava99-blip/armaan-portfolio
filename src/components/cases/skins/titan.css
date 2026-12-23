@@ -1,0 +1,398 @@
+/* ============================================================
+   TITAN: under the loupe
+   Ivory, maroon and gold hairlines; a loupe over a cut stone; a grading certificate.
+   ============================================================ */
+.ce[data-skin="titan"] {
+  --ti-maroon: #7a2e3a;
+  --ti-maroon-deep: #561e28;
+  --ti-gold: #a8834a;
+  --ti-gold-soft: #d8c39a;
+  --ti-ivory: #fdfaf4;
+  --ti-velvet: #2b1f1a;
+  --ti-serif-f: var(--ti-serif), "Cormorant Garamond", Georgia, serif;
+}
+.ce[data-skin="titan"] .display,
+.ce[data-skin="titan"] .ce-title {
+  font-family: var(--ti-serif-f);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.04;
+}
+.ce[data-skin="titan"] .ce-title {
+  font-size: clamp(2.5rem, 1.2rem + 3.8vw, 5rem);
+}
+.ce[data-skin="titan"] .mono {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.74rem;
+  letter-spacing: 0.2em;
+}
+.ce[data-skin="titan"] .ce-prompt p,
+.ce[data-skin="titan"] .ce-question {
+  font-family: var(--ti-serif-f);
+  font-style: italic;
+  font-size: 1.4em;
+}
+.ce[data-skin="titan"] .ce-question {
+  font-size: clamp(2rem, 1.2rem + 2.4vw, 3.6rem);
+}
+.ce[data-skin="titan"] .ce-tag {
+  border-color: var(--ti-gold);
+  color: var(--ti-maroon);
+}
+
+/* Route bar: a strand of stones */
+.ce[data-skin="titan"] .ce-route ol::before {
+  height: 1px;
+  background: var(--ti-gold);
+  opacity: 0.7;
+}
+.ce[data-skin="titan"] .ce-dot svg {
+  display: none;
+}
+.ce[data-skin="titan"] .ce-dot::before {
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--ti-gold);
+  border-radius: 0;
+  background: var(--ti-ivory);
+  transform: rotate(45deg);
+}
+.ce[data-skin="titan"] .ce-route li[data-done] .ce-dot::before {
+  background: var(--ti-gold-soft);
+}
+.ce[data-skin="titan"] .ce-route li[data-here] .ce-dot::before {
+  width: 16px;
+  height: 16px;
+  background: var(--ti-maroon);
+  border-color: var(--ti-maroon);
+  box-shadow: 0 0 0 3px var(--ti-ivory), 0 0 0 4px var(--ti-gold);
+}
+
+/* ---------- Cover: the loupe passes over the stone ---------- */
+.ti-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 56px);
+  min-height: min(72svh, 700px);
+  padding: clamp(24px, 4vw, 64px);
+  background: var(--ti-ivory);
+  border: 1px solid var(--ti-gold);
+  outline: 1px solid var(--ti-gold);
+  outline-offset: -8px;
+}
+.ti-cover-copy {
+  display: grid;
+  gap: clamp(14px, 2vw, 22px);
+}
+.ti-kicker {
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ti-maroon);
+}
+.ti-wordmark {
+  margin: 0;
+  font-family: var(--ti-serif-f);
+  font-weight: 500;
+  font-size: clamp(4.4rem, 2rem + 9vw, 10rem);
+  line-height: 0.86;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ti-maroon);
+}
+.ti-cover-q {
+  max-width: 24ch;
+  font-family: var(--ti-serif-f);
+  font-style: italic;
+  font-size: clamp(1.6rem, 1.1rem + 1.3vw, 2.4rem);
+  line-height: 1.25;
+}
+.ti-by {
+  color: var(--cs-soft);
+}
+.ti-loupe {
+  width: 100%;
+  max-width: 420px;
+  justify-self: center;
+  overflow: visible;
+}
+.ti-stone line,
+.ti-girdle,
+.ti-table {
+  fill: none;
+  stroke: var(--ti-gold);
+  stroke-width: 1.4;
+}
+.ti-table {
+  fill: rgba(216, 195, 154, 0.12);
+}
+.ti-stone {
+  animation: ti-turn 18s linear infinite;
+  transform-origin: 0 0;
+}
+.ti-lens {
+  animation: ti-scan 6s ease-in-out infinite alternate;
+}
+.ti-lens-glass {
+  fill: rgba(255, 255, 255, 0.55);
+}
+.ti-lens-ring {
+  fill: none;
+  stroke: var(--ti-velvet);
+  stroke-width: 10;
+}
+.ti-lens-handle {
+  stroke: var(--ti-velvet);
+  stroke-width: 16;
+  stroke-linecap: round;
+}
+
+/* ---------- Figures, each under a lens ---------- */
+.ti-lenses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 40px);
+  margin: 0;
+  padding: clamp(20px, 3vw, 40px);
+  list-style: none;
+  background: var(--ti-velvet);
+  color: #f3e9dc;
+}
+.ti-lenses li[data-build="off"] > * {
+  visibility: visible;
+}
+.ti-lenses li[data-build="off"] .ti-lensed > *:not(.ti-glass),
+.ti-lenses li[data-build="off"] .ti-glass-v {
+  visibility: hidden;
+}
+.ti-lensed {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  text-align: center;
+}
+.ti-glass {
+  display: grid;
+  place-items: center;
+  width: clamp(150px, 15vw, 200px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30% in oklab, #fffdf8, color-mix(in oklab, #fffdf8 70%, var(--ti-ivory)) 22%, color-mix(in oklab, #fffdf8 20%, var(--ti-ivory)) 42%, var(--ti-ivory) 55%, color-mix(in oklab, var(--ti-ivory) 75%, #eadfcb) 72%, color-mix(in oklab, var(--ti-ivory) 25%, #eadfcb) 88%, #eadfcb); /* eased, not linear */
+  box-shadow: 0 0 0 8px #1a1210, 0 0 0 9px var(--ti-gold);
+}
+.ce-stage .ti-lenses li[data-build="on"] .ti-glass-v {
+  animation: ti-focus 900ms var(--ease-out) both;
+}
+.ti-glass-v {
+  font-family: var(--ti-serif-f);
+  font-weight: 600;
+  font-size: clamp(1.9rem, 1.2rem + 1.8vw, 2.8rem);
+  line-height: 1;
+  color: var(--ti-maroon);
+}
+.ti-lensed-l {
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ti-gold-soft);
+}
+.ti-lensed-t {
+  max-width: 28ch;
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+/* ---------- Default stages, restyled ---------- */
+/* Contents: stones on a velvet tray */
+.ce[data-skin="titan"] .ce-contents {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+  padding: 2px;
+  background: var(--ti-gold-soft);
+  border: 0;
+}
+.ce[data-skin="titan"] .ce-contents button {
+  grid-template-columns: 26px 44px 1fr 20px;
+  border: 0;
+  background: var(--ti-velvet);
+  color: #f3e9dc;
+}
+.ce[data-skin="titan"] .ce-contents button:hover {
+  background: var(--ti-maroon-deep);
+}
+.ce[data-skin="titan"] .ce-contents button::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--ti-gold-soft);
+  background: rgba(216, 195, 154, 0.25);
+  transform: rotate(45deg);
+}
+.ce[data-skin="titan"] .ce-contents .mono {
+  color: var(--ti-gold-soft);
+}
+.ce[data-skin="titan"] .ce-contents-l {
+  font-family: var(--ti-serif-f);
+  font-size: 1.5rem;
+}
+.ce[data-skin="titan"] .ce-reveal li {
+  background: var(--ti-ivory);
+  border: 1px solid var(--ti-gold-soft);
+}
+.ce[data-skin="titan"] .ce-reveal-l {
+  color: var(--ti-maroon);
+}
+.ce[data-skin="titan"] .ce-reveal p {
+  font-size: 1.15rem;
+}
+.ce[data-skin="titan"] .ce-table thead th {
+  color: var(--ti-maroon);
+  border-bottom: 1px solid var(--ti-gold);
+}
+.ce[data-skin="titan"] .ce-table tbody th {
+  font-family: var(--ti-serif-f);
+  font-weight: 600;
+  font-size: 1.35rem;
+}
+.ce[data-skin="titan"] .ce-steps li {
+  padding-left: 0;
+  grid-template-columns: 72px 1fr;
+  font-size: 1.15rem;
+}
+.ce[data-skin="titan"] .ce-steps .display {
+  font-style: italic;
+  font-size: 2.6rem;
+  color: var(--ti-maroon);
+}
+.ce[data-skin="titan"] .ce-option-t,
+.ce[data-skin="titan"] .ce-col h3,
+.ce[data-skin="titan"] .ce-summary h3,
+.ce[data-skin="titan"] .ce-matrix-t {
+  font-family: var(--ti-serif-f);
+  font-weight: 600;
+  font-size: 1.45rem;
+}
+.ce[data-skin="titan"] .ce-letter {
+  font-family: var(--ti-serif-f);
+  font-weight: 600;
+}
+.ce[data-skin="titan"] .ce-facts,
+.ce[data-skin="titan"] .cc-calc {
+  background: var(--ti-ivory);
+  border: 1px solid var(--ti-gold);
+  outline: 1px solid var(--ti-gold-soft);
+  outline-offset: -6px;
+}
+.ce[data-skin="titan"] .ce-facts dd,
+.ce[data-skin="titan"] .cc-calc-result strong {
+  font-family: var(--ti-serif-f);
+  font-weight: 600;
+}
+.ce[data-skin="titan"] .ce-matrix-verdict {
+  background: var(--ti-maroon);
+}
+/* Recommendation: a grading certificate with a seal */
+.ce[data-skin="titan"] .ce-summary {
+  position: relative;
+  padding: clamp(22px, 3vw, 40px);
+  background: var(--ti-ivory);
+  border: 1px solid var(--ti-gold);
+  outline: 1px solid var(--ti-gold);
+  outline-offset: -8px;
+}
+.ce[data-skin="titan"] .ce-summary li {
+  padding-right: 18px;
+}
+.ce[data-skin="titan"] .ce-summary .mono {
+  color: var(--ti-maroon);
+}
+.ce[data-skin="titan"] .ce-stage[data-n="14"] .ce-summary::after {
+  content: "B";
+  position: absolute;
+  right: clamp(16px, 3vw, 40px);
+  top: -30px;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--ti-maroon);
+  color: var(--ti-ivory);
+  box-shadow: 0 0 0 4px var(--ti-ivory), 0 0 0 5px var(--ti-gold);
+  font-family: var(--ti-serif-f);
+  font-weight: 600;
+  font-size: 2.2rem;
+  animation: ti-seal 600ms 300ms cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+.ce[data-skin="titan"] .cc-cell-fill {
+  background: var(--ti-maroon);
+}
+.ce[data-skin="titan"] .cc-big {
+  font-family: var(--ti-serif-f);
+  color: var(--ti-maroon);
+}
+
+@keyframes ti-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes ti-scan {
+  from {
+    transform: translate(-46px, -30px);
+  }
+  to {
+    transform: translate(40px, 34px);
+  }
+}
+@keyframes ti-focus {
+  from {
+    opacity: 0;
+    transform: scale(1.35);
+  }
+}
+@keyframes ti-seal {
+  from {
+    opacity: 0;
+    transform: scale(1.6) rotate(-20deg);
+  }
+}
+
+@media (max-width: 860px) {
+  .ti-cover,
+  .ti-lenses,
+  .ce[data-skin="titan"] .ce-contents {
+    grid-template-columns: 1fr;
+  }
+  .ti-loupe {
+    max-width: 260px;
+    order: -1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ti-stone,
+  .ti-lens,
+  .ce[data-skin="titan"] .ce-stage[data-n="14"] .ce-summary::after {
+    animation: none;
+  }
+}
+
+/* Long single-word stage labels (MEASUREMENTS) need tighter tracking. */
+.ce[data-skin="titan"] .ce-route-l {
+  letter-spacing: 0.08em;
+  font-size: 10.5px;
+}
+
+/* Tray tiles: own padding, highlight stays inside the tile. */
+.ce[data-skin="titan"] .ce-contents button {
+  padding-inline: 16px;
+}
+.ce[data-skin="titan"] .ce-contents button:hover,
+.ce[data-skin="titan"] .ce-contents button:focus-visible {
+  box-shadow: none;
+}
